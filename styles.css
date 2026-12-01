@@ -304,6 +304,45 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
 
 .summary { color: var(--ink); }
 
+.issues {
+  margin-top: 12px;
+  border-radius: 12px;
+  padding: 10px 12px 8px;
+}
+
+.issues h3 {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.issues ul {
+  margin: 6px 0 4px;
+  padding-left: 18px;
+  max-height: 280px;
+  overflow: auto;
+}
+
+.issues li {
+  margin: 4px 0;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.issues.error {
+  background: #fde8e8;
+  border: 1px solid #e4b0b0;
+  color: #6e1515;
+}
+
+.issues.minor {
+  background: #fff6df;
+  border: 1px solid #ead7a2;
+  color: #6a4a08;
+}
+
 .foot {
   max-width: 1180px;
   margin: 0 auto 28px;

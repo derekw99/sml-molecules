@@ -46,6 +46,7 @@ const els = {
   smiles: document.getElementById("smiles"),
   smilesLabel: document.getElementById("smiles-label"),
   summary: document.getElementById("summary"),
+  issues: document.getElementById("issues"),
   browse: document.getElementById("browse-bar"),
 };
 
@@ -156,14 +157,43 @@ function fillProps(mol) {
     row("Ring sizes", sizes),
     row("Aromatic rings", String(mol.aromatic_rings ?? 0)),
     row("Chiral centers", String(mol.chiral_centers ?? 0)),
-    row("Eval", verdictText(mol.verdict)),
     row("Properties", source),
+    row("Eval", verdictText(mol.verdict)),
   );
+  renderIssues(mol);
   const sequence = mol.properties !== "rdkit" && mol.smiles && !mol.smiles.includes("(") && /[a-z]/.test(mol.smiles) === false && mol.smiles.length < 80;
   els.smilesLabel.textContent = mol.properties === "rdkit" ? "SMILES" : (mol.smiles ? "SMILES / sequence" : "SMILES");
   if (sequence) els.smilesLabel.textContent = "Sequence";
   els.smiles.textContent = mol.smiles || "—";
   els.summary.textContent = mol.eval_summary || "";
+}
+
+function issueBox(kind, title, items) {
+  const box = document.createElement("div");
+  box.className = "issues " + kind;
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+  const list = document.createElement("ul");
+  for (const item of items) {
+    const li = document.createElement("li");
+    li.textContent = item.text;
+    list.appendChild(li);
+  }
+  box.append(heading, list);
+  return box;
+}
+
+function renderIssues(mol) {
+  els.issues.replaceChildren();
+  const issues = mol.eval_issues || [];
+  const errors = issues.filter((item) => item.level === "ERROR");
+  const warns = issues.filter((item) => item.level === "WARN");
+  if (mol.verdict === "ERROR" && errors.length) {
+    els.issues.append(issueBox("error", "Errors", errors));
+  }
+  if ((mol.verdict === "ERROR" || mol.verdict === "MINOR") && warns.length) {
+    els.issues.append(issueBox("minor", "Minor", warns));
+  }
 }
 
 function applyStyle() {
