@@ -54,6 +54,7 @@ CATEGORY_ORDER = [
 ]
 VERDICT_RE = re.compile(r"(?m)^verdict:\s*(OK|MINOR|ERROR|REF BAD|NOT RUN)\b")
 SUMMARY_RE = re.compile(r"(?m)^summary:\s*(.+?)\s*$")
+ISSUE_RE = re.compile(r"^\*\*(ERROR|WARN)\*\*\s*(.*\S)\s*$")
 MOL_LINE_RE = re.compile(r"(?m)^\$MOL\b")
 SML_LINE_RE = re.compile(r"(?m)^\$SML\s+(\S.*?)\s*$")
 
@@ -197,8 +198,13 @@ def mol_smiles(text: str | None) -> str | None:
 
 
 def parse_eval(text: str | None):
+    """Return verdict, the eval summary line, and tagged problem lines.
+
+    Problem lines are copied after the ``**ERROR**`` or ``**WARN**`` tag,
+    with the atoms and values left as the eval file wrote them.
+    """
     if not text:
-        return None, ""
+        return None, "", []
     verdict_match = VERDICT_RE.search(text)
     verdict = verdict_match.group(1) if verdict_match else None
     summary_match = SUMMARY_RE.search(text)
@@ -207,7 +213,13 @@ def parse_eval(text: str | None):
         detail = re.search(r"(?m)^verdict:.*\(([^)]*)\)\s*$", text)
         if detail:
             summary = detail.group(1).strip()
-    return verdict, summary[:300]
+    issues = []
+    for line in text.splitlines():
+        match = ISSUE_RE.match(line.strip())
+        if not match:
+            continue
+        issues.append({"level": match.group(1), "text": match.group(2)})
+    return verdict, summary[:300], issues
 
 
 def hill_formula(elements: list[str]) -> str:
@@ -365,7 +377,7 @@ def export_dir(root: Path, directory: str, structures: Path):
         mol_text = mol_path.read_text(encoding="utf-8", errors="replace") if mol_path else None
         eval_path = eval_by_key.get(path.stem.casefold())
         eval_text = eval_path.read_text(encoding="utf-8", errors="replace") if eval_path else None
-        verdict, summary = parse_eval(eval_text)
+        verdict, summary, issues = parse_eval(eval_text)
         smiles = display_smiles(doc, mol_text, frags)
         props = structure_properties(atoms, rings)
         if smiles:
@@ -391,6 +403,7 @@ def export_dir(root: Path, directory: str, structures: Path):
             "chiral_centers": props["chiral_centers"],
             "verdict": verdict,
             "eval_summary": summary,
+            "eval_issues": issues,
             "file": rel.as_posix(),
             "structure_atoms": len(atoms),
             "fragment_count": len(frags),
@@ -401,7 +414,7 @@ def export_dir(root: Path, directory: str, structures: Path):
             continue
         eval_path = eval_by_key.get(mol_path.stem.casefold())
         eval_text = eval_path.read_text(encoding="utf-8", errors="replace") if eval_path else ""
-        verdict, _summary = parse_eval(eval_text)
+        verdict, _summary, _issues = parse_eval(eval_text)
         if verdict == "NOT RUN" or "no sml output" in eval_text.lower():
             reason = "SML did not write a structure (.json missing; eval NOT RUN)"
         elif eval_text:
