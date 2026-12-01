@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SML Molecules</title>
+  <meta name="description" content="Browse 3D structures built by SML. The viewer is on this page.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div>
+        <p class="eyebrow">Structure browser</p>
+        <h1>SML Molecules</h1>
+      </div>
+      <p class="lede">Built coordinates, shown here in the page. Search and filters apply inside the category you pick.</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="browser" aria-label="Find a molecule">
+      <label class="field">
+        <span>Category</span>
+        <select id="category">
+          <option>All</option>
+          <option>CHOPNS</option>
+          <option>Medicines</option>
+          <option>Clusters</option>
+          <option>Sugars</option>
+          <option>ATP</option>
+          <option>Proteins</option>
+          <option>RNA</option>
+          <option>DNA</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Name or SMILES" autocomplete="off" enterkeyhint="search">
+      </label>
+      <div class="filters">
+        <label class="field">
+          <span>Rings</span>
+          <select id="has-rings">
+            <option value="any">Any</option>
+            <option value="yes">Has rings</option>
+            <option value="no">No rings</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Ring count</span>
+          <select id="ring-count">
+            <option value="any">Any</option>
+            <option value="0">0</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5+">5+</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Ring size</span>
+          <select id="ring-size">
+            <option value="any">Any</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8+">8+</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Aromatic</span>
+          <select id="aromatic">
+            <option value="any">Any</option>
+            <option value="yes">Aromatic</option>
+            <option value="no">Not aromatic</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Chiral</span>
+          <select id="chiral">
+            <option value="any">Any</option>
+            <option value="yes">Chiral</option>
+            <option value="no">Achiral</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Eval</span>
+          <select id="verdict">
+            <option value="any">Any</option>
+            <option value="OK">OK</option>
+            <option value="MINOR">MINOR</option>
+            <option value="ERROR">ERROR</option>
+            <option value="REF BAD">REF BAD</option>
+            <option value="">Unevaluated</option>
+          </select>
+        </label>
+      </div>
+      <div class="list-head">
+        <p id="count" aria-live="polite">Loading…</p>
+        <button id="reset" type="button">Reset filters</button>
+      </div>
+      <div id="results" class="results" role="list"></div>
+    </section>
+
+    <section class="detail" aria-label="Molecule">
+      <div class="detail-bar" id="browse-bar">
+        <button id="prev" type="button" class="step" aria-label="Previous molecule">←</button>
+        <div class="detail-title">
+          <h2 id="mol-name">Select a molecule</h2>
+          <p id="mol-pos" aria-live="polite"></p>
+        </div>
+        <button id="next" type="button" class="step" aria-label="Next molecule">→</button>
+      </div>
+
+      <div class="stage">
+        <div id="viewer" class="viewer" role="img" aria-label="Embedded 3D molecule viewer"></div>
+        <p id="viewer-status" class="viewer-status">Loading the viewer…</p>
+      </div>
+
+      <div class="tools" role="toolbar" aria-label="Viewer style">
+        <div class="toggle" role="group" aria-label="Draw style">
+          <button type="button" data-style="stick" class="on">Stick</button>
+          <button type="button" data-style="ball">Ball and stick</button>
+          <button type="button" data-style="sphere">Sphere</button>
+        </div>
+        <button id="labels" type="button" aria-pressed="false">Atom labels</button>
+        <a id="download" class="download" href="#" download>Download SDF</a>
+      </div>
+      <p class="hint">Drag to rotate. Scroll or pinch to zoom. Right-drag, or two fingers, to pan. The arrows swap the molecule in this same view. ← and → do that from the keyboard. Swipe the title bar on a phone.</p>
+      <p id="label-note" class="hint" hidden>Labels on this large structure show heavy atoms.</p>
+
+      <table class="props">
+        <tbody id="props"></tbody>
+      </table>
+      <div class="smiles-block">
+        <p class="smiles-label" id="smiles-label">SMILES</p>
+        <p id="smiles" class="smiles"></p>
+      </div>
+      <p id="summary" class="summary"></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Coordinates are the structures SML built. Formula, mass, rings, and chiral counts are computed from the SMILES when it is a chemical SMILES.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/3Dmol/2.4.2/3Dmol-min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
