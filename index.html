@@ -116,10 +116,17 @@
         <button id="next" type="button" class="step" aria-label="Next molecule">→</button>
       </div>
 
-      <div class="stage">
-        <div id="viewer" class="viewer" role="img" aria-label="Embedded 3D molecule viewer"></div>
-        <p id="viewer-status" class="viewer-status">Loading the viewer…</p>
+      <div class="view-row">
+        <div class="stage">
+          <div id="viewer" class="viewer" role="img" aria-label="Embedded 3D molecule viewer"></div>
+          <p id="viewer-status" class="viewer-status">Loading the viewer…</p>
+        </div>
+        <div id="movie-wrap" class="movie-wrap" hidden>
+          <p class="movie-label">SML movie</p>
+          <video id="movie" controls playsinline preload="metadata"></video>
+        </div>
       </div>
+      <div id="specials" class="specials" hidden></div>
 
       <div class="tools" role="toolbar" aria-label="Viewer style">
         <div class="toggle" role="group" aria-label="Draw style">
@@ -127,7 +134,7 @@
           <button type="button" data-style="ball">Ball and stick</button>
           <button type="button" data-style="sphere">Sphere</button>
         </div>
-        <button id="labels" type="button" aria-pressed="false">Atom labels</button>
+        <button id="labels" type="button" class="on" aria-pressed="true">Atom labels</button>
         <a id="download" class="download" href="#" download>Download SDF</a>
       </div>
       <p class="hint">Drag to rotate. Scroll or pinch to zoom. Right-drag, or two fingers, to pan. The arrows swap the molecule in this same view. ← and → do that from the keyboard. Swipe the title bar on a phone.</p>

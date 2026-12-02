@@ -24,6 +24,7 @@ import argparse
 import json
 import re
 import shutil
+import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
@@ -138,6 +139,73 @@ def collect_geometry(doc: dict):
             if isinstance(ring, dict):
                 rings.append(ring)
     return atoms, bonds, rings
+
+
+def atom_labels_and_specials(atoms: list) -> tuple[list, list]:
+    """SML atom keys, and types that are not the plain element symbol.
+
+    Labels are the JSON AtomKey (C1, O9, H23) so they match the eval file.
+    A special type is included when Type differs from Element, for example
+    N4 with type N6.
+    """
+    labels = []
+    specials = []
+    for atom in atoms:
+        key = str(atom.get("AtomKey") or "").strip()
+        elem = norm_elem(atom.get("Element"))
+        typ = str(atom.get("Type") or "").strip()
+        labels.append(key or elem)
+        if typ and typ != elem:
+            specials.append({"label": key or elem, "type": typ})
+    return labels, specials
+
+
+def find_source_mp4(json_path: Path) -> Path | None:
+    direct = json_path.with_suffix(".mp4")
+    if direct.is_file():
+        return direct
+    want = json_path.stem.casefold()
+    for path in json_path.parent.glob("*.mp4"):
+        if path.stem.casefold() == want:
+            return path
+    return None
+
+
+def encode_movie(src: Path, dest: Path) -> bool:
+    """H.264 at 960x768, CRF 28. Keeps the RDOM title readable and the file small."""
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(".tmp.mp4")
+    try:
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-i", str(src),
+                "-vf", "scale=960:768:flags=lanczos",
+                "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                "-crf", "28", "-preset", "veryfast",
+                "-an", "-movflags", "+faststart",
+                str(tmp),
+            ],
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        tmp.unlink(missing_ok=True)
+        return False
+    tmp.replace(dest)
+    return dest.is_file() and dest.stat().st_size > 1000
+
+
+def movie_rel(out: Path, directory: str, stem: str, json_path: Path) -> str | None:
+    dest = out / "molecules" / "videos" / directory / f"{stem}.mp4"
+    rel = dest.relative_to(out).as_posix()
+    src = find_source_mp4(json_path)
+    if src is not None:
+        if not (dest.is_file() and dest.stat().st_size > 1000 and dest.stat().st_mtime >= src.stat().st_mtime):
+            if not encode_movie(src, dest):
+                return rel if dest.is_file() and dest.stat().st_size > 1000 else None
+        return rel
+    if dest.is_file() and dest.stat().st_size > 1000:
+        return rel
+    return None
 
 
 def write_sdf(path: Path, title: str, atoms: list, bonds: list) -> None:
@@ -344,7 +412,7 @@ def load_json(path: Path):
         return None
 
 
-def export_dir(root: Path, directory: str, structures: Path):
+def export_dir(root: Path, directory: str, structures: Path, out: Path):
     folder = root / directory
     exported = []
     skipped = []
@@ -387,6 +455,7 @@ def export_dir(root: Path, directory: str, structures: Path):
         stem = path.stem
         rel = Path("molecules") / "structures" / directory / f"{stem}.sdf"
         write_sdf(structures / directory / f"{stem}.sdf", display_name(doc, mol_text, stem), atoms, bonds)
+        labels, specials = atom_labels_and_specials(atoms)
         exported.append({
             "id": f"{directory}/{stem}",
             "name": display_name(doc, mol_text, stem),
@@ -408,6 +477,9 @@ def export_dir(root: Path, directory: str, structures: Path):
             "structure_atoms": len(atoms),
             "fragment_count": len(frags),
             "properties": props["properties"],
+            "atom_labels": labels,
+            "special_types": specials,
+            "video": movie_rel(out, directory, stem, path),
         })
     for mol_path in mol_paths:
         if mol_path.stem.casefold() in built_keys:
@@ -448,7 +520,7 @@ def main(argv=None) -> int:
     skipped = []
     failures = []
     for directory in DIRS:
-        exported, missing, bad = export_dir(root, directory, structures)
+        exported, missing, bad = export_dir(root, directory, structures, out)
         molecules.extend(exported)
         skipped.extend(missing)
         failures.extend(bad)

@@ -23,21 +23,24 @@ Search matches a name (case-insensitive, partial) or a SMILES substring (case-se
 
 Coordinates in the SDF files are the ones SML wrote. Formula, molecular weight, atom counts, rings, and chiral-center counts are computed with RDKit from the SMILES. A peptide or polysaccharide sequence is not a chemical SMILES, so those counts come from the built atoms instead.
 
+Atom labels in the 3D view use SML's atom keys (`C1`, `O9`, `H23`), the same names as the eval file. Under the viewer, atoms whose SML type is not the plain element symbol are listed as `N4: N6`. If the checkout has a `.mp4` next to the structure, the page plays a smaller H.264 copy beside the viewer. That movie is where the RDOM caption is shown.
+
 This repository does not contain SML's source, manuals, or notes.
 
 ## Refresh after SML changes
 
-On a machine that has the private SML checkout and RDKit:
+On a machine that has the private SML checkout, RDKit, and ffmpeg:
 
 ```bash
 pip install rdkit
 python tools/export_from_sml.py /path/to/sml
 git add molecules
 git commit -m "Refresh exported structures"
+git fetch origin main
 git push origin main
 ```
 
-The export reads built `*.json` files next to each `*.mol`. It skips an input when SML never wrote that JSON. It does not run SML, and it does not modify the SML checkout.
+The export reads built `*.json` files next to each `*.mol`. It skips an input when SML never wrote that JSON. It does not run SML, and it does not modify the SML checkout. When `{name}.mp4` is present, ffmpeg re-encodes it to `molecules/videos/` at 960×768, H.264, CRF 28, with no audio. A molecule with no movie is still exported; the page simply has no player for it.
 
 Sugar units and chains are included only when their JSON is present. Those JSON files are not always stored in the SML repository. Build them there first, with movies and HTML turned off, then export:
 

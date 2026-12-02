@@ -17,7 +17,7 @@ const state = {
   chiral: "any",
   verdict: "any",
   style: "stick",
-  labels: false,
+  labels: true,
   currentId: null,
 };
 
@@ -47,6 +47,10 @@ const els = {
   smilesLabel: document.getElementById("smiles-label"),
   summary: document.getElementById("summary"),
   issues: document.getElementById("issues"),
+  specials: document.getElementById("specials"),
+  movieWrap: document.getElementById("movie-wrap"),
+  movie: document.getElementById("movie"),
+  viewRow: document.querySelector(".view-row"),
   browse: document.getElementById("browse-bar"),
 };
 
@@ -196,26 +200,66 @@ function renderIssues(mol) {
   }
 }
 
+function currentMol() {
+  return state.molecules.find((item) => item.id === state.currentId) || null;
+}
+
 function applyStyle() {
   if (!viewer) return;
   viewer.setStyle({}, STYLES[state.style]);
   viewer.removeAllLabels();
   const atoms = viewer.selectedAtoms({});
-  const heavyOnly = atoms.length > 400;
+  const mol = currentMol();
+  const names = (mol && mol.atom_labels) || [];
   if (state.labels) {
-    for (const atom of atoms) {
-      if (heavyOnly && atom.elem === "H") continue;
-      viewer.addLabel(atom.elem, {
+    atoms.forEach((atom, index) => {
+      const text = names[index] || atom.elem;
+      viewer.addLabel(text, {
         position: { x: atom.x, y: atom.y, z: atom.z },
-        fontSize: heavyOnly ? 10 : 12,
+        fontSize: atoms.length > 400 ? 10 : 12,
         fontColor: "#1a2421",
         backgroundOpacity: 0,
         showBackground: false,
       });
-    }
+    });
   }
-  els.labelNote.hidden = !(state.labels && heavyOnly);
+  els.labelNote.hidden = true;
   viewer.render();
+}
+
+function renderSpecials(mol) {
+  const items = mol.special_types || [];
+  els.specials.replaceChildren();
+  if (!items.length) {
+    els.specials.hidden = true;
+    return;
+  }
+  const heading = document.createElement("h3");
+  heading.textContent = "Special types";
+  const list = document.createElement("ul");
+  for (const item of items) {
+    const li = document.createElement("li");
+    li.textContent = `${item.label}: ${item.type}`;
+    list.appendChild(li);
+  }
+  els.specials.append(heading, list);
+  els.specials.hidden = false;
+}
+
+function showMovie(mol) {
+  if (mol.video) {
+    const src = encodePath(mol.video);
+    if (els.movie.getAttribute("src") !== src) {
+      els.movie.src = src;
+    }
+    els.movieWrap.hidden = false;
+    els.viewRow.classList.remove("single");
+  } else {
+    els.movie.removeAttribute("src");
+    els.movie.load();
+    els.movieWrap.hidden = true;
+    els.viewRow.classList.add("single");
+  }
 }
 
 async function showMolecule(mol) {
@@ -225,6 +269,8 @@ async function showMolecule(mol) {
   const index = list.findIndex((item) => item.id === mol.id);
   els.pos.textContent = index >= 0 ? `${index + 1} of ${list.length}` : `— of ${list.length}`;
   fillProps(mol);
+  renderSpecials(mol);
+  showMovie(mol);
   els.download.href = encodePath(mol.file);
   els.download.setAttribute("download", mol.file.split("/").pop());
   els.status.hidden = false;
