@@ -247,19 +247,25 @@ function renderSpecials(mol) {
 }
 
 function showMovie(mol) {
-  if (mol.video) {
-    const src = encodePath(mol.video);
-    if (els.movie.getAttribute("src") !== src) {
-      els.movie.src = src;
-    }
-    els.movieWrap.hidden = false;
-    els.viewRow.classList.remove("single");
-  } else {
+  if (!mol.video) {
+    els.movie.pause();
     els.movie.removeAttribute("src");
     els.movie.load();
     els.movieWrap.hidden = true;
     els.viewRow.classList.add("single");
+    return;
   }
+  const src = encodePath(mol.video);
+  els.movieWrap.hidden = false;
+  els.viewRow.classList.remove("single");
+  els.movie.pause();
+  els.movie.src = src;
+  els.movie.load();
+  const pending = els.movie.play();
+  if (pending && typeof pending.catch === "function") pending.catch(() => {});
+  requestAnimationFrame(() => {
+    if (viewer) viewer.resize();
+  });
 }
 
 async function showMolecule(mol) {
@@ -291,6 +297,11 @@ async function showMolecule(mol) {
     applyStyle();
     viewer.zoomTo();
     viewer.render();
+    requestAnimationFrame(() => {
+      viewer.resize();
+      viewer.zoomTo();
+      viewer.render();
+    });
     els.status.hidden = true;
   } catch (error) {
     if (token !== loadToken) return;

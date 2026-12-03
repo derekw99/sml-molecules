@@ -4,6 +4,8 @@ A public browser of 3D structures built by SML.
 
 **Live site:** https://derekw99.github.io/sml-molecules/
 
+Author: Huangxin (Derek) Wang
+
 The page is one static file. [3Dmol.js](https://3dmol.csb.pitt.edu/) is loaded from a CDN and draws into a `<div>` on that page. Choosing another molecule, or using the arrow buttons, replaces the model in that same viewer. It does not open a second HTML file, a popup, or a new tab. Drag to rotate, scroll or pinch to zoom, and right-drag or use two fingers to pan.
 
 Categories, in menu order:
