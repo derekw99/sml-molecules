@@ -310,6 +310,17 @@ async function showMolecule(mol) {
   }
 }
 
+function scrollCardInList(card) {
+  const list = els.results;
+  const listRect = list.getBoundingClientRect();
+  const cardRect = card.getBoundingClientRect();
+  if (cardRect.top < listRect.top) {
+    list.scrollTop -= listRect.top - cardRect.top;
+  } else if (cardRect.bottom > listRect.bottom) {
+    list.scrollTop += cardRect.bottom - listRect.bottom;
+  }
+}
+
 function select(id, scrollList) {
   const mol = state.molecules.find((item) => item.id === id);
   if (!mol) return;
@@ -319,12 +330,9 @@ function select(id, scrollList) {
   renderList();
   if (scrollList) {
     const card = els.results.querySelector(`[data-id="${CSS.escape(id)}"]`);
-    if (card) card.scrollIntoView({ block: "nearest" });
+    if (card) scrollCardInList(card);
   }
   showMolecule(mol);
-  if (window.matchMedia("(max-width: 860px)").matches) {
-    els.viewer.scrollIntoView({ block: "nearest", behavior: "smooth" });
-  }
 }
 
 function step(delta) {

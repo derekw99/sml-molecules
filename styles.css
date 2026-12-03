@@ -80,7 +80,16 @@ h1 {
   box-shadow: var(--shadow);
 }
 
-.browser { padding: 14px; }
+.browser {
+  padding: 14px;
+  position: sticky;
+  top: 12px;
+  height: calc(100vh - 148px);
+  max-height: calc(100vh - 148px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
 
 .field {
   display: flex;
@@ -141,7 +150,8 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  max-height: calc(100vh - 280px);
+  flex: 1 1 auto;
+  min-height: 0;
   overflow: auto;
   padding-right: 2px;
 }
@@ -183,7 +193,12 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
 .pill.error { background: #fde8e8; color: #8d1d1d; }
 .pill.refbad { background: #f3e8fb; color: #69348d; }
 
-.detail { padding: 12px; }
+.detail {
+  padding: 12px;
+  position: sticky;
+  top: 12px;
+  align-self: start;
+}
 
 .detail-bar {
   display: grid;
@@ -242,10 +257,12 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
 .movie-wrap {
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: #111;
+  background: white;
   min-width: 0;
   min-height: 0;
   overflow: hidden;
+  align-self: center;
+  height: auto;
 }
 
 .movie-wrap[hidden] { display: none; }
@@ -253,9 +270,10 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
 .movie-wrap video {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
+  aspect-ratio: 960 / 768;
   object-fit: contain;
-  background: #111;
+  background: white;
 }
 
 .specials {
@@ -437,16 +455,23 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   }
   .stage { height: auto; }
   .viewer { height: 58vh; min-height: 360px; }
-  .movie-wrap { height: 48vh; min-height: 280px; }
+  .movie-wrap { height: auto; }
 }
 
 @media (max-width: 860px) {
   .top-inner { flex-direction: column; align-items: start; }
   h1 { font-size: 28px; }
   .layout { grid-template-columns: 1fr; }
-  .results { max-height: none; }
+  .browser {
+    position: static;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+  .results { max-height: 46vh; }
+  .detail { position: static; }
   .viewer { height: 62vh; min-height: 280px; }
-  .movie-wrap { height: 46vh; min-height: 220px; }
+  .movie-wrap { height: auto; }
   .download { margin-left: 0; }
   .detail-title h2 { font-size: 20px; }
 }
