@@ -9081,127 +9081,67 @@
       "aromatic_rings": 0,
       "chiral_centers": 3,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.8%, max angle diff 42.4%; first issue: angle C10-C8-C13  59.7  103.5  -42.4%  [calc]",
+      "eval_summary": "ERROR; max bond diff 2.8%, max angle diff 19.1%; first issue: angle C11-C12-C16  133.9  112.5  +19.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C7-C5-C12  107.8  102.3  +5.4%  [calc]"
+          "text": "angle C7-C8-C10  113.4  106.2  +6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C7-C8  108.8  102.9  +5.7%  [calc]"
+          "text": "angle C7-C8-C13  96.4  103.8  -7.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C8-H9  123.1  113.2  +8.8%  [calc]"
+          "text": "angle H9-C8-C13  125.8  115.7  +8.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H9-C8-C10  123.1  113.2  +8.8%  [calc]"
+          "text": "angle C10-C8-C13  96.4  103.5  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H9-C8-C13  123.1  115.7  +6.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C10-C8-C13  59.7  103.5  -42.4%  [calc]"
+          "text": "angle C5-C12-C13  96.4  102.4  -5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C10-C11  111.7  102.8  +8.6%  [calc]"
+          "text": "angle C11-C12-C13  96.4  102.7  -6.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C11-C12-C13  60.4  102.7  -41.3%  [calc]"
+          "text": "angle C11-C12-C16  133.9  112.5  +19.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C11-C12-C16  139.1  112.5  +23.6%  [calc]"
+          "text": "angle C13-C12-C16  97.3  117.1  -16.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-C12-C16  109.1  117.1  -6.9%  [calc]"
+          "text": "angle C8-C13-C12  99.4  91.4  +8.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C8-C13-C12  109.0  91.4  +19.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C13-C14  109.6  115.4  -5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C13-C15  109.6  115.8  -5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C5 C7 C8 C13 C12]: max out-of-plane 0.002 A (ref 0.389); conformation sml planar, ref envelope; max ring-bond diff 2.8%"
+          "text": "clash C5...H27 2.23 A (1-5)"
         },
         {
           "level": "ERROR",
-          "text": "clash C10...C15 1.38 A (1-4)"
+          "text": "clash H6...H27 1.74 A (1-6)"
         },
         {
           "level": "ERROR",
-          "text": "clash C10...H30 1.75 A (1-5)"
+          "text": "clash C7...H27 2.34 A (1-5)"
         },
         {
           "level": "ERROR",
-          "text": "clash C10...H31 1.29 A (1-5)"
+          "text": "clash C14...H33 2.35 A (1-5)"
         },
         {
           "level": "ERROR",
-          "text": "clash C11...C15 1.34 A (1-4)"
+          "text": "clash C15...H34 2.33 A (1-5)"
         },
         {
           "level": "ERROR",
-          "text": "clash C11...H29 1.78 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C11...H31 1.18 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C13...H24 1.89 A (1-4)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C15...H22 1.18 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C15...H23 2.28 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C15...H24 1.11 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C15...H25 2.19 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H22...H30 0.79 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H22...H31 1.48 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H23...H31 1.65 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H24...H29 0.78 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "... 4 more clashes"
+          "text": "clash C16...H26 2.32 A (1-5)"
         },
         {
           "level": "WARN",
@@ -9209,7 +9149,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 65.2 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 334.6 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/bornyl-acetate.sdf",
@@ -26412,61 +26352,9 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 0.6%, max angle diff 15.4%; first issue: angle P4-O5-P6  108.0  126.3  -14.5%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 0.3%, max angle diff 1.4%; first issue: .info reports: Error? ring#2 num_fixed=3 strains=0.3964",
       "eval_issues": [
-        {
-          "level": "WARN",
-          "text": "angle P2-O1-P6  114.4  126.3  -9.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O1-P2-O3  106.4  99.9  +6.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O1-P2-O9  105.6  99.9  +5.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle P2-O3-P4  115.4  126.3  -8.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O3-P4-O10  109.5  99.9  +9.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O5-P4-O10  108.0  99.9  +8.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle P4-O5-P6  108.0  126.3  -14.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O1-P6-O5  115.1  99.9  +15.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O5-P6-O7  111.3  99.9  +11.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle P6-O7-P8  112.3  126.3  -11.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O7-P8-O9  115.2  99.9  +15.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle P2-O9-P8  116.7  126.3  -7.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle P4-O10-P8  118.2  126.3  -6.4%  [calc]"
-        },
         {
           "level": "WARN",
           "text": ".info reports: Error? ring#2 num_fixed=3 strains=0.3964"
@@ -26474,6 +26362,10 @@
         {
           "level": "WARN",
           "text": ".info reports: Error? ring#3 num_fixed=5 strains=0.4764"
+        },
+        {
+          "level": "WARN",
+          "text": "large TotalP2 = 2863.8 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/P4O6.sdf",
