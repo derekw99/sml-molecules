@@ -33,8 +33,21 @@
           <option>Proteins</option>
           <option>RNA</option>
           <option>DNA</option>
+          <option value="Favorites">Favorites (0)</option>
         </select>
       </label>
+      <div class="slide-row">
+        <button type="button" class="btn-slide" id="slide" title="Slideshow (Space)" aria-pressed="false">▶ Slideshow</button>
+        <select id="slide-secs" aria-label="Seconds between molecules" title="Seconds between molecules">
+          <option value="3">3s</option>
+          <option value="5">5s</option>
+          <option value="10">10s</option>
+          <option value="15" selected>15s</option>
+          <option value="20">20s</option>
+          <option value="30">30s</option>
+          <option value="60">60s</option>
+        </select>
+      </div>
       <label class="field">
         <span>Search</span>
         <input id="search" type="search" placeholder="Name or SMILES" autocomplete="off" enterkeyhint="search">
@@ -111,7 +124,14 @@
       <div class="detail-bar" id="browse-bar">
         <button id="prev" type="button" class="step" aria-label="Previous molecule">←</button>
         <div class="detail-title">
-          <h2 id="mol-name">Select a molecule</h2>
+          <div class="title-line">
+            <button type="button" class="btn-fav" id="fav" title="Add to favorites (F)" aria-label="Add to favorites" aria-pressed="false" hidden>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <path d="M12 3.6l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 16.9l-4.8 2.46.92-5.34-3.88-3.78 5.36-.78z"/>
+              </svg>
+            </button>
+            <h2 id="mol-name">Select a molecule</h2>
+          </div>
           <p id="mol-pos" aria-live="polite"></p>
         </div>
         <button id="next" type="button" class="step" aria-label="Next molecule">→</button>
@@ -137,7 +157,7 @@
         <button id="labels" type="button" class="on" aria-pressed="true">Atom labels</button>
         <a id="download" class="download" href="#" download>Download SDF</a>
       </div>
-      <p class="hint">Drag to rotate. Scroll or pinch to zoom. Right-drag, or two fingers, to pan. The arrows swap the molecule in this same view. ← and → do that from the keyboard. Swipe the title bar on a phone.</p>
+      <p class="hint">Drag to rotate. Scroll or pinch to zoom. Right-drag, or two fingers, to pan. The arrows swap the molecule in this same view. ← and → do that from the keyboard. Swipe the title bar on a phone. Press F to favorite, or Space for a slideshow.</p>
       <p id="label-note" class="hint" hidden>Labels on this large structure show heavy atoms.</p>
 
       <table class="props">

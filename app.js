@@ -52,7 +52,18 @@ const els = {
   movie: document.getElementById("movie"),
   viewRow: document.querySelector(".view-row"),
   browse: document.getElementById("browse-bar"),
+  fav: document.getElementById("fav"),
+  slide: document.getElementById("slide"),
+  slideSecs: document.getElementById("slide-secs"),
 };
+
+const FAV_KEY = "sml_favs";
+let favIds = [];
+let playing = false;
+let slideTimer = null;
+let slideGen = 0;
+const sdfReady = new Map();
+let preloadVideoEl = null;
 
 let viewer = null;
 let loadToken = 0;
@@ -73,8 +84,61 @@ function verdictText(verdict) {
   return verdict || "Unevaluated";
 }
 
+function parseFavs(value) {
+  if (!value) return [];
+  return String(value).split(",").map((item) => item.trim()).filter(Boolean);
+}
+
+function uniqueIds(ids) {
+  const seen = new Set();
+  const out = [];
+  for (const id of ids) {
+    if (id && !seen.has(id)) {
+      seen.add(id);
+      out.push(id);
+    }
+  }
+  return out;
+}
+
+function favHas(id) {
+  return favIds.includes(id);
+}
+
+function loadFavs() {
+  try {
+    favIds = uniqueIds(parseFavs(localStorage.getItem(FAV_KEY)));
+  } catch (error) {
+    favIds = [];
+  }
+}
+
+function saveFavs() {
+  try {
+    localStorage.setItem(FAV_KEY, favIds.join(","));
+  } catch (error) {
+    /* private mode can refuse the write */
+  }
+}
+
+function fillFavLabel() {
+  const option = els.category.querySelector('option[value="Favorites"]');
+  if (option) option.textContent = `Favorites (${favIds.length})`;
+}
+
+function pruneFavs() {
+  const known = new Set(state.molecules.map((mol) => mol.id));
+  const kept = favIds.filter((id) => known.has(id));
+  if (kept.length !== favIds.length) {
+    favIds = kept;
+    saveFavs();
+  }
+}
+
 function matches(mol) {
-  if (state.category !== "All" && mol.category !== state.category) return false;
+  if (state.category === "Favorites") {
+    if (!favHas(mol.id)) return false;
+  } else if (state.category !== "All" && mol.category !== state.category) return false;
   const query = state.query.trim();
   if (query) {
     const nameHit = mol.name.toLowerCase().includes(query.toLowerCase());
@@ -130,11 +194,18 @@ function renderList() {
   }
   if (!list.length) {
     const empty = document.createElement("p");
-    empty.className = "hint";
-    empty.textContent = "No molecules match.";
+    empty.className = state.category === "Favorites" ? "empty-note" : "hint";
+    if (state.category === "Favorites" && !favIds.length) {
+      empty.textContent = "No favorites yet. Click the star next to the molecule name, or press F, on any molecule to save it here.";
+    } else if (state.category === "Favorites") {
+      empty.textContent = "None of your favorites match these filters.";
+    } else {
+      empty.textContent = "No molecules match.";
+    }
     fragment.appendChild(empty);
   }
   els.results.appendChild(fragment);
+  setSlideEnabled();
 }
 
 function row(label, value) {
@@ -246,6 +317,169 @@ function renderSpecials(mol) {
   els.specials.hidden = false;
 }
 
+function updateFavButton(mol) {
+  if (!mol) {
+    els.fav.hidden = true;
+    els.fav.setAttribute("aria-pressed", "false");
+    return;
+  }
+  const on = favHas(mol.id);
+  els.fav.hidden = false;
+  els.fav.setAttribute("aria-pressed", on ? "true" : "false");
+  els.fav.setAttribute("aria-label", on ? "Remove from favorites" : "Add to favorites");
+  els.fav.title = on ? "Remove from favorites (F)" : "Add to favorites (F)";
+}
+
+function clearStage() {
+  if (viewer) {
+    viewer.removeAllModels();
+    viewer.removeAllLabels();
+    viewer.render();
+  }
+  els.movie.pause();
+  els.movie.removeAttribute("src");
+  els.movie.load();
+  els.movieWrap.hidden = true;
+  els.viewRow.classList.add("single");
+  els.specials.replaceChildren();
+  els.specials.hidden = true;
+  els.issues.replaceChildren();
+  els.props.replaceChildren();
+  els.smiles.textContent = "";
+  els.summary.textContent = "";
+  els.status.hidden = true;
+}
+
+function showEmpty() {
+  const noneSaved = state.category === "Favorites" && !favIds.length;
+  els.name.textContent = noneSaved ? "No favorites yet" : "No match";
+  els.pos.textContent = "0 of 0";
+  updateFavButton(null);
+  clearStage();
+}
+
+function slideMs() {
+  const value = parseInt(els.slideSecs.value, 10);
+  return (value > 0 ? value : 15) * 1000;
+}
+
+function clearSlideTimer() {
+  if (slideTimer) {
+    clearTimeout(slideTimer);
+    slideTimer = null;
+  }
+}
+
+function setSlideEnabled() {
+  els.slide.disabled = filtered().length < 2;
+}
+
+function scheduleAdvance() {
+  clearSlideTimer();
+  if (!playing || document.hidden) return;
+  if (filtered().length < 2) return;
+  slideTimer = setTimeout(advanceSlide, slideMs());
+}
+
+function bumpTimer() {
+  slideGen += 1;
+  scheduleAdvance();
+}
+
+function setPlaying(on) {
+  playing = !!on;
+  els.slide.setAttribute("aria-pressed", playing ? "true" : "false");
+  els.slide.classList.toggle("is-playing", playing);
+  els.slide.textContent = playing ? "❚❚ Pause" : "▶ Slideshow";
+  clearSlideTimer();
+  if (playing) scheduleAdvance();
+}
+
+function toggleSlide() {
+  if (!playing && filtered().length < 2) return;
+  setPlaying(!playing);
+}
+
+function preloadVideo(src) {
+  return new Promise((resolve) => {
+    if (!preloadVideoEl) {
+      preloadVideoEl = document.createElement("video");
+      preloadVideoEl.muted = true;
+      preloadVideoEl.preload = "auto";
+      preloadVideoEl.playsInline = true;
+    }
+    let settled = false;
+    const done = () => {
+      if (settled) return;
+      settled = true;
+      resolve();
+    };
+    preloadVideoEl.addEventListener("loadeddata", done, { once: true });
+    preloadVideoEl.addEventListener("error", done, { once: true });
+    if (preloadVideoEl.getAttribute("src") !== src) {
+      preloadVideoEl.src = src;
+      preloadVideoEl.load();
+    } else if (preloadVideoEl.readyState >= 2) {
+      done();
+      return;
+    }
+    setTimeout(done, 8000);
+  });
+}
+
+async function prefetchMol(mol) {
+  const jobs = [];
+  if (mol.file && !sdfReady.has(mol.id)) {
+    jobs.push(fetch(encodePath(mol.file)).then(async (response) => {
+      if (!response.ok) return;
+      sdfReady.set(mol.id, await response.text());
+    }).catch(() => {}));
+  }
+  if (mol.video) jobs.push(preloadVideo(encodePath(mol.video)));
+  await Promise.race([
+    Promise.all(jobs),
+    new Promise((resolve) => setTimeout(resolve, 8000)),
+  ]);
+}
+
+async function advanceSlide() {
+  slideTimer = null;
+  if (!playing || document.hidden) return;
+  const list = filtered();
+  if (list.length < 2) return;
+  let index = list.findIndex((item) => item.id === state.currentId);
+  if (index < 0) index = 0;
+  const next = list[(index + 1) % list.length];
+  const gen = ++slideGen;
+  await prefetchMol(next);
+  if (gen !== slideGen || !playing || document.hidden) return;
+  select(next.id, true);
+}
+
+function toggleFav() {
+  const mol = currentMol();
+  if (!mol) return;
+  const index = filtered().findIndex((item) => item.id === mol.id);
+  if (favHas(mol.id)) favIds = favIds.filter((id) => id !== mol.id);
+  else favIds.push(mol.id);
+  saveFavs();
+  fillFavLabel();
+  if (state.category === "Favorites") {
+    const nextList = filtered();
+    if (!nextList.length) {
+      state.currentId = null;
+      renderList();
+      showEmpty();
+      bumpTimer();
+      return;
+    }
+    const next = nextList[Math.min(Math.max(index, 0), nextList.length - 1)];
+    select(next.id, true);
+    return;
+  }
+  updateFavButton(mol);
+}
+
 function showMovie(mol) {
   if (!mol.video) {
     els.movie.pause();
@@ -279,6 +513,7 @@ async function showMolecule(mol) {
   showMovie(mol);
   els.download.href = encodePath(mol.file);
   els.download.setAttribute("download", mol.file.split("/").pop());
+  updateFavButton(mol);
   els.status.hidden = false;
   els.status.textContent = "Loading structure…";
   if (!viewer) {
@@ -287,9 +522,13 @@ async function showMolecule(mol) {
     return;
   }
   try {
-    const response = await fetch(encodePath(mol.file));
-    if (!response.ok) throw new Error(String(response.status));
-    const text = await response.text();
+    let text = sdfReady.get(mol.id);
+    if (!text) {
+      const response = await fetch(encodePath(mol.file));
+      if (!response.ok) throw new Error(String(response.status));
+      text = await response.text();
+      sdfReady.set(mol.id, text);
+    }
     if (token !== loadToken) return;
     viewer.removeAllModels();
     viewer.removeAllLabels();
@@ -333,6 +572,7 @@ function select(id, scrollList) {
     if (card) scrollCardInList(card);
   }
   showMolecule(mol);
+  bumpTimer();
 }
 
 function step(delta) {
@@ -359,15 +599,8 @@ function readControls() {
   }
   renderList();
   if (state.currentId) showMolecule(state.molecules.find((item) => item.id === state.currentId));
-  else {
-    els.name.textContent = "No match";
-    els.pos.textContent = "0 of 0";
-    if (viewer) {
-      viewer.removeAllModels();
-      viewer.removeAllLabels();
-      viewer.render();
-    }
-  }
+  else showEmpty();
+  bumpTimer();
 }
 
 function initViewer() {
@@ -403,6 +636,19 @@ function bind() {
   });
   els.prev.addEventListener("click", () => step(-1));
   els.next.addEventListener("click", () => step(1));
+  els.fav.addEventListener("click", (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    toggleFav();
+  });
+  els.slide.addEventListener("click", (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    toggleSlide();
+  });
+  els.slideSecs.addEventListener("change", () => {
+    if (playing) bumpTimer();
+  });
   document.querySelectorAll("[data-style]").forEach((button) => {
     button.addEventListener("click", () => {
       state.style = button.dataset.style;
@@ -427,7 +673,18 @@ function bind() {
     } else if (event.key === "ArrowRight") {
       event.preventDefault();
       step(1);
+    } else if (event.key === "f" || event.key === "F") {
+      event.preventDefault();
+      toggleFav();
+    } else if (event.key === " " || event.key === "Spacebar") {
+      if (tag === "BUTTON") return;
+      event.preventDefault();
+      toggleSlide();
     }
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) clearSlideTimer();
+    else if (playing) scheduleAdvance();
   });
   let startX = 0;
   let startY = 0;
@@ -445,6 +702,8 @@ function bind() {
 }
 
 async function boot() {
+  loadFavs();
+  fillFavLabel();
   initViewer();
   bind();
   try {
@@ -452,6 +711,8 @@ async function boot() {
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     state.molecules = data.molecules || [];
+    pruneFavs();
+    fillFavLabel();
   } catch (error) {
     els.count.textContent = "The molecule index did not load.";
     els.status.textContent = "The molecule index did not load.";

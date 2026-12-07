@@ -125,6 +125,46 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   gap: 0 10px;
 }
 
+.slide-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin: -2px 0 10px;
+}
+
+.btn-slide {
+  flex: 1 1 auto;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 8px;
+  min-height: 40px;
+  padding: 6px 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-slide.is-playing {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: #0c4a45;
+}
+
+.btn-slide.is-playing:hover,
+.btn-slide.is-playing:focus-visible {
+  background: #14756d;
+}
+
+.btn-slide:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#slide-secs {
+  width: auto;
+  flex: 0 0 auto;
+  min-width: 4.6em;
+}
+
 .list-head {
   display: flex;
   justify-content: space-between;
@@ -218,11 +258,56 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   border-color: var(--accent);
 }
 
+.title-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
 .detail-title h2 {
   margin: 0;
   font-size: 22px;
   letter-spacing: -0.02em;
+  min-width: 0;
 }
+
+.btn-fav {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid #8eb8b2;
+  border-radius: 6px;
+  background: #f4fbfa;
+  color: #7a6a3a;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.btn-fav svg { width: 16px; height: 16px; display: block; }
+
+.btn-fav svg path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+
+.btn-fav[aria-pressed="true"] {
+  background: #fff3c4;
+  border-color: #c9a227;
+  color: #c9a227;
+}
+
+.btn-fav[aria-pressed="true"] svg path { fill: currentColor; }
+
+.btn-fav:hover, .btn-fav:focus-visible { background: #fff8dc; }
+
+.btn-fav[hidden] { display: none; }
 
 .detail-title p {
   margin: 2px 0 0;
@@ -363,6 +448,14 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   margin: 8px 0 0;
   color: var(--muted);
   font-size: 13px;
+}
+
+.empty-note {
+  background: #fde8e8;
+  border: 1px solid #e3a0a0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin: 0;
 }
 
 .props {
