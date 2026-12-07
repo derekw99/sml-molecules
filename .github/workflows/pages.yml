@@ -29,6 +29,8 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: .
+      - name: Wait for the artifact to register
+        run: sleep 15
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v5
