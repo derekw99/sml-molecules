@@ -55,6 +55,7 @@ const els = {
   fav: document.getElementById("fav"),
   slide: document.getElementById("slide"),
   slideSecs: document.getElementById("slide-secs"),
+  rand: document.getElementById("rand"),
 };
 
 const FAV_KEY = "sml_favs";
@@ -371,7 +372,18 @@ function clearSlideTimer() {
 }
 
 function setSlideEnabled() {
-  els.slide.disabled = filtered().length < 2;
+  const count = filtered().length;
+  els.slide.disabled = count < 2;
+  els.rand.disabled = count < 1;
+}
+
+function randomMolecule() {
+  const list = filtered();
+  if (list.length <= 1) return;
+  const index = list.findIndex((item) => item.id === state.currentId);
+  let next = index;
+  while (next === index) next = Math.floor(Math.random() * list.length);
+  select(list[next].id, true);
 }
 
 function scheduleAdvance() {
@@ -641,6 +653,11 @@ function bind() {
     event.stopPropagation();
     toggleFav();
   });
+  els.rand.addEventListener("click", (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    randomMolecule();
+  });
   els.slide.addEventListener("click", (event) => {
     event.preventDefault();
     event.stopPropagation();
@@ -673,6 +690,9 @@ function bind() {
     } else if (event.key === "ArrowRight") {
       event.preventDefault();
       step(1);
+    } else if (event.key === "r" || event.key === "R") {
+      event.preventDefault();
+      randomMolecule();
     } else if (event.key === "f" || event.key === "F") {
       event.preventDefault();
       toggleFav();

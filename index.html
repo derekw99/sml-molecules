@@ -10,11 +10,9 @@
 <body>
   <header class="top">
     <div class="top-inner">
-      <div>
-        <p class="eyebrow">Structure browser</p>
-        <h1>SML Molecules</h1>
-        <p class="credit">Author: Huangxin (Derek) Wang</p>
-      </div>
+      <p class="eyebrow">Structure browser</p>
+      <h1>SML Molecules</h1>
+      <p class="credit">Author: Huangxin (Derek) Wang <a href="https://derekw99.github.io/">Home</a></p>
       <p class="lede">Built coordinates, shown here in the page. Search and filters apply inside the category you pick.</p>
     </div>
   </header>
@@ -37,6 +35,7 @@
         </select>
       </label>
       <div class="slide-row">
+        <button type="button" class="btn-random" id="rand" title="Random molecule (R)">Random</button>
         <button type="button" class="btn-slide" id="slide" title="Slideshow (Space)" aria-pressed="false">▶ Slideshow</button>
         <select id="slide-secs" aria-label="Seconds between molecules" title="Seconds between molecules">
           <option value="3">3s</option>
@@ -157,7 +156,7 @@
         <button id="labels" type="button" class="on" aria-pressed="true">Atom labels</button>
         <a id="download" class="download" href="#" download>Download SDF</a>
       </div>
-      <p class="hint">Drag to rotate. Scroll or pinch to zoom. Right-drag, or two fingers, to pan. The arrows swap the molecule in this same view. ← and → do that from the keyboard. Swipe the title bar on a phone. Press F to favorite, or Space for a slideshow.</p>
+      <p class="hint">Drag to rotate. Scroll or pinch to zoom. Right-drag, or two fingers, to pan. The arrows swap the molecule in this same view. ← and → do that from the keyboard. Swipe the title bar on a phone. Press R for a random molecule, F to favorite, or Space for a slideshow.</p>
       <p id="label-note" class="hint" hidden>Labels on this large structure show heavy atoms.</p>
 
       <table class="props">
