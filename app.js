@@ -371,10 +371,38 @@ function clearSlideTimer() {
   }
 }
 
+function categoryOrder() {
+  return Array.from(els.category.options, (option) => option.value);
+}
+
+function listForCategory(category) {
+  const previous = state.category;
+  state.category = category;
+  const list = filtered();
+  state.category = previous;
+  return list;
+}
+
+function nextSlideTarget() {
+  const order = categoryOrder();
+  let start = order.indexOf(state.category);
+  if (start < 0) start = 0;
+  const list = filtered();
+  const index = list.findIndex((item) => item.id === state.currentId);
+  if (list.length && index < list.length - 1) {
+    return { category: state.category, id: list[index < 0 ? 0 : index + 1].id };
+  }
+  for (let step = 1; step <= order.length; step += 1) {
+    const category = order[(start + step) % order.length];
+    const nextList = listForCategory(category);
+    if (nextList.length) return { category, id: nextList[0].id };
+  }
+  return null;
+}
+
 function setSlideEnabled() {
-  const count = filtered().length;
-  els.slide.disabled = count < 2;
-  els.rand.disabled = count < 1;
+  els.slide.disabled = !nextSlideTarget();
+  els.rand.disabled = filtered().length < 1;
 }
 
 function randomMolecule() {
@@ -389,7 +417,7 @@ function randomMolecule() {
 function scheduleAdvance() {
   clearSlideTimer();
   if (!playing || document.hidden) return;
-  if (filtered().length < 2) return;
+  if (!nextSlideTarget()) return;
   slideTimer = setTimeout(advanceSlide, slideMs());
 }
 
@@ -408,7 +436,7 @@ function setPlaying(on) {
 }
 
 function toggleSlide() {
-  if (!playing && filtered().length < 2) return;
+  if (!playing && !nextSlideTarget()) return;
   setPlaying(!playing);
 }
 
@@ -457,15 +485,18 @@ async function prefetchMol(mol) {
 async function advanceSlide() {
   slideTimer = null;
   if (!playing || document.hidden) return;
-  const list = filtered();
-  if (list.length < 2) return;
-  let index = list.findIndex((item) => item.id === state.currentId);
-  if (index < 0) index = 0;
-  const next = list[(index + 1) % list.length];
+  const target = nextSlideTarget();
+  if (!target) return;
+  const mol = state.molecules.find((item) => item.id === target.id);
+  if (!mol) return;
   const gen = ++slideGen;
-  await prefetchMol(next);
+  await prefetchMol(mol);
   if (gen !== slideGen || !playing || document.hidden) return;
-  select(next.id, true);
+  if (target.category !== state.category) {
+    state.category = target.category;
+    els.category.value = target.category;
+  }
+  select(target.id, true);
 }
 
 function toggleFav() {
