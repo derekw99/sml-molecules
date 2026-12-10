@@ -16,6 +16,10 @@ JSON) are filed under Clusters instead of CHOPNS.
 Properties come from RDKit applied to the SMILES. When the SMILES is not
 a chemical SMILES (a peptide or polysaccharide sequence), counts are taken
 from the built atoms instead. The SDF coordinates are always SML's.
+
+Alternate names are the ``$AKA`` lines (comma-separated aliases on one
+line, or several lines). ``$PHYP`` and ``$CHMP`` are copied as written.
+A ``{name}.jpg`` next to the structure is copied to ``molecules/images/``.
 """
 
 from __future__ import annotations
@@ -58,6 +62,7 @@ SUMMARY_RE = re.compile(r"(?m)^summary:\s*(.+?)\s*$")
 ISSUE_RE = re.compile(r"^\*\*(ERROR|WARN)\*\*\s*(.*\S)\s*$")
 MOL_LINE_RE = re.compile(r"(?m)^\$MOL\b")
 SML_LINE_RE = re.compile(r"(?m)^\$SML\s+(\S.*?)\s*$")
+TAG_RE = re.compile(r"^(\$[A-Za-z0-9_+-]+)\s*(.*)$")
 
 
 def norm_elem(value) -> str:
@@ -265,6 +270,68 @@ def mol_smiles(text: str | None) -> str | None:
     return smiles or None
 
 
+def mol_tags(text: str | None) -> dict[str, list[str]]:
+    """$TAG lines the way make_molecules.parse_mol reads them."""
+    tags: dict[str, list[str]] = {}
+    if not text:
+        return tags
+    for line in text.splitlines():
+        raw = line.strip()
+        if not raw.startswith("$"):
+            continue
+        match = TAG_RE.match(raw)
+        if not match:
+            continue
+        tags.setdefault(match.group(1), []).append(match.group(2).strip())
+    return tags
+
+
+def mol_aliases(tags: dict[str, list[str]]) -> list[str]:
+    """$AKA aliases. Several names on one line are separated by a comma and a space.
+
+    A comma inside a name, as in 2,2'-dithiodiethanol, is not followed by a space.
+    """
+    names = []
+    seen = set()
+    for raw in tags.get("$AKA", []):
+        for part in re.split(r",\s+", raw):
+            name = part.strip()
+            key = name.casefold()
+            if name and key not in seen:
+                seen.add(key)
+                names.append(name)
+    return names
+
+
+def mol_prose(tags: dict[str, list[str]], key: str) -> str:
+    parts = [part.strip() for part in tags.get(key, []) if part and part.strip()]
+    return " ".join(parts)
+
+
+def find_source_jpg(json_path: Path) -> Path | None:
+    """{name}.jpg written next to the structure, the same stem as the mp4."""
+    for ext in (".jpg", ".jpeg", ".JPG", ".JPEG"):
+        direct = json_path.with_suffix(ext)
+        if direct.is_file():
+            return direct
+    want = json_path.stem.casefold()
+    for path in json_path.parent.iterdir():
+        if path.suffix.lower() in {".jpg", ".jpeg"} and path.stem.casefold() == want:
+            return path
+    return None
+
+
+def copy_jpg(out: Path, directory: str, stem: str, json_path: Path) -> str | None:
+    dest = out / "molecules" / "images" / directory / f"{stem}.jpg"
+    src = find_source_jpg(json_path)
+    if src is None:
+        dest.unlink(missing_ok=True)
+        return None
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(src, dest)
+    return dest.relative_to(out).as_posix()
+
+
 def parse_eval(text: str | None):
     """Return verdict, the eval summary line, and tagged problem lines.
 
@@ -456,7 +523,8 @@ def export_dir(root: Path, directory: str, structures: Path, out: Path):
         rel = Path("molecules") / "structures" / directory / f"{stem}.sdf"
         write_sdf(structures / directory / f"{stem}.sdf", display_name(doc, mol_text, stem), atoms, bonds)
         labels, specials = atom_labels_and_specials(atoms)
-        exported.append({
+        tags = mol_tags(mol_text)
+        record = {
             "id": f"{directory}/{stem}",
             "name": display_name(doc, mol_text, stem),
             "category": category_of(directory, mol_text, frags),
@@ -480,7 +548,20 @@ def export_dir(root: Path, directory: str, structures: Path, out: Path):
             "atom_labels": labels,
             "special_types": specials,
             "video": movie_rel(out, directory, stem, path),
-        })
+        }
+        aliases = mol_aliases(tags)
+        if aliases:
+            record["aka"] = aliases
+        phyp = mol_prose(tags, "$PHYP")
+        if phyp:
+            record["phyp"] = phyp
+        chmp = mol_prose(tags, "$CHMP")
+        if chmp:
+            record["chmp"] = chmp
+        jpg = copy_jpg(out, directory, stem, path)
+        if jpg:
+            record["jpg"] = jpg
+        exported.append(record)
     for mol_path in mol_paths:
         if mol_path.stem.casefold() in built_keys:
             continue
