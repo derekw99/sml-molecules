@@ -36,6 +36,7 @@ const els = {
   name: document.getElementById("mol-name"),
   aka: document.getElementById("mol-aka"),
   formula: document.getElementById("mol-formula"),
+  rings: document.getElementById("mol-rings"),
   extra: document.getElementById("mol-extra"),
   cameo: document.getElementById("cameo"),
   cameoImg: document.getElementById("cameo-img"),
@@ -162,9 +163,11 @@ function matches(mol) {
   } else if (state.category !== "All" && mol.category !== state.category) return false;
   const query = state.query.trim();
   if (query) {
-    const nameHit = mol.name.toLowerCase().includes(query.toLowerCase());
+    const needle = query.toLowerCase();
+    const nameHit = mol.name.toLowerCase().includes(needle);
+    const fileHit = fileName(mol).toLowerCase().includes(needle);
     const smilesHit = (mol.smiles || "").includes(query);
-    if (!nameHit && !smilesHit) return false;
+    if (!nameHit && !fileHit && !smilesHit) return false;
   }
   const rings = mol.ring_count || 0;
   if (state.hasRings === "yes" && rings < 1) return false;
@@ -200,16 +203,11 @@ function renderList() {
     button.setAttribute("role", "listitem");
     button.dataset.id = mol.id;
     const name = document.createElement("strong");
-    name.textContent = mol.name;
-    const meta = document.createElement("span");
-    meta.className = "meta";
-    const bits = [mol.category, mol.formula || ""];
-    if (mol.ring_count) bits.push(`${mol.ring_count} ring${mol.ring_count === 1 ? "" : "s"}`);
-    meta.textContent = bits.filter(Boolean).join(" · ");
+    name.textContent = fileName(mol);
     const pill = document.createElement("span");
     pill.className = "pill " + verdictClass(mol.verdict);
     pill.textContent = verdictText(mol.verdict);
-    button.append(name, pill, meta);
+    button.append(name, pill);
     button.addEventListener("click", () => select(mol.id, true));
     fragment.appendChild(button);
   }
@@ -371,6 +369,19 @@ function clearStage() {
   els.status.hidden = true;
 }
 
+function fileName(mol) {
+  const id = mol && mol.id ? String(mol.id) : "";
+  const slash = id.lastIndexOf("/");
+  return slash >= 0 ? id.slice(slash + 1) : id;
+}
+
+function ringLabel(mol) {
+  const count = mol.ring_count || 0;
+  const sizes = (mol.ring_sizes || []).filter((size) => size).join(", ");
+  const noun = count === 1 ? "ring" : "rings";
+  return sizes ? `${count} ${noun} (${sizes})` : `${count} ${noun}`;
+}
+
 function fieldText(value) {
   if (Array.isArray(value)) return value.map((item) => String(item).trim()).filter(Boolean).join(", ");
   if (value == null) return "";
@@ -384,6 +395,9 @@ function fillInfo(mol) {
   const formula = fieldText(mol.formula);
   els.formula.hidden = !formula;
   els.formula.textContent = formula;
+  const rings = ringLabel(mol);
+  els.rings.hidden = false;
+  els.rings.textContent = rings;
   const phyp = fieldText(mol.phyp);
   const chmp = fieldText(mol.chmp);
   const bits = [];
@@ -411,6 +425,8 @@ function clearInfo() {
   els.aka.textContent = "";
   els.formula.hidden = true;
   els.formula.textContent = "";
+  els.rings.hidden = true;
+  els.rings.textContent = "";
   els.extra.hidden = true;
   els.extra.textContent = "";
   els.cameo.hidden = true;
@@ -422,7 +438,7 @@ function clearInfo() {
 function showEmpty() {
   const noneSaved = state.category === "Favorites" && !favIds.length;
   els.name.textContent = noneSaved ? "No favorites yet" : "No match";
-  els.pos.textContent = "0 of 0";
+  els.pos.textContent = "0 / 0";
   clearInfo();
   updateFavButton(null);
   clearStage();
@@ -619,7 +635,7 @@ async function showMolecule(mol) {
   els.name.textContent = mol.name;
   const list = filtered();
   const index = list.findIndex((item) => item.id === mol.id);
-  els.pos.textContent = index >= 0 ? `${index + 1} of ${list.length}` : `— of ${list.length}`;
+  els.pos.textContent = index >= 0 ? `${index + 1} / ${list.length}` : `— / ${list.length}`;
   fillInfo(mol);
   fillProps(mol);
   renderSpecials(mol);

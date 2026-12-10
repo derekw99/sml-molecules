@@ -270,13 +270,25 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   align-self: start;
 }
 
-.info-row {
-  display: flex;
+.info-block {
+  display: grid;
+  grid-template-columns: auto auto auto minmax(0, 1fr) auto;
+  gap: 8px;
   align-items: center;
+  min-width: 0;
+  margin-bottom: 8px;
+}
+
+.info-copy {
+  min-width: 0;
+}
+
+.info-line {
+  display: flex;
+  align-items: baseline;
   gap: 8px;
   min-width: 0;
-  min-height: 40px;
-  margin-bottom: 8px;
+  flex-wrap: wrap;
 }
 
 .nav-pair {
@@ -285,7 +297,7 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   flex: none;
 }
 
-.info-row .step {
+.info-block .step {
   width: 36px;
   height: 36px;
   min-height: 36px;
@@ -297,7 +309,7 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   border-color: var(--accent);
 }
 
-.info-row h2 {
+.info-line h2 {
   margin: 0;
   font-size: 18px;
   letter-spacing: -0.02em;
@@ -309,47 +321,55 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   white-space: nowrap;
 }
 
-.aka, .formula, .extra, .pos {
+.aka, .formula, .rings, .pos {
   margin: 0;
   white-space: nowrap;
 }
 
-.aka, .extra, .pos {
+.aka, .rings, .pos {
   color: var(--muted);
   font-size: 12px;
 }
 
-.formula {
+.pos {
+  font-variant-numeric: tabular-nums;
+}
+
+.formula, .rings {
   font-size: 14px;
   font-variant-numeric: tabular-nums;
 }
 
 .extra {
-  font-size: 11px;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  margin: 4px 0 0;
+  padding: 4px 8px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+  background: #f4f7f8;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  white-space: normal;
 }
 
-.aka[hidden], .formula[hidden], .extra[hidden], .cameo[hidden] { display: none; }
+.aka[hidden], .formula[hidden], .rings[hidden], .extra[hidden], .cameo[hidden] { display: none; }
 
 .cameo {
-  margin-left: auto;
   flex: none;
-  height: 36px;
+  height: 84px;
   display: flex;
   align-items: center;
 }
 
 .cameo img {
-  height: 36px;
+  height: 84px;
   width: auto;
-  max-width: 72px;
+  max-width: 150px;
   object-fit: contain;
   display: block;
   background: white;
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
 .btn-fav {
@@ -640,7 +660,7 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   .viewer { height: 62vh; min-height: 280px; }
   .movie-wrap { height: auto; }
   .download { margin-left: 0; }
-  .info-row h2 { font-size: 16px; }
+  .info-line h2 { font-size: 16px; }
 }
 
 @media (max-width: 520px) {

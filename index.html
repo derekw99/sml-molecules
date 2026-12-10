@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SML Molecules</title>
   <meta name="description" content="Browse 3D structures built by SML. The viewer is on this page.">
-  <link rel="stylesheet" href="styles.css?v=20261210">
+  <link rel="stylesheet" href="styles.css?v=20261210b">
 </head>
 <body>
   <header class="top">
@@ -49,7 +49,7 @@
       </div>
       <label class="field">
         <span>Search</span>
-        <input id="search" type="search" placeholder="Name or SMILES" autocomplete="off" enterkeyhint="search">
+        <input id="search" type="search" placeholder="File, name, or SMILES" autocomplete="off" enterkeyhint="search">
       </label>
       <div class="filters">
         <label class="field">
@@ -120,7 +120,7 @@
     </section>
 
     <section class="detail" aria-label="Molecule">
-      <div class="info-row" id="browse-bar">
+      <div class="info-block" id="browse-bar">
         <div class="nav-pair">
           <button id="prev" type="button" class="step" aria-label="Previous molecule">←</button>
           <button id="next" type="button" class="step" aria-label="Next molecule">→</button>
@@ -130,11 +130,16 @@
             <path d="M12 3.6l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 16.9l-4.8 2.46.92-5.34-3.88-3.78 5.36-.78z"/>
           </svg>
         </button>
-        <h2 id="mol-name">Select a molecule</h2>
-        <p id="mol-aka" class="aka" hidden></p>
-        <p id="mol-formula" class="formula" hidden></p>
-        <p id="mol-extra" class="extra" hidden></p>
         <p id="mol-pos" class="pos" aria-live="polite"></p>
+        <div class="info-copy">
+          <div class="info-line">
+            <h2 id="mol-name">Select a molecule</h2>
+            <p id="mol-aka" class="aka" hidden></p>
+            <p id="mol-formula" class="formula" hidden></p>
+            <p id="mol-rings" class="rings" hidden></p>
+          </div>
+          <p id="mol-extra" class="extra" hidden></p>
+        </div>
         <a id="cameo" class="cameo" hidden target="_blank" rel="noopener">
           <img id="cameo-img" alt="">
         </a>
@@ -181,6 +186,6 @@
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/3Dmol/2.4.2/3Dmol-min.js"></script>
-  <script src="app.js?v=20261210"></script>
+  <script src="app.js?v=20261210b"></script>
 </body>
 </html>
