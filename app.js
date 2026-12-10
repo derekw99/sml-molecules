@@ -73,9 +73,24 @@ let preloadVideoEl = null;
 
 let viewer = null;
 let loadToken = 0;
+let assetVersion = "";
 
 function encodePath(path) {
-  return path.split("/").map(encodeURIComponent).join("/");
+  const encoded = String(path).split("/").map(encodeURIComponent).join("/");
+  if (!assetVersion || encoded.includes("?")) return encoded;
+  return encoded + "?v=" + encodeURIComponent(assetVersion);
+}
+
+async function loadAssetVersion() {
+  try {
+    const response = await fetch("molecules/version.json", { cache: "no-store" });
+    if (!response.ok) return;
+    const data = await response.json();
+    const stamp = data && (data.version || data.stamp);
+    if (stamp) assetVersion = String(stamp);
+  } catch (error) {
+    assetVersion = "";
+  }
 }
 
 function verdictClass(verdict) {
@@ -812,8 +827,10 @@ async function boot() {
   fillFavLabel();
   initViewer();
   bind();
+  await loadAssetVersion();
   try {
-    const response = await fetch("molecules/index.json?v=20261210");
+    const indexUrl = assetVersion ? encodePath("molecules/index.json") : "molecules/index.json";
+    const response = await fetch(indexUrl, assetVersion ? undefined : { cache: "no-store" });
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     state.molecules = data.molecules || [];

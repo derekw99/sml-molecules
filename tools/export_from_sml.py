@@ -20,6 +20,8 @@ from the built atoms instead. The SDF coordinates are always SML's.
 Alternate names are the ``$AKA`` lines (comma-separated aliases on one
 line, or several lines). ``$PHYP`` and ``$CHMP`` are copied as written.
 A ``{name}.jpg`` next to the structure is copied to ``molecules/images/``.
+Each run also writes ``molecules/version.json``. The site uses that stamp
+so a normal reload fetches the new index and media.
 """
 
 from __future__ import annotations
@@ -31,6 +33,7 @@ import shutil
 import subprocess
 import sys
 from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
 
 from rdkit import Chem, RDLogger
@@ -583,6 +586,16 @@ def export_dir(root: Path, directory: str, structures: Path, out: Path):
     return exported, skipped, failures
 
 
+def write_version(out: Path) -> str:
+    """Stamp under molecules/ so a publish can refresh browsers without editing the page."""
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    path = out / "molecules" / "version.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"version": stamp}, indent=2) + "\n", encoding="utf-8")
+    print(f"wrote {path} {stamp}")
+    return stamp
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sml", type=Path, help="path to a local SML checkout")
@@ -613,6 +626,7 @@ def main(argv=None) -> int:
     }
     index_path = out / "molecules" / "index.json"
     index_path.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
+    write_version(out)
     counts = Counter(item["category"] for item in molecules)
     print(f"wrote {len(molecules)} molecules to {index_path}")
     for name in CATEGORY_ORDER:
