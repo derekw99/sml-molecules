@@ -34,6 +34,11 @@ const els = {
   count: document.getElementById("count"),
   results: document.getElementById("results"),
   name: document.getElementById("mol-name"),
+  aka: document.getElementById("mol-aka"),
+  formula: document.getElementById("mol-formula"),
+  extra: document.getElementById("mol-extra"),
+  cameo: document.getElementById("cameo"),
+  cameoImg: document.getElementById("cameo-img"),
   pos: document.getElementById("mol-pos"),
   prev: document.getElementById("prev"),
   next: document.getElementById("next"),
@@ -351,10 +356,59 @@ function clearStage() {
   els.status.hidden = true;
 }
 
+function fieldText(value) {
+  if (Array.isArray(value)) return value.map((item) => String(item).trim()).filter(Boolean).join(", ");
+  if (value == null) return "";
+  return String(value).trim();
+}
+
+function fillInfo(mol) {
+  const aka = fieldText(mol.aka != null ? mol.aka : mol.aliases);
+  els.aka.hidden = !aka;
+  els.aka.textContent = aka ? `AKA ${aka}` : "";
+  const formula = fieldText(mol.formula);
+  els.formula.hidden = !formula;
+  els.formula.textContent = formula;
+  const phyp = fieldText(mol.phyp);
+  const chmp = fieldText(mol.chmp);
+  const bits = [];
+  if (phyp) bits.push(`PHYP ${phyp}`);
+  if (chmp) bits.push(`CHMP ${chmp}`);
+  els.extra.hidden = !bits.length;
+  els.extra.textContent = bits.join(" · ");
+  const jpg = fieldText(mol.jpg || mol.image);
+  if (jpg) {
+    const src = encodePath(jpg);
+    els.cameo.hidden = false;
+    els.cameo.href = src;
+    els.cameoImg.src = src;
+    els.cameoImg.alt = `${mol.name} preview`;
+  } else {
+    els.cameo.hidden = true;
+    els.cameo.removeAttribute("href");
+    els.cameoImg.removeAttribute("src");
+    els.cameoImg.alt = "";
+  }
+}
+
+function clearInfo() {
+  els.aka.hidden = true;
+  els.aka.textContent = "";
+  els.formula.hidden = true;
+  els.formula.textContent = "";
+  els.extra.hidden = true;
+  els.extra.textContent = "";
+  els.cameo.hidden = true;
+  els.cameo.removeAttribute("href");
+  els.cameoImg.removeAttribute("src");
+  els.cameoImg.alt = "";
+}
+
 function showEmpty() {
   const noneSaved = state.category === "Favorites" && !favIds.length;
   els.name.textContent = noneSaved ? "No favorites yet" : "No match";
   els.pos.textContent = "0 of 0";
+  clearInfo();
   updateFavButton(null);
   clearStage();
 }
@@ -551,6 +605,7 @@ async function showMolecule(mol) {
   const list = filtered();
   const index = list.findIndex((item) => item.id === mol.id);
   els.pos.textContent = index >= 0 ? `${index + 1} of ${list.length}` : `— of ${list.length}`;
+  fillInfo(mol);
   fillProps(mol);
   renderSpecials(mol);
   showMovie(mol);

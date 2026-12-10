@@ -120,20 +120,24 @@
     </section>
 
     <section class="detail" aria-label="Molecule">
-      <div class="detail-bar" id="browse-bar">
-        <button id="prev" type="button" class="step" aria-label="Previous molecule">←</button>
-        <div class="detail-title">
-          <div class="title-line">
-            <button type="button" class="btn-fav" id="fav" title="Add to favorites (F)" aria-label="Add to favorites" aria-pressed="false" hidden>
-              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
-                <path d="M12 3.6l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 16.9l-4.8 2.46.92-5.34-3.88-3.78 5.36-.78z"/>
-              </svg>
-            </button>
-            <h2 id="mol-name">Select a molecule</h2>
-          </div>
-          <p id="mol-pos" aria-live="polite"></p>
+      <div class="info-row" id="browse-bar">
+        <div class="nav-pair">
+          <button id="prev" type="button" class="step" aria-label="Previous molecule">←</button>
+          <button id="next" type="button" class="step" aria-label="Next molecule">→</button>
         </div>
-        <button id="next" type="button" class="step" aria-label="Next molecule">→</button>
+        <button type="button" class="btn-fav" id="fav" title="Add to favorites (F)" aria-label="Add to favorites" aria-pressed="false" hidden>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path d="M12 3.6l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 16.9l-4.8 2.46.92-5.34-3.88-3.78 5.36-.78z"/>
+          </svg>
+        </button>
+        <h2 id="mol-name">Select a molecule</h2>
+        <p id="mol-aka" class="aka" hidden></p>
+        <p id="mol-formula" class="formula" hidden></p>
+        <p id="mol-extra" class="extra" hidden></p>
+        <p id="mol-pos" class="pos" aria-live="polite"></p>
+        <a id="cameo" class="cameo" hidden target="_blank" rel="noopener">
+          <img id="cameo-img" alt="">
+        </a>
       </div>
 
       <div class="view-row">
