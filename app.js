@@ -813,7 +813,7 @@ async function boot() {
   initViewer();
   bind();
   try {
-    const response = await fetch("molecules/index.json");
+    const response = await fetch("molecules/index.json?v=20261210");
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     state.molecules = data.molecules || [];
