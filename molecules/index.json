@@ -9211,8 +9211,8 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 3,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.4%, max angle diff 13.1%; first issue: angle C4-N16-H31  111.0  125.2  -11.3%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.4%, max angle diff 9.9%; first issue: angle C2-C1-S8  101.0  107.4  -5.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -9249,14 +9249,6 @@
         {
           "level": "WARN",
           "text": "angle C4-N16-C17  116.7  109.2  +6.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-N16-H31  111.0  125.2  -11.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C17-N16-H31  132.2  116.9  +13.1%  [calc]"
         }
       ],
       "file": "molecules/structures/data/biotin.sdf",
@@ -11089,20 +11081,12 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 1,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 1.6%, max angle diff 5.1%; first issue: clash C3...H22 2.36 A (1-6)",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 1.6%, max angle diff 5.1%; first issue: angle C6-C5-C9  109.3  115.2  -5.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C6-C5-C9  109.4  115.2  -5.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C3...H22 2.36 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C4...H22 2.30 A (1-5)"
+          "text": "angle C6-C5-C9  109.3  115.2  -5.1%  [calc]"
         }
       ],
       "file": "molecules/structures/data/carvone.sdf",
@@ -53880,8 +53864,8 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 1,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.1%, max angle diff 16.9%; first issue: angle C20-N22-H42  136.3  116.6  +16.9%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.1%, max angle diff 7.7%; first issue: angle H17-C16-N22  113.2  106.6  +6.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -53889,11 +53873,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle C16-N22-H42  114.9  123.7  -7.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C20-N22-H42  136.3  116.6  +16.9%  [calc]"
+          "text": "angle C20-N22-H42  125.6  116.6  +7.7%  [calc]"
         }
       ],
       "file": "molecules/structures/med/zolmitriptan.sdf",
