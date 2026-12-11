@@ -141,22 +141,6 @@
           "text": "clash C7...H25 1.70 A (1-4)"
         },
         {
-          "level": "ERROR",
-          "text": "clash H12...H20 1.76 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H12...H26 1.85 A (1-7)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H13...H20 1.78 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H20...H25 1.72 A (1-5)"
-        },
-        {
           "level": "WARN",
           "text": ".info reports: Error? ring#2 num_fixed=1 strains=0.2638"
         },
@@ -9089,14 +9073,6 @@
           "text": "clash C10...H15 2.32 A (1-5)"
         },
         {
-          "level": "ERROR",
-          "text": "clash H15...H26 1.66 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H18...H22 1.75 A (1-6)"
-        },
-        {
           "level": "WARN",
           "text": ".info reports: Error? ring#1 num_fixed=1 strains=0.2638"
         },
@@ -9369,8 +9345,8 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.8%, max angle diff 0.8%; first issue: clash H13...H22 1.79 A (1-6)",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 4.8%, max angle diff 4.7%; first issue: bond order mismatch C6-C7 sml 0 vs SMILES 1",
       "eval_issues": [
         {
           "level": "WARN",
@@ -9383,14 +9359,6 @@
         {
           "level": "WARN",
           "text": "overall shape sml planar, ref 3D (extended)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H13...H22 1.79 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H17...H18 1.74 A (1-6)"
         }
       ],
       "file": "molecules/structures/data/biphenyl.sdf",
@@ -9603,10 +9571,6 @@
         {
           "level": "ERROR",
           "text": "clash O9...H12 2.17 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H14...H22 1.70 A (1-6)"
         },
         {
           "level": "WARN",
@@ -11139,10 +11103,6 @@
         {
           "level": "ERROR",
           "text": "clash C4...H22 2.30 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H16...H22 1.86 A (1-6)"
         }
       ],
       "file": "molecules/structures/data/carvone.sdf",
@@ -11439,27 +11399,11 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H22...H74 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C27...H55 2.28 A (1-6)"
         },
         {
           "level": "ERROR",
           "text": "clash H55...H62 1.56 A (1-7)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H57...H63 1.71 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H65...H71 1.73 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H66...H71 1.72 A (1-6)"
         },
         {
           "level": "ERROR",
@@ -11988,22 +11932,9 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 1.1%, max angle diff 2.7%; first issue: clash H15...H19 1.85 A (1-6)",
-      "eval_issues": [
-        {
-          "level": "ERROR",
-          "text": "clash H15...H19 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H19...H28 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H23...H28 1.85 A (1-6)"
-        }
-      ],
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 1.1%, max angle diff 2.7%; no issues",
+      "eval_issues": [],
       "file": "molecules/structures/data/decalin1.sdf",
       "structure_atoms": 28,
       "fragment_count": 1,
@@ -13188,18 +13119,6 @@
         {
           "level": "ERROR",
           "text": "clash C7...H14 2.21 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H9...H14 1.84 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H11...H19 1.76 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H14...H21 1.84 A (1-6)"
         },
         {
           "level": "WARN",
@@ -21901,8 +21820,8 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 2,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.0%, max angle diff 7.0%; first issue: clash H17...H23 1.79 A (1-6)",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 7.0%; first issue: angle C5-C6-C11  106.8  114.3  -6.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -21915,10 +21834,6 @@
         {
           "level": "WARN",
           "text": "angle C6-C8-C10  109.5  116.0  -5.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H17...H23 1.79 A (1-6)"
         }
       ],
       "file": "molecules/structures/data/menthone.sdf",
@@ -26552,18 +26467,9 @@
       ],
       "aromatic_rings": 5,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.0%, max angle diff 2.1%; first issue: clash H21...H27 1.73 A (1-6)",
-      "eval_issues": [
-        {
-          "level": "ERROR",
-          "text": "clash H21...H27 1.73 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H26...H32 1.73 A (1-6)"
-        }
-      ],
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 4.0%, max angle diff 3.7%; no issues",
+      "eval_issues": [],
       "file": "molecules/structures/data/perylene.sdf",
       "structure_atoms": 32,
       "fragment_count": 1,
@@ -28089,59 +27995,59 @@
       "aromatic_rings": 5,
       "chiral_centers": 4,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 5.1%, max angle diff 19.1%; first issue: angle P5-P4-P7  93.4  82.0  +13.9%  [calc]",
+      "eval_summary": "ERROR; max bond diff 5.5%, max angle diff 13.4%; first issue: angle P4-P5-S6  76.0  87.8  -13.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond P4-P7  2.228  2.348  -5.1%  [calc]"
+          "text": "bond P2-P5  2.225  2.347  -5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle S3-P2-P5  91.7  84.9  +8.1%  [calc]"
+          "text": "bond P4-P7  2.220  2.348  -5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle P2-S3-P4  84.8  90.0  -5.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle P5-P4-P7  93.4  82.0  +13.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle P4-P5-S6  71.0  87.8  -19.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle P5-S6-P7  101.2  90.0  +12.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle P4-P7-S6  71.1  84.8  -16.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 4-ring (aromatic) [S6 P5 P4 P7]: max out-of-plane 0.372 A (ref 0.310); conformation sml puckered, ref puckered; max ring-bond diff 5.1%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 4-ring (aromatic) [S3 P2 P5 P4]: max out-of-plane 0.271 A (ref 0.309); conformation sml puckered, ref puckered; max ring-bond diff 5.0%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 S6 P5 P2]: max out-of-plane 0.555 A (ref 0.626); conformation sml envelope, ref twist; max ring-bond diff 5.0%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 P4 P5 P2]: max out-of-plane 0.744 A (ref 0.816); conformation sml envelope, ref twist; max ring-bond diff 5.1%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 P4 S3 P2]: max out-of-plane 0.703 A (ref 0.628); conformation sml envelope, ref twist; max ring-bond diff 5.1%"
+          "text": "angle S3-P2-P5  91.8  84.9  +8.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#5 num_fixed=2 strains=1.7132"
+          "text": "angle S3-P4-P7  97.7  103.0  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle P2-P5-S6  110.4  103.0  +7.1%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle P4-P5-S6  76.0  87.8  -13.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle P4-P7-S6  76.1  84.8  -10.3%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "non-planar aromatic ring: 4-ring (aromatic) [S6 P5 P4 P7]: max out-of-plane 0.426 A (ref 0.310); conformation sml puckered, ref puckered; max ring-bond diff 5.5%"
+        },
+        {
+          "level": "ERROR",
+          "text": "non-planar aromatic ring: 4-ring (aromatic) [S3 P2 P5 P4]: max out-of-plane 0.230 A (ref 0.309); conformation sml puckered, ref puckered; max ring-bond diff 5.2%"
+        },
+        {
+          "level": "ERROR",
+          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 S6 P5 P2]: max out-of-plane 0.575 A (ref 0.626); conformation sml envelope, ref twist; max ring-bond diff 5.2%"
+        },
+        {
+          "level": "ERROR",
+          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 P4 P5 P2]: max out-of-plane 0.819 A (ref 0.816); conformation sml twist, ref twist; max ring-bond diff 5.5%"
+        },
+        {
+          "level": "ERROR",
+          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 P4 S3 P2]: max out-of-plane 0.672 A (ref 0.628); conformation sml twist, ref twist; max ring-bond diff 5.5%"
+        },
+        {
+          "level": "WARN",
+          "text": ".info reports: Error? ring#5 num_fixed=2 strains=1.5740"
         },
         {
           "level": "WARN",
@@ -28149,7 +28055,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 3814.0 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 3831.4 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/P4S3.sdf",
@@ -30807,10 +30713,6 @@
         {
           "level": "ERROR",
           "text": "clash H8...H11 0.91 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H9...H13 1.66 A (1-5)"
         },
         {
           "level": "WARN",
@@ -34684,24 +34586,12 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 1.3%, max angle diff 2.8%; first issue: clash H11...H21 1.85 A (1-6)",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 1.3%, max angle diff 2.8%; first issue: ring conformation differs from ref: 6-ring (non-aromatic) [C1 C10 C5 C4 C3 C2]: max out-of-plane 0.253 A (ref 0.399); conformation sml chair, ref twist-boat; max ring-bond diff 1.3%",
       "eval_issues": [
         {
           "level": "WARN",
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C1 C10 C5 C4 C3 C2]: max out-of-plane 0.253 A (ref 0.399); conformation sml chair, ref twist-boat; max ring-bond diff 1.3%"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H11...H21 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H11...H25 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H16...H21 1.85 A (1-6)"
         }
       ],
       "file": "molecules/structures/data/decalin2.sdf",
@@ -35395,7 +35285,7 @@
         },
         {
           "level": "ERROR",
-          "text": "... 10 more clashes"
+          "text": "... 5 more clashes"
         },
         {
           "level": "WARN",
@@ -37061,15 +36951,15 @@
       "aromatic_rings": 4,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 1.7%, max angle diff 0.8%; first issue: .info reports: Error? ring#2 num_fixed=1 strains=1.3567",
+      "eval_summary": "MINOR; max bond diff 1.6%, max angle diff 0.7%; first issue: .info reports: Error? ring#2 num_fixed=1 strains=2.0413",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=1 strains=1.3567"
+          "text": ".info reports: Error? ring#2 num_fixed=1 strains=2.0413"
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 1003.7 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 944.2 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/P4.sdf",
@@ -39067,7 +38957,7 @@
         },
         {
           "level": "ERROR",
-          "text": "... 3 more clashes"
+          "text": "... 2 more clashes"
         },
         {
           "level": "ERROR",
@@ -39531,15 +39421,7 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H12...H55 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C15...H34 1.94 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H16...H34 1.81 A (1-6)"
         },
         {
           "level": "ERROR",
@@ -39726,10 +39608,6 @@
         {
           "level": "WARN",
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C15 C17 C18 C19 C11 C13]: max out-of-plane 0.469 A (ref 0.280); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.4%"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H14...H53 1.84 A (1-7)"
         },
         {
           "level": "ERROR",
@@ -39961,10 +39839,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H6...H46 1.76 A (1-5)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C7...H51 1.88 A (1-5)"
         },
         {
@@ -39974,10 +39848,6 @@
         {
           "level": "ERROR",
           "text": "clash H8...H51 1.58 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H8...H57 1.87 A (1-6)"
         },
         {
           "level": "ERROR",
@@ -40021,7 +39891,15 @@
         },
         {
           "level": "ERROR",
-          "text": "... 6 more clashes"
+          "text": "clash O30...H52 1.55 A (1-6)"
+        },
+        {
+          "level": "ERROR",
+          "text": "clash O30...H56 1.97 A (1-6)"
+        },
+        {
+          "level": "ERROR",
+          "text": "... 2 more clashes"
         },
         {
           "level": "WARN",
@@ -40388,10 +40266,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H26...H79 1.72 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash O36...C70 2.53 A (1-5)"
         },
         {
@@ -40432,7 +40306,11 @@
         },
         {
           "level": "ERROR",
-          "text": "... 19 more clashes"
+          "text": "clash C52...C65 2.86 A (1-5)"
+        },
+        {
+          "level": "ERROR",
+          "text": "... 13 more clashes"
         },
         {
           "level": "ERROR",
@@ -41324,14 +41202,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H8...H45 1.64 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H8...H66 1.86 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C15...H44 2.23 A (1-5)"
         },
         {
@@ -41550,19 +41420,11 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H29...H33 1.78 A (1-7)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H30...H33 1.79 A (1-8)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash H31...H33 0.80 A (1-8)"
         },
         {
           "level": "ERROR",
-          "text": "... 1 more clashes"
+          "text": "clash H32...H33 1.32 A (1-8)"
         }
       ],
       "file": "molecules/structures/med/entacapone.sdf",
@@ -41915,7 +41777,7 @@
         },
         {
           "level": "ERROR",
-          "text": "... 11 more clashes"
+          "text": "... 7 more clashes"
         },
         {
           "level": "ERROR",
@@ -42258,22 +42120,6 @@
           "text": "clash H6...H10 1.17 A (1-5)"
         },
         {
-          "level": "ERROR",
-          "text": "clash H8...H27 1.69 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H27...H31 1.80 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H30...H41 1.80 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H31...H41 1.74 A (1-6)"
-        },
-        {
           "level": "WARN",
           "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
         }
@@ -42486,22 +42332,6 @@
         {
           "level": "ERROR",
           "text": "clash H6...H10 1.17 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H8...H28 1.69 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H28...H32 1.81 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H31...H43 1.80 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H32...H43 1.72 A (1-6)"
         },
         {
           "level": "WARN",
@@ -42777,19 +42607,19 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H8...H45 1.84 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H10...H29 1.76 A (1-5)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C18...C22 2.39 A (1-4)"
         },
         {
           "level": "ERROR",
-          "text": "... 5 more clashes"
+          "text": "clash C24...H28 2.16 A (1-7)"
+        },
+        {
+          "level": "ERROR",
+          "text": "clash C25...H28 1.91 A (1-8)"
+        },
+        {
+          "level": "ERROR",
+          "text": "... 1 more clashes"
         },
         {
           "level": "WARN",
@@ -43128,14 +42958,6 @@
         {
           "level": "ERROR",
           "text": "clash C27...H57 2.37 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H59...H69 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H60...H68 1.82 A (1-7)"
         }
       ],
       "file": "molecules/structures/med/fexofenadine.sdf",
@@ -43402,10 +43224,6 @@
         {
           "level": "ERROR",
           "text": "clash C1...C15 2.50 A (1-4)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H8...H35 1.66 A (1-6)"
         },
         {
           "level": "ERROR",
@@ -44158,8 +43976,8 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.7%, max angle diff 5.5%; first issue: clash H15...H24 1.85 A (1-6)",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.7%, max angle diff 5.5%; first issue: angle C4-C7-C8  109.5  115.8  -5.5%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -44172,14 +43990,6 @@
         {
           "level": "WARN",
           "text": "angle H28-N12-H29  110.0  104.6  +5.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H15...H24 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H22...H24 1.85 A (1-6)"
         }
       ],
       "file": "molecules/structures/med/gabapentin.sdf",
@@ -44575,7 +44385,7 @@
         },
         {
           "level": "ERROR",
-          "text": "... 100 more clashes"
+          "text": "... 98 more clashes"
         },
         {
           "level": "WARN",
@@ -45937,10 +45747,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H9...H31 1.67 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C15...H33 2.18 A (1-5)"
         },
         {
@@ -45970,10 +45776,6 @@
         {
           "level": "ERROR",
           "text": "clash O23...H27 1.96 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H46...H49 1.87 A (1-7)"
         },
         {
           "level": "WARN",
@@ -46309,10 +46111,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H6...H48 1.75 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C9...H57 1.92 A (1-5)"
         },
         {
@@ -46365,7 +46163,7 @@
         },
         {
           "level": "ERROR",
-          "text": "... 3 more clashes"
+          "text": "clash H36...H57 1.52 A (1-6)"
         },
         {
           "level": "WARN",
@@ -47719,10 +47517,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H9...H29 1.85 A (1-5)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash H9...H31 1.14 A (1-6)"
         },
         {
@@ -47739,7 +47533,11 @@
         },
         {
           "level": "ERROR",
-          "text": "... 13 more clashes"
+          "text": "clash C12...H31 1.61 A (1-4)"
+        },
+        {
+          "level": "ERROR",
+          "text": "... 12 more clashes"
         },
         {
           "level": "ERROR",
@@ -48436,10 +48234,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H8...H29 1.76 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C18...H46 2.36 A (1-6)"
         },
         {
@@ -48465,14 +48259,6 @@
         {
           "level": "ERROR",
           "text": "clash O22...H26 1.96 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H29...H33 1.86 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H43...H46 1.87 A (1-7)"
         },
         {
           "level": "WARN",
@@ -48871,10 +48657,6 @@
         {
           "level": "ERROR",
           "text": "clash C11...H27 2.32 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H27...H36 1.86 A (1-7)"
         },
         {
           "level": "ERROR",
@@ -49512,10 +49294,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H5...H52 1.69 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C8...H31 2.29 A (1-5)"
         },
         {
@@ -49564,7 +49342,11 @@
         },
         {
           "level": "ERROR",
-          "text": "... 5 more clashes"
+          "text": "clash O25...H51 1.45 A (1-7)"
+        },
+        {
+          "level": "ERROR",
+          "text": "... 4 more clashes"
         },
         {
           "level": "WARN",
@@ -49936,7 +49718,7 @@
         },
         {
           "level": "ERROR",
-          "text": "... 32 more clashes"
+          "text": "... 30 more clashes"
         },
         {
           "level": "WARN",
@@ -51192,10 +50974,6 @@
           "text": "clash C20...C23 2.34 A (1-4)"
         },
         {
-          "level": "ERROR",
-          "text": "clash H25...H39 1.86 A (1-5)"
-        },
-        {
           "level": "WARN",
           "text": ".info reports: Error? ring#4 num_fixed=4 strains=0.9860"
         },
@@ -52344,7 +52122,7 @@
         },
         {
           "level": "ERROR",
-          "text": "... 28 more clashes"
+          "text": "... 26 more clashes"
         },
         {
           "level": "WARN",
@@ -53240,10 +53018,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H8...H28 1.75 A (1-6)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C17...H44 2.36 A (1-6)"
         },
         {
@@ -53292,11 +53066,7 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H28...H32 1.85 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "... 3 more clashes"
+          "text": "clash H31...H48 1.53 A (1-6)"
         },
         {
           "level": "WARN",
@@ -53928,7 +53698,7 @@
         },
         {
           "level": "ERROR",
-          "text": "... 63 more clashes"
+          "text": "... 57 more clashes"
         },
         {
           "level": "WARN",
@@ -56794,14 +56564,6 @@
         {
           "level": "ERROR",
           "text": "clash C2...H21 2.35 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H11...H17 1.75 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash H17...H21 1.77 A (1-6)"
         }
       ],
       "file": "molecules/structures/sugar/fru-d-b-pyr.sdf",
