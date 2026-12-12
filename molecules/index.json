@@ -30,7 +30,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 2,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.8%, max angle diff 60.9%; first issue: angle C1-C2-C3  112.3  125.3  -10.4%  [calc]",
+      "eval_summary": "ERROR; max bond diff 4.8%, max angle diff 35.1%; first issue: angle C1-C2-C3  112.3  125.3  -10.4%  [calc]",
       "eval_issues": [
         {
           "level": "ERROR",
@@ -78,27 +78,19 @@
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C7-H20  44.3  113.4  -60.9%  [calc]"
+          "text": "angle C2-C7-H20  127.3  113.4  +12.3%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C6-C7-H20  127.3  115.2  +10.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C8-C7-H20  127.3  115.8  +9.9%  [calc]"
         },
         {
           "level": "WARN",
           "text": "angle C5-C8-C7  90.0  83.0  +8.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C8-C9  90.0  117.4  -23.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C8-C10  155.6  115.1  +35.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C7-C8-C9  90.0  118.1  -23.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C7-C8-C10  75.9  114.8  -33.9%  [calc]"
         },
         {
           "level": "WARN",
@@ -106,15 +98,7 @@
         },
         {
           "level": "ERROR",
-          "text": "clash C1...H20 1.46 A (1-4)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C2...C5 2.45 A (1-4)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C2...C10 2.47 A (1-4)"
         },
         {
           "level": "ERROR",
@@ -122,7 +106,7 @@
         },
         {
           "level": "ERROR",
-          "text": "clash C2...H26 2.23 A (1-5)"
+          "text": "clash C2...H21 2.25 A (1-5)"
         },
         {
           "level": "ERROR",
@@ -134,11 +118,11 @@
         },
         {
           "level": "ERROR",
-          "text": "clash C6...H23 2.19 A (1-5)"
+          "text": "clash C4...H22 2.20 A (1-5)"
         },
         {
           "level": "ERROR",
-          "text": "clash C7...H25 1.70 A (1-4)"
+          "text": "clash H15...H22 1.52 A (1-6)"
         },
         {
           "level": "WARN",
@@ -150,7 +134,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 1419.2 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 432.4 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/alpha-pinene.sdf",
@@ -8914,27 +8898,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 2,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.5%, max angle diff 36.3%; first issue: angle C1-C2-C3  154.9  114.9  +34.7%  [calc]",
+      "eval_summary": "ERROR; max bond diff 4.5%, max angle diff 36.3%; first issue: angle C3-C2-C8  70.4  83.5  -15.6%  [calc]",
       "eval_issues": [
         {
           "level": "ERROR",
-          "text": "angle C1-C2-C3  154.9  114.9  +34.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C1-C2-C8  127.1  114.7  +10.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
           "text": "angle C3-C2-C8  70.4  83.5  -15.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C3-C2-C10  80.4  117.1  -31.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C8-C2-C10  101.2  117.7  -14.0%  [calc]"
         },
         {
           "level": "ERROR",
@@ -9026,23 +8994,7 @@
         },
         {
           "level": "ERROR",
-          "text": "clash C3...H26 1.72 A (1-4)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C4...C10 2.47 A (1-4)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C4...H26 1.69 A (1-5)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C5...C9 2.40 A (1-4)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C5...C10 2.58 A (1-5)"
         },
         {
           "level": "ERROR",
@@ -9050,27 +9002,7 @@
         },
         {
           "level": "ERROR",
-          "text": "clash C5...H26 1.63 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C6...C10 2.21 A (1-4)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C6...H24 2.37 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C6...H26 1.81 A (1-5)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C9...H18 2.29 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C10...H15 2.32 A (1-5)"
         },
         {
           "level": "WARN",
@@ -9082,7 +9014,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 394.0 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 359.8 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/beta-pinene.sdf",
@@ -30724,7 +30656,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 785.9 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 810.2 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/quadricyclane.sdf",
@@ -44217,7 +44149,7 @@
         },
         {
           "level": "ERROR",
-          "text": "angle N13-C11-H37  141.6  106.8  +32.6%  [calc]"
+          "text": "angle N13-C11-H37  144.0  106.8  +34.9%  [calc]"
         },
         {
           "level": "ERROR",
@@ -44285,15 +44217,11 @@
         },
         {
           "level": "WARN",
-          "text": "angle N18-C25-H46  114.0  108.4  +5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N18-C25-H47  114.0  108.5  +5.1%  [calc]"
+          "text": "angle N18-C25-H47  114.0  108.4  +5.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H46-C25-H47  0.0  110.7  -100.0%  [calc]"
+          "text": "angle H46-C25-H47  0.0  109.9  -100.0%  [calc]"
         },
         {
           "level": "ERROR",
@@ -44385,7 +44313,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 13562.5 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 13775.1 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/granisetron-jan-usan-inn.sdf",
@@ -47301,7 +47229,7 @@
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C6-H7  67.9  109.5  -38.0%  [calc]"
+          "text": "angle C5-C6-H7  93.1  109.5  -15.0%  [calc]"
         },
         {
           "level": "WARN",
@@ -47313,11 +47241,11 @@
         },
         {
           "level": "ERROR",
-          "text": "angle H7-C6-C8  127.5  107.9  +18.1%  [calc]"
+          "text": "angle H7-C6-C8  93.1  107.9  -13.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H7-C6-C24  68.2  105.4  -35.4%  [calc]"
+          "text": "angle H7-C6-C24  93.1  105.4  -11.7%  [calc]"
         },
         {
           "level": "ERROR",
@@ -47413,15 +47341,11 @@
         },
         {
           "level": "ERROR",
-          "text": "angle O18-C19-H20  138.9  105.5  +31.7%  [calc]"
+          "text": "angle O18-C19-H20  140.8  105.5  +33.5%  [calc]"
         },
         {
           "level": "ERROR",
           "text": "angle O18-C19-C21  90.8  110.4  -17.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H20-C19-C21  130.2  107.6  +21.0%  [calc]"
         },
         {
           "level": "ERROR",
@@ -47485,10 +47409,6 @@
         },
         {
           "level": "ERROR",
-          "text": "clash H7...O18 2.23 A (1-5)"
-        },
-        {
-          "level": "ERROR",
           "text": "clash C8...C12 1.99 A (1-4)"
         },
         {
@@ -47521,6 +47441,10 @@
         },
         {
           "level": "ERROR",
+          "text": "clash C13...C16 2.37 A (1-4)"
+        },
+        {
+          "level": "ERROR",
           "text": "... 12 more clashes"
         },
         {
@@ -47545,7 +47469,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 943.7 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 1056.4 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/morphine.sdf",
