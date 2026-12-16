@@ -27798,83 +27798,82 @@
       "name": "Phosphorus sesquisulfide",
       "category": "CHOPNS",
       "directory": "data",
-      "smiles": "S1P2SP3P2SP13",
+      "smiles": "S1P2P3SP1SP23",
       "formula": "P4S3",
       "molecular_weight": 220.1,
       "heavy_atoms": 7,
       "atom_count": 7,
-      "ring_count": 5,
+      "ring_count": 4,
       "ring_sizes": [
-        4,
-        4,
+        3,
         5,
         5,
         5
       ],
-      "aromatic_rings": 5,
-      "chiral_centers": 4,
+      "aromatic_rings": 4,
+      "chiral_centers": 0,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 5.5%, max angle diff 13.4%; first issue: angle P4-P5-S6  76.0  87.8  -13.4%  [calc]",
+      "eval_summary": "ERROR; max bond diff 2.4%, max angle diff 26.0%; first issue: angle S1-P2-P7  115.8  102.5  +13.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond P2-P5  2.225  2.347  -5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "bond P4-P7  2.220  2.348  -5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle S3-P2-P5  91.8  84.9  +8.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle S3-P4-P7  97.7  103.0  -5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle P2-P5-S6  110.4  103.0  +7.1%  [calc]"
+          "text": "angle P2-S1-P5  98.0  104.0  -5.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle P4-P5-S6  76.0  87.8  -13.4%  [calc]"
+          "text": "angle S1-P2-P7  115.8  102.5  +13.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle P4-P7-S6  76.1  84.8  -10.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 4-ring (aromatic) [S6 P5 P4 P7]: max out-of-plane 0.426 A (ref 0.310); conformation sml puckered, ref puckered; max ring-bond diff 5.5%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 4-ring (aromatic) [S3 P2 P5 P4]: max out-of-plane 0.230 A (ref 0.309); conformation sml puckered, ref puckered; max ring-bond diff 5.2%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 S6 P5 P2]: max out-of-plane 0.575 A (ref 0.626); conformation sml envelope, ref twist; max ring-bond diff 5.2%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 P4 P5 P2]: max out-of-plane 0.819 A (ref 0.816); conformation sml twist, ref twist; max ring-bond diff 5.5%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P7 P4 S3 P2]: max out-of-plane 0.672 A (ref 0.628); conformation sml twist, ref twist; max ring-bond diff 5.5%"
+          "text": "angle S4-P3-P7  121.5  102.5  +18.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#5 num_fixed=2 strains=1.5710"
+          "text": "angle P3-S4-P5  97.5  104.0  -6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? start_idx=1 not set."
+          "text": "angle S1-P5-S4  106.3  99.2  +7.2%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle S4-P5-S6  84.1  99.2  -15.2%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle P5-S6-P7  121.3  104.0  +16.6%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle P2-P7-S6  88.3  102.5  -13.8%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle P3-P7-S6  75.9  102.5  -26.0%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "non-planar aromatic ring: 5-ring (aromatic) [S4 P3 P2 S1 P5]: max out-of-plane 0.449 A (ref 0.452); conformation sml envelope, ref envelope; max ring-bond diff 2.2%"
+        },
+        {
+          "level": "ERROR",
+          "text": "non-planar aromatic ring: 5-ring (aromatic) [S4 P3 P7 S6 P5]: max out-of-plane 0.516 A (ref 0.452); conformation sml envelope, ref envelope; max ring-bond diff 2.4%"
+        },
+        {
+          "level": "ERROR",
+          "text": "non-planar aromatic ring: 5-ring (aromatic) [S1 P2 P7 S6 P5]: max out-of-plane 0.366 A (ref 0.452); conformation sml envelope, ref envelope; max ring-bond diff 2.3%"
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 3831.4 kJ/mol (strain or LJ overlap)"
+          "text": ".info reports: Error? ring#2 num_fixed=3 strains=2.1150"
+        },
+        {
+          "level": "WARN",
+          "text": ".info reports: Error? ring#1 num_fixed=5 strains=2.7428"
+        },
+        {
+          "level": "WARN",
+          "text": "large TotalP2 = 305.5 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/P4S3.sdf",
@@ -27884,8 +27883,8 @@
       "atom_labels": [
         "S1",
         "P2",
-        "S3",
-        "P4",
+        "P3",
+        "S4",
         "P5",
         "S6",
         "P7"
