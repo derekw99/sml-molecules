@@ -6940,15 +6940,15 @@
       "aromatic_rings": 0,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.2%, max angle diff 3.3%; first issue: .info reports: Error? ring#4 num_fixed=1 strains=0.2638",
+      "eval_summary": "MINOR; max bond diff 2.2%, max angle diff 3.3%; first issue: .info reports: Error? ring#4 num_fixed=1 strains=0.2681",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#4 num_fixed=1 strains=0.2638"
+          "text": ".info reports: Error? ring#4 num_fixed=1 strains=0.2681"
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#5 num_fixed=2 strains=2.1985"
+          "text": ".info reports: Error? ring#5 num_fixed=2 strains=2.1899"
         },
         {
           "level": "WARN",
@@ -8831,120 +8831,52 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 2,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.5%, max angle diff 36.3%; first issue: angle C3-C2-C8  70.4  83.5  -15.6%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 4.1%, max angle diff 10.0%; first issue: angle C1-C2-C10  113.7  107.7  +5.5%  [calc]",
       "eval_issues": [
         {
-          "level": "ERROR",
-          "text": "angle C3-C2-C8  70.4  83.5  -15.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C3-C4  133.5  115.4  +15.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C3-C9  98.0  86.3  +13.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C3-H14  91.0  114.8  -20.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-C3-C9  128.4  110.8  +15.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-C3-H14  91.0  112.0  -18.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C9-C3-H14  91.0  115.3  -21.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C3-C4-C5  71.1  111.5  -36.3%  [calc]"
+          "level": "WARN",
+          "text": "angle C1-C2-C10  113.7  107.7  +5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-H15  118.0  109.9  +7.4%  [calc]"
+          "text": "angle C2-C3-C4  103.8  115.4  -10.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-H16  118.0  109.8  +7.5%  [calc]"
+          "text": "angle C2-C3-H14  121.9  114.8  +6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C4-H15  118.0  110.3  +7.0%  [calc]"
+          "text": "angle C4-C3-C9  102.5  110.8  -7.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C4-H16  118.0  108.9  +8.3%  [calc]"
+          "text": "angle C9-C3-H14  122.9  115.3  +6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-C6  120.6  112.5  +7.1%  [calc]"
+          "text": "angle C3-C4-C5  122.0  111.5  +9.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C8-C6  102.7  112.6  -8.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C8-C9  97.8  86.0  +13.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C8-H21  100.3  115.9  -13.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C8-C9  89.6  110.5  -18.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C8-H21  130.8  114.2  +14.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C9-C8-H21  129.2  114.5  +12.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C3-C9-C8  70.4  85.0  -17.2%  [calc]"
+          "text": "angle C5-C6-C8  108.8  115.4  -5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C4 C5 C6 C8 C2 C3]: max out-of-plane 0.362 A (ref 0.495); conformation sml chair, ref twist/half-chair; max ring-bond diff 4.5%"
+          "text": "clash C6...H25 2.24 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C9 C3 C4 C5 C6 C8]: max out-of-plane 0.687 A (ref 0.633); conformation sml twist-boat, ref twist/half-chair; max ring-bond diff 3.2%"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C3...C6 1.91 A (1-4)"
+          "text": ".info reports: Error? ring#2 num_fixed=3 strains=2.5949"
         },
         {
           "level": "WARN",
-          "text": "clash C5...C9 2.40 A (1-4)"
+          "text": ".info reports: Error? ring#2 num_fixed=3 strains=1.7687"
         },
         {
           "level": "WARN",
-          "text": "clash C5...H22 2.32 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C9...H18 2.29 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=3 strains=2.1934"
-        },
-        {
-          "level": "WARN",
-          "text": "large TotalP2 = 151.9 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 1665.2 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/data/beta-pinene.sdf",
@@ -12460,15 +12392,15 @@
       "aromatic_rings": 0,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 1.1%, max angle diff 0.0%; first issue: .info reports: Error? ring#5 num_fixed=1 strains=0.2638",
+      "eval_summary": "MINOR; max bond diff 1.1%, max angle diff 0.0%; first issue: .info reports: Error? ring#5 num_fixed=1 strains=0.2681",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#5 num_fixed=1 strains=0.2638"
+          "text": ".info reports: Error? ring#5 num_fixed=1 strains=0.2681"
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#7 num_fixed=2 strains=3.7572"
+          "text": ".info reports: Error? ring#7 num_fixed=2 strains=3.7500"
         },
         {
           "level": "WARN",
@@ -28561,15 +28493,15 @@
       "aromatic_rings": 0,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.9%, max angle diff 2.9%; first issue: .info reports: Error? ring#2 num_fixed=1 strains=0.2638",
+      "eval_summary": "MINOR; max bond diff 2.9%, max angle diff 2.9%; first issue: .info reports: Error? ring#2 num_fixed=1 strains=0.2681",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=1 strains=0.2638"
+          "text": ".info reports: Error? ring#2 num_fixed=1 strains=0.2681"
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#6 num_fixed=2 strains=1.4865"
+          "text": ".info reports: Error? ring#6 num_fixed=2 strains=1.4798"
         },
         {
           "level": "WARN",
@@ -30105,7 +30037,7 @@
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#6 num_fixed=1 strains=0.2638"
+          "text": ".info reports: Error? ring#6 num_fixed=1 strains=0.2681"
         },
         {
           "level": "WARN",
@@ -58180,6 +58112,427 @@
       "jpg": "molecules/images/ATP/adenosine.jpg"
     },
     {
+      "id": "ATP/ADP",
+      "name": "Adenosine diphosphate",
+      "category": "ATP",
+      "directory": "ATP",
+      "smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O",
+      "formula": "C10H15N5O10P2",
+      "molecular_weight": 427.2,
+      "heavy_atoms": 27,
+      "atom_count": 42,
+      "ring_count": 3,
+      "ring_sizes": [
+        5,
+        5,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 5,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 3.4%, max angle diff 13.4%; first issue: angle P18-O21-P22  126.2  111.3  +13.4%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle H32-N1-H33  110.0  121.0  -9.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N3-C4-N5  121.2  128.5  -5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C4-N5-C6  121.2  112.4  +7.8%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle P18-O21-P22  126.2  111.3  +13.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [O13 C11 C29 C26 C14]: max out-of-plane 0.228 A (ref 0.195); conformation sml twist, ref envelope; max ring-bond diff 2.4%"
+        }
+      ],
+      "file": "molecules/structures/ATP/ADP.sdf",
+      "structure_atoms": 42,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N1",
+        "C2",
+        "N3",
+        "C4",
+        "N5",
+        "C6",
+        "C7",
+        "N8",
+        "C9",
+        "N10",
+        "C11",
+        "H12",
+        "O13",
+        "C14",
+        "H15",
+        "C16",
+        "O17",
+        "P18",
+        "O19",
+        "O20",
+        "O21",
+        "P22",
+        "O23",
+        "O24",
+        "O25",
+        "C26",
+        "H27",
+        "O28",
+        "C29",
+        "H30",
+        "O31",
+        "H32",
+        "H33",
+        "H34",
+        "H35",
+        "H36",
+        "H37",
+        "H38",
+        "H39",
+        "H40",
+        "H41",
+        "H42"
+      ],
+      "special_types": [
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "N3",
+          "type": "N3"
+        },
+        {
+          "label": "C4",
+          "type": "C4"
+        },
+        {
+          "label": "N5",
+          "type": "N3"
+        },
+        {
+          "label": "C6",
+          "type": "C6"
+        },
+        {
+          "label": "C7",
+          "type": "C6"
+        },
+        {
+          "label": "N8",
+          "type": "N3"
+        },
+        {
+          "label": "C9",
+          "type": "C4"
+        },
+        {
+          "label": "N10",
+          "type": "N4"
+        },
+        {
+          "label": "P18",
+          "type": "P2"
+        },
+        {
+          "label": "O19",
+          "type": "O1"
+        },
+        {
+          "label": "P22",
+          "type": "P2"
+        },
+        {
+          "label": "O23",
+          "type": "O1"
+        }
+      ],
+      "video": "molecules/videos/ATP/ADP.mp4",
+      "aka": [
+        "ADP",
+        "Adenosine 5'-diphosphate"
+      ],
+      "jpg": "molecules/images/ATP/ADP.jpg"
+    },
+    {
+      "id": "ATP/ADP-cond",
+      "name": "Adenosine diphosphate (condensed AMP~P)",
+      "category": "ATP",
+      "directory": "ATP",
+      "smiles": "AMP~P",
+      "formula": "C10H15N5O10P2",
+      "molecular_weight": 427.2,
+      "heavy_atoms": 27,
+      "atom_count": 42,
+      "ring_count": 3,
+      "ring_sizes": [
+        6,
+        5,
+        5
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 4,
+      "verdict": null,
+      "eval_summary": "",
+      "eval_issues": [],
+      "file": "molecules/structures/ATP/ADP-cond.sdf",
+      "structure_atoms": 42,
+      "fragment_count": 1,
+      "properties": "structure",
+      "atom_labels": [
+        "N1",
+        "C2",
+        "N3",
+        "C4",
+        "N5",
+        "C6",
+        "C7",
+        "N8",
+        "C9",
+        "N10",
+        "C11",
+        "H12",
+        "O13",
+        "C14",
+        "H15",
+        "C16",
+        "O17",
+        "P18",
+        "O19",
+        "O20",
+        "O21",
+        "C22",
+        "H23",
+        "O24",
+        "C25",
+        "H26",
+        "O27",
+        "H28",
+        "H29",
+        "H30",
+        "H31",
+        "H32",
+        "H33",
+        "H34",
+        "H35",
+        "H36",
+        "O37",
+        "P38",
+        "O39",
+        "O40",
+        "H41",
+        "H42"
+      ],
+      "special_types": [
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "N3",
+          "type": "N3"
+        },
+        {
+          "label": "C4",
+          "type": "C4"
+        },
+        {
+          "label": "N5",
+          "type": "N3"
+        },
+        {
+          "label": "C6",
+          "type": "C6"
+        },
+        {
+          "label": "C7",
+          "type": "C6"
+        },
+        {
+          "label": "N8",
+          "type": "N3"
+        },
+        {
+          "label": "C9",
+          "type": "C4"
+        },
+        {
+          "label": "N10",
+          "type": "N4"
+        },
+        {
+          "label": "P18",
+          "type": "P2"
+        },
+        {
+          "label": "O19",
+          "type": "O1"
+        },
+        {
+          "label": "P38",
+          "type": "P2"
+        },
+        {
+          "label": "O39",
+          "type": "O1"
+        }
+      ],
+      "video": null,
+      "aka": [
+        "ADP-cond"
+      ]
+    },
+    {
+      "id": "ATP/AMP-neutral",
+      "name": "Adenosine monophosphate (neutral)",
+      "category": "ATP",
+      "directory": "ATP",
+      "smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)O)[C@@H](O)[C@H]1O",
+      "formula": "C10H14N5O7P",
+      "molecular_weight": 347.22,
+      "heavy_atoms": 23,
+      "atom_count": 37,
+      "ring_count": 3,
+      "ring_sizes": [
+        5,
+        5,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 4,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.0%, max angle diff 9.2%; first issue: angle H28-N1-H29  110.0  121.1  -9.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle H28-N1-H29  110.0  121.1  -9.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N3-C4-N5  121.2  128.5  -5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C4-N5-C6  121.2  113.0  +7.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-N10-C11  122.9  129.4  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C9-N10-C11  132.2  124.5  +6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [O13 C11 C25 C22 C14]: max out-of-plane 0.228 A (ref 0.230); conformation sml twist, ref envelope; max ring-bond diff 2.1%"
+        }
+      ],
+      "file": "molecules/structures/ATP/AMP-neutral.sdf",
+      "structure_atoms": 37,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N1",
+        "C2",
+        "N3",
+        "C4",
+        "N5",
+        "C6",
+        "C7",
+        "N8",
+        "C9",
+        "N10",
+        "C11",
+        "H12",
+        "O13",
+        "C14",
+        "H15",
+        "C16",
+        "O17",
+        "P18",
+        "O19",
+        "O20",
+        "O21",
+        "C22",
+        "H23",
+        "O24",
+        "C25",
+        "H26",
+        "O27",
+        "H28",
+        "H29",
+        "H30",
+        "H31",
+        "H32",
+        "H33",
+        "H34",
+        "H35",
+        "H36",
+        "H37"
+      ],
+      "special_types": [
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "N3",
+          "type": "N3"
+        },
+        {
+          "label": "C4",
+          "type": "C4"
+        },
+        {
+          "label": "N5",
+          "type": "N3"
+        },
+        {
+          "label": "C6",
+          "type": "C6"
+        },
+        {
+          "label": "C7",
+          "type": "C6"
+        },
+        {
+          "label": "N8",
+          "type": "N3"
+        },
+        {
+          "label": "C9",
+          "type": "C4"
+        },
+        {
+          "label": "N10",
+          "type": "N4"
+        },
+        {
+          "label": "P18",
+          "type": "P2"
+        },
+        {
+          "label": "O19",
+          "type": "O1"
+        }
+      ],
+      "video": "molecules/videos/ATP/AMP-neutral.mp4",
+      "aka": [
+        "AMP",
+        "Adenosine 5'-monophosphate"
+      ],
+      "jpg": "molecules/images/ATP/AMP-neutral.jpg"
+    },
+    {
       "id": "ATP/ATP",
       "name": "Adenosine triphosphate",
       "category": "ATP",
@@ -58354,6 +58707,148 @@
       "jpg": "molecules/images/ATP/ATP.jpg"
     },
     {
+      "id": "ATP/ATP-cond",
+      "name": "Adenosine triphosphate (condensed ADP~P)",
+      "category": "ATP",
+      "directory": "ATP",
+      "smiles": "ADP~P",
+      "formula": "C10H16N5O13P3",
+      "molecular_weight": 507.18,
+      "heavy_atoms": 31,
+      "atom_count": 47,
+      "ring_count": 3,
+      "ring_sizes": [
+        6,
+        5,
+        5
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 4,
+      "verdict": null,
+      "eval_summary": "",
+      "eval_issues": [],
+      "file": "molecules/structures/ATP/ATP-cond.sdf",
+      "structure_atoms": 47,
+      "fragment_count": 1,
+      "properties": "structure",
+      "atom_labels": [
+        "N1",
+        "C2",
+        "N3",
+        "C4",
+        "N5",
+        "C6",
+        "C7",
+        "N8",
+        "C9",
+        "N10",
+        "C11",
+        "H12",
+        "O13",
+        "C14",
+        "H15",
+        "C16",
+        "O17",
+        "P18",
+        "O19",
+        "O20",
+        "O21",
+        "P22",
+        "O23",
+        "O24",
+        "O25",
+        "C26",
+        "H27",
+        "O28",
+        "C29",
+        "H30",
+        "O31",
+        "H32",
+        "H33",
+        "H34",
+        "H35",
+        "H36",
+        "H37",
+        "H38",
+        "H39",
+        "H40",
+        "H41",
+        "O42",
+        "P43",
+        "O44",
+        "O45",
+        "H46",
+        "H47"
+      ],
+      "special_types": [
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "N3",
+          "type": "N3"
+        },
+        {
+          "label": "C4",
+          "type": "C4"
+        },
+        {
+          "label": "N5",
+          "type": "N3"
+        },
+        {
+          "label": "C6",
+          "type": "C6"
+        },
+        {
+          "label": "C7",
+          "type": "C6"
+        },
+        {
+          "label": "N8",
+          "type": "N3"
+        },
+        {
+          "label": "C9",
+          "type": "C4"
+        },
+        {
+          "label": "N10",
+          "type": "N4"
+        },
+        {
+          "label": "P18",
+          "type": "P2"
+        },
+        {
+          "label": "O19",
+          "type": "O1"
+        },
+        {
+          "label": "P22",
+          "type": "P2"
+        },
+        {
+          "label": "O23",
+          "type": "O1"
+        },
+        {
+          "label": "P43",
+          "type": "P2"
+        },
+        {
+          "label": "O44",
+          "type": "O1"
+        }
+      ],
+      "video": "molecules/videos/ATP/ATP-cond.mp4",
+      "aka": [
+        "ATP-cond"
+      ],
+      "jpg": "molecules/images/ATP/ATP-cond.jpg"
+    },
+    {
       "id": "ATP/amp",
       "name": "AMP",
       "category": "ATP",
@@ -58513,6 +59008,7 @@
       "video": "molecules/videos/ATP/H3PO4.mp4",
       "aka": [
         "H3PO4",
+        "P",
         "Orthophosphoric acid"
       ],
       "phyp": "colorless crystalline solid or syrup; the anhydrous acid melts at 42.4 \u00b0C; miscible with water",
