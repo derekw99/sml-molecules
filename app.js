@@ -294,6 +294,51 @@ function currentMol() {
   return state.molecules.find((item) => item.id === state.currentId) || null;
 }
 
+// H-bonds as in the SML movie and its 3D HTML viewer: bold dotted light-blue
+// (#7EC8E3) line from the acceptor A to the donor hydrogen H, with a solid
+// arrow head at H. mol.hbonds lists [hydrogen, acceptor] atom rows.
+const HBOND_COLOR = "#7EC8E3";
+
+function drawHbonds(mol) {
+  if (!viewer) return;
+  viewer.removeAllShapes();
+  const pairs = (mol && mol.hbonds) || [];
+  if (!pairs.length) return;
+  const atoms = viewer.selectedAtoms({});
+  for (const pair of pairs) {
+    const H = atoms[pair[0]];
+    const A = atoms[pair[1]];
+    if (!H || !A) continue;
+    const dx = H.x - A.x;
+    const dy = H.y - A.y;
+    const dz = H.z - A.z;
+    const len = Math.sqrt(dx * dx + dy * dy + dz * dz);
+    if (!(len > 1e-6)) continue;
+    const ux = dx / len;
+    const uy = dy / len;
+    const uz = dz / len;
+    const head = Math.min(0.32, 0.3 * len);
+    const shaft = len - head;
+    const n = Math.max(2, Math.round(shaft / 0.2));
+    for (let k = 0; k <= n; k++) {
+      const t = (shaft * k) / n;
+      viewer.addSphere({
+        center: { x: A.x + ux * t, y: A.y + uy * t, z: A.z + uz * t },
+        radius: 0.06,
+        color: HBOND_COLOR,
+      });
+    }
+    viewer.addArrow({
+      start: { x: A.x + ux * shaft, y: A.y + uy * shaft, z: A.z + uz * shaft },
+      end: { x: H.x, y: H.y, z: H.z },
+      radius: 0.06,
+      radiusRatio: 2.6,
+      mid: 0.01,
+      color: HBOND_COLOR,
+    });
+  }
+}
+
 function applyStyle() {
   if (!viewer) return;
   viewer.setStyle({}, STYLES[state.style]);
@@ -353,6 +398,7 @@ function clearStage() {
   if (viewer) {
     viewer.removeAllModels();
     viewer.removeAllLabels();
+    viewer.removeAllShapes();
     viewer.render();
   }
   els.movie.pause();
@@ -661,8 +707,10 @@ async function showMolecule(mol) {
     if (token !== loadToken) return;
     viewer.removeAllModels();
     viewer.removeAllLabels();
+    viewer.removeAllShapes();
     viewer.addModel(text, "sdf");
     applyStyle();
+    drawHbonds(mol);
     viewer.zoomTo();
     viewer.render();
     requestAnimationFrame(() => {
