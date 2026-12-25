@@ -36252,23 +36252,19 @@
       "aromatic_rings": 2,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.8%, max angle diff 7.1%; first issue: angle C1-N2-C3  110.9  104.3  +6.3%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.8%, max angle diff 8.6%; first issue: angle C3-C4-N11  119.0  128.4  -7.3%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C1-N2-C3  110.9  104.3  +6.3%  [calc]"
+          "text": "angle C3-C4-N11  119.0  128.4  -7.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C3-C4  105.9  111.6  -5.0%  [calc]"
+          "text": "angle N5-C4-N11  137.8  126.8  +8.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-N11  120.3  128.4  -6.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-N16-H27  120.0  112.1  +7.1%  [calc]"
+          "text": "angle C12-N16-H26  120.0  112.1  +7.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -36380,20 +36376,20 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 4,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.9%, max angle diff 10.2%; first issue: angle C1-N6-C5  121.7  110.4  +10.2%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.9%, max angle diff 9.6%; first issue: angle C4-C5-N6  118.6  127.5  -6.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle N2-C1-N6  121.3  128.5  -5.7%  [calc]"
+          "text": "angle C4-C5-N6  118.6  127.5  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-N6  119.8  127.5  -6.0%  [calc]"
+          "text": "angle N6-C5-N7  137.3  127.6  +7.6%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle C1-N6-C5  121.7  110.4  +10.2%  [calc]"
+          "level": "WARN",
+          "text": "angle C1-N6-C5  121.1  110.4  +9.6%  [calc]"
         },
         {
           "level": "WARN",
@@ -37298,19 +37294,15 @@
       "aromatic_rings": 2,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.3%, max angle diff 6.0%; first issue: bond C5-N12  1.460  1.374  +6.3%  [calc]",
+      "eval_summary": "MINOR; max bond diff 6.2%, max angle diff 6.8%; first issue: bond C5-N12  1.458  1.374  +6.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C5-N12  1.460  1.374  +6.3%  [calc]"
+          "text": "bond C5-N12  1.458  1.374  +6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N4-C5-N12  133.7  126.2  +6.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C7-N9  119.2  112.8  +5.7%  [calc]"
+          "text": "angle C6-C7-N9  120.5  112.8  +6.8%  [calc]"
         }
       ],
       "file": "molecules/structures/med/caffeine.sdf",
@@ -37680,227 +37672,103 @@
       "aromatic_rings": 1,
       "chiral_centers": 5,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.4%, max angle diff 26.4%; first issue: angle N2-C3-C4  94.4  112.2  -15.8%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.1%, max angle diff 18.4%; first issue: angle C5-C6-C25  126.0  112.3  +12.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C1-N2-C3  104.9  111.2  -5.7%  [calc]"
+          "text": "angle C3-N2-C8  104.8  113.5  -7.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-N2-C8  122.5  113.2  +8.2%  [calc]"
+          "text": "angle C3-C4-C5  118.6  112.5  +5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-N2-C8  103.6  113.5  -8.7%  [calc]"
+          "text": "angle C4-C5-C20  120.9  112.6  +7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C5-C20  108.2  117.7  -8.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5-C6-C8  98.4  106.4  -7.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle N2-C3-C4  94.4  112.2  -15.8%  [calc]"
+          "text": "angle C5-C6-C25  126.0  112.3  +12.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C4-C3-H30  127.8  107.7  +18.7%  [calc]"
+          "text": "angle N2-C8-C6  126.4  106.8  +18.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N2-C8-H9  96.4  106.8  -9.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C8-H9  99.3  107.6  -7.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C8-C10  106.4  112.4  -5.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H9-C8-C10  99.6  107.2  -7.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C8-C10-C11  104.3  114.7  -9.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C11-C10-H34  113.6  107.0  +6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5-C12-C11  118.2  126.2  -6.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C15-C14-O17  120.0  126.3  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C14-C15-C16  110.7  121.2  -8.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C16-C15-H36  124.6  117.5  +6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C13-O19-C20  111.3  104.3  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O19-C20-H21  113.8  105.9  +7.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C20-C22-H23  114.4  107.9  +6.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C3-C4-H32  96.2  108.8  -11.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C4-H33  98.6  108.7  -9.3%  [calc]"
+          "text": "angle C6-C25-C24  104.5  121.4  -13.9%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C4-H32  128.3  111.4  +15.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C4-H33  118.7  108.7  +9.1%  [calc]"
+          "text": "angle C6-C25-H42  131.3  118.8  +10.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H32-C4-H33  92.2  106.5  -13.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-C5-C6  116.6  109.5  +6.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-C5-C20  121.9  112.6  +8.3%  [calc]"
+          "text": "ring conformation boat, expected chair: 6-ring (non-aromatic) [N2 C3 C4 C5 C6 C8]: max out-of-plane 0.470 A (ref 0.318); conformation sml boat, ref chair; max ring-bond diff 2.8%"
         },
         {
           "level": "ERROR",
-          "text": "angle C6-C5-C12  97.2  109.1  -10.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C5-C20  89.8  97.5  -7.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C6-C8  92.7  106.4  -12.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H7-C6-C8  90.3  108.0  -16.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H7-C6-C25  95.8  105.4  -9.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C8-C6-C25  145.6  115.2  +26.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle N2-C8-C6  133.0  106.8  +24.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N2-C8-H9  99.8  106.8  -6.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C8-H9  102.0  107.6  -5.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C8-C10  97.2  112.4  -13.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H9-C8-C10  114.3  107.2  +6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C8-C10-H34  101.5  107.4  -5.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C11-C10-H34  95.8  107.0  -10.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C11-C10-H35  120.1  109.6  +9.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C10-C11-C12  96.0  118.8  -19.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C10-C11-C16  150.6  124.0  +21.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C11-C16  108.6  116.9  -7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C12-C13  121.3  110.9  +9.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C11-C12-C13  109.7  122.8  -10.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C13-C14  130.4  121.3  +7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C13-O19  101.8  112.0  -9.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C14-C15  107.0  117.0  -8.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C14-O17  128.3  116.7  +10.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C14-C15-C16  112.2  121.2  -7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C16-C15-H36  123.9  117.5  +5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C11-C16-C15  128.1  120.5  +6.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-O19-C20  110.2  104.3  +5.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C20-O19  113.7  107.5  +5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C20-H21  120.6  110.7  +9.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C20-C22  129.7  114.9  +12.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O19-C20-H21  89.5  105.9  -15.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O19-C20-C22  86.4  109.9  -21.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C20-C22-C24  99.9  116.3  -14.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C20-C22-O26  124.6  112.1  +11.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H23-C22-C24  117.3  106.1  +10.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H23-C22-O26  81.2  106.1  -23.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C24-C22-O26  124.2  107.7  +15.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C24-C25  133.4  123.3  +8.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C25-C24-H41  107.2  119.7  -10.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C25-C24  112.7  121.4  -7.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "ring conformation twist/half-chair, expected chair: 6-ring (non-aromatic) [N2 C3 C4 C5 C6 C8]: max out-of-plane 0.574 A (ref 0.318); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.6%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C6 C8 C10 C11 C12]: max out-of-plane 0.502 A (ref 0.382); conformation sml chair, ref twist/half-chair; max ring-bond diff 3.4%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 6-ring (aromatic) [C11 C12 C13 C14 C15 C16]: max out-of-plane 0.267 A (ref 0.032); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.7%"
+          "text": "non-planar aromatic ring: 6-ring (aromatic) [C11 C12 C13 C14 C15 C16]: max out-of-plane 0.251 A (ref 0.032); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.7%"
         },
         {
           "level": "WARN",
@@ -37920,7 +37788,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 603.5 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 2487.1 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/codeine.sdf",
@@ -38598,135 +38466,131 @@
       "aromatic_rings": 0,
       "chiral_centers": 8,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.1%, max angle diff 32.6%; first issue: angle C5-C7-H8  97.6  109.3  -10.6%  [calc]",
+      "eval_summary": "ERROR; max bond diff 4.1%, max angle diff 23.3%; first issue: angle C5-C7-C9  125.8  110.6  +13.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C4-C5-H6  111.7  105.6  +5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-C5-C7  111.7  118.2  -5.5%  [calc]"
+          "text": "angle C4-C5-C7  110.8  118.2  -6.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C7-H8  97.6  109.3  -10.6%  [calc]"
+          "text": "angle C5-C7-C9  125.8  110.6  +13.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C11-C17-C16  118.8  110.8  +7.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C16-C17-C18  104.4  110.9  -5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C18-C19-O30  106.0  112.7  -5.9%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C7-C9  122.7  110.6  +11.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H8-C7-C9  100.7  107.2  -6.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H8-C7-C18  115.4  109.7  +5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C11-C17-C16  118.6  110.8  +7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C16-C17-C18  104.5  110.9  -5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H20-C19-O30  112.3  106.6  +5.3%  [calc]"
+          "text": "angle C19-C21-C22  98.8  113.6  -13.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C22-C21  91.5  106.4  -14.1%  [calc]"
+          "text": "angle C5-C22-C21  93.7  106.4  -12.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5-C22-C23  107.9  99.7  +8.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C22-C23  109.8  99.7  +10.2%  [calc]"
+          "text": "angle C21-C22-C23  143.6  116.5  +23.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C21-C22-C23  153.7  116.5  +31.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C21-C22-C29  74.7  110.7  -32.6%  [calc]"
+          "text": "angle C21-C22-C29  85.8  110.7  -22.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C22-C23-C24  121.1  114.8  +5.5%  [calc]"
+          "text": "angle C2-C23-C22  108.0  102.6  +5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C23-C24-C26  126.6  117.8  +7.4%  [calc]"
+          "text": "angle C22-C23-C24  121.2  114.8  +5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash C7...H53 1.87 A (1-5)"
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C2 C4 C5 C22 C23]: max out-of-plane 0.000 A (ref 0.301); conformation sml planar, ref envelope; max ring-bond diff 3.4%"
         },
         {
           "level": "WARN",
-          "text": "clash H8...C29 2.31 A (1-5)"
+          "text": "clash C1...O28 2.44 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash C18...C29 2.64 A (1-5)"
+          "text": "clash C7...H52 1.95 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C18...H53 1.78 A (1-6)"
+          "text": "clash H8...C29 2.24 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C17...H52 2.29 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C18...C29 2.61 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C18...H52 1.72 A (1-6)"
         },
         {
           "level": "ERROR",
           "text": "clash C19...C29 1.87 A (1-4)"
         },
         {
+          "level": "ERROR",
+          "text": "clash C19...H52 1.52 A (1-5)"
+        },
+        {
           "level": "WARN",
-          "text": "clash C19...H51 1.75 A (1-5)"
+          "text": "clash C19...H53 1.89 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C24...H51 2.26 A (1-5)"
         },
         {
           "level": "ERROR",
-          "text": "clash C19...H53 1.56 A (1-5)"
+          "text": "clash C29...O30 1.32 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C21...H51 1.80 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C24...H52 2.34 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C29...O30 1.47 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C29...H54 2.38 A (1-6)"
+          "text": "clash C29...H54 2.24 A (1-6)"
         },
         {
           "level": "WARN",
           "text": "clash O30...C32 2.40 A (1-5)"
         },
         {
-          "level": "ERROR",
-          "text": "clash O30...H51 1.27 A (1-6)"
-        },
-        {
           "level": "WARN",
-          "text": "clash O30...H52 2.04 A (1-6)"
+          "text": "clash O30...H51 2.06 A (1-6)"
         },
         {
           "level": "ERROR",
-          "text": "clash O30...H53 1.30 A (1-6)"
+          "text": "clash O30...H52 1.16 A (1-6)"
+        },
+        {
+          "level": "ERROR",
+          "text": "clash O30...H53 1.16 A (1-6)"
         },
         {
           "level": "WARN",
-          "text": "clash O30...H57 2.04 A (1-6)"
+          "text": "clash O30...H56 2.01 A (1-6)"
         },
         {
           "level": "WARN",
-          "text": "clash C32...H53 2.24 A (1-8)"
+          "text": "clash C32...H52 2.09 A (1-8)"
         },
         {
           "level": "WARN",
@@ -38861,43 +38725,55 @@
       "aromatic_rings": 0,
       "chiral_centers": 21,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.9%, max angle diff 19.1%; first issue: angle C30-O36-C37  135.3  113.5  +19.1%  [calc]",
+      "eval_summary": "ERROR; max bond diff 4.9%, max angle diff 15.5%; first issue: angle H48-C47-C49  95.2  107.7  -11.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C6-C8-C9  104.0  110.6  -5.9%  [calc]"
+          "text": "angle C6-C8-C9  104.0  110.6  -6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O12-C13-C21  107.0  113.3  -5.5%  [calc]"
+          "text": "angle O12-C13-C21  107.1  113.3  -5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-C21-C20  104.3  111.6  -6.5%  [calc]"
+          "text": "angle C13-C21-C20  104.5  111.6  -6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C25-C33-C32  102.3  112.5  -9.1%  [calc]"
+          "text": "angle C18-O24-C25  107.3  113.9  -5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C33-O35-H84  110.4  104.8  +5.3%  [calc]"
+          "text": "angle O24-C25-C33  105.9  113.0  -6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O29-C27-C70  113.9  106.7  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C25-C33-C32  105.4  112.5  -6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C37-C39-C40  105.5  111.1  -5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C37-C44-C42  108.2  113.9  -5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H89-C44-H90  110.7  104.3  +6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C42-C45-C46  101.0  110.9  -9.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C30-O36-C37  135.3  113.5  +19.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H89-C44-H90  109.7  104.3  +5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C42-C45-C46  101.7  110.9  -8.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H48-C47-C49  95.3  107.7  -11.5%  [calc]"
+          "text": "angle H48-C47-C49  95.2  107.7  -11.6%  [calc]"
         },
         {
           "level": "WARN",
@@ -38905,39 +38781,39 @@
         },
         {
           "level": "WARN",
-          "text": "angle C41-C49-H50  95.2  105.5  -9.8%  [calc]"
+          "text": "angle C41-C49-H50  95.1  105.5  -9.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C41-C49-C51  123.7  115.9  +6.8%  [calc]"
+          "text": "angle C41-C49-C51  123.3  115.9  +6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C47-C49-H50  98.7  105.0  -6.0%  [calc]"
+          "text": "angle C47-C49-H50  98.9  105.0  -5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H50-C49-C51  96.8  104.0  -6.9%  [calc]"
+          "text": "angle H50-C49-C51  96.9  104.0  -6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C51-C52-C54  121.7  113.7  +7.0%  [calc]"
+          "text": "angle C51-C52-C54  121.5  113.7  +6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C51-C52-O68  102.1  108.4  -5.8%  [calc]"
+          "text": "angle C51-C52-O68  102.3  108.4  -5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C52-C54-C55  118.0  111.8  +5.6%  [calc]"
+          "text": "angle C52-C54-C55  118.1  111.8  +5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C47-C55-C54  108.1  114.5  -5.6%  [calc]"
+          "text": "angle C47-C55-C54  108.2  114.5  -5.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C47-C55-C56  131.5  114.0  +15.3%  [calc]"
+          "text": "angle C47-C55-C56  131.6  114.0  +15.5%  [calc]"
         },
         {
           "level": "WARN",
@@ -38945,19 +38821,23 @@
         },
         {
           "level": "WARN",
-          "text": "angle C55-C56-C57  111.3  103.9  +7.2%  [calc]"
+          "text": "angle C55-C56-C57  111.5  103.9  +7.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C54-C58-C57  110.1  104.6  +5.3%  [calc]"
+          "text": "angle C54-C58-C57  110.3  104.6  +5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C54-C58-C60  111.5  118.8  -6.1%  [calc]"
+          "text": "angle C54-C58-C60  111.7  118.8  -5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C61-C60-C65  103.1  109.9  -6.1%  [calc]"
+          "text": "angle C57-C58-C60  108.7  114.6  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C61-C60-C65  103.2  109.9  -6.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -38965,15 +38845,15 @@
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C41 C42 C45 C46 C47 C49]: max out-of-plane 0.421 A (ref 0.392); conformation sml twist/half-chair, ref twist-boat; max ring-bond diff 4.9%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C41 C42 C45 C46 C47 C49]: max out-of-plane 0.424 A (ref 0.392); conformation sml twist/half-chair, ref twist-boat; max ring-bond diff 4.9%"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C47 C49 C51 C52 C54 C55]: max out-of-plane 0.381 A (ref 0.373); conformation sml boat, ref twist/half-chair; max ring-bond diff 3.9%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C47 C49 C51 C52 C54 C55]: max out-of-plane 0.383 A (ref 0.373); conformation sml boat, ref twist/half-chair; max ring-bond diff 3.9%"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C25 C27 O29 C30 C32 C33]: max out-of-plane 0.283 A (ref 0.385); conformation sml chair, ref twist-boat; max ring-bond diff 1.8%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C25 C27 O29 C30 C32 C33]: max out-of-plane 0.452 A (ref 0.385); conformation sml twist/half-chair, ref twist-boat; max ring-bond diff 1.8%"
         },
         {
           "level": "WARN",
@@ -38985,7 +38865,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 151.9 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 151.4 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/digoxin.sdf",
@@ -39399,11 +39279,23 @@
       "aromatic_rings": 2,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 1.8%, max angle diff 4.8%; first issue: ring conformation differs from ref: 5-ring (non-aromatic) [C6 C7 C9 C10 C11]: max out-of-plane 0.000 A (ref 0.072); conformation sml planar, ref envelope; max ring-bond diff 1.8%",
+      "eval_summary": "MINOR; max bond diff 1.7%, max angle diff 6.7%; first issue: angle C7-C6-C11  115.1  108.4  +6.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C6 C7 C9 C10 C11]: max out-of-plane 0.000 A (ref 0.072); conformation sml planar, ref envelope; max ring-bond diff 1.8%"
+          "text": "angle C7-C6-C11  115.1  108.4  +6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C7-C9  104.9  112.4  -6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C8-C7-C9  135.3  127.7  +6.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C6 C7 C9 C10 C11]: max out-of-plane 0.000 A (ref 0.072); conformation sml planar, ref envelope; max ring-bond diff 1.7%"
         }
       ],
       "file": "molecules/structures/med/donepezil.sdf",
@@ -39632,67 +39524,67 @@
       "aromatic_rings": 1,
       "chiral_centers": 7,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 22.3%; first issue: angle C2-C9-H10  96.7  108.3  -10.7%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 15.2%; first issue: angle C2-C9-H10  124.7  108.3  +15.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C9-C2-C13  106.5  98.9  +7.6%  [calc]"
+          "text": "angle C3-C4-C5  105.9  113.1  -6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-C5  105.1  113.1  -7.1%  [calc]"
+          "text": "angle C5-C7-C9  99.8  108.6  -8.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C9  114.3  108.8  +5.0%  [calc]"
+          "text": "angle H8-C7-C9  119.0  108.8  +9.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C32  114.9  106.6  +7.8%  [calc]"
+          "text": "angle C9-C7-C32  103.9  111.5  -6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C7-C32  101.5  111.5  -9.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C9-C7  102.7  113.4  -9.4%  [calc]"
+          "text": "angle C2-C9-C7  105.8  113.4  -6.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C9-H10  96.7  108.3  -10.7%  [calc]"
+          "text": "angle C2-C9-H10  124.7  108.3  +15.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-H10  96.7  106.3  -9.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C7-C9-C11  145.5  119.0  +22.3%  [calc]"
+          "text": "angle C7-C9-H10  98.0  106.3  -7.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H10-C9-C11  96.7  106.0  -8.8%  [calc]"
+          "text": "angle C7-C9-C11  125.0  119.0  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C13-C15  110.8  117.2  -5.4%  [calc]"
+          "text": "angle H10-C9-C11  98.7  106.0  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C15-N17-C18  120.0  128.3  -6.4%  [calc]"
+          "text": "angle C2-C13-H14  114.4  108.6  +5.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H35-C34-N41  109.9  104.3  +5.4%  [calc]"
+          "text": "angle C12-C13-C15  106.9  114.1  -6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C36-C37-C38  114.7  122.2  -6.1%  [calc]"
+          "text": "angle C15-N17-C18  120.1  128.3  -6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C39-N41-H64  121.4  113.1  +7.4%  [calc]"
+          "text": "angle H35-C34-N41  109.5  104.3  +5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C36-C37-C38  114.6  122.2  -6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C39-N41-H64  121.2  113.1  +7.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -39850,59 +39742,11 @@
       "aromatic_rings": 1,
       "chiral_centers": 0,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 6.4%, max angle diff 21.8%; first issue: angle N3-C4-H29  91.8  110.4  -16.9%  [calc]",
+      "eval_summary": "ERROR; max bond diff 6.4%, max angle diff 13.3%; first issue: angle C9-C10-C11  135.2  121.3  +11.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
           "text": "bond C12-N18  1.369  1.463  -6.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N3-C4-C5  118.7  112.0  +6.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N3-C4-H28  118.9  108.4  +9.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle N3-C4-H29  91.8  110.4  -16.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C4-H28  96.3  110.1  -12.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C4-H29  131.6  109.1  +20.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H28-C4-H29  100.3  106.6  -5.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-C5-H30  135.7  111.4  +21.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-C5-H31  100.2  111.3  -10.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H30-C5-H31  101.4  107.6  -5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H30-C5-H32  100.0  108.2  -7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C8-C9  127.7  116.6  +9.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C9-C8-C21  113.5  125.2  -9.3%  [calc]"
         },
         {
           "level": "ERROR",
@@ -39911,6 +39755,62 @@
         {
           "level": "ERROR",
           "text": "angle C9-C10-C15  103.2  119.1  -13.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C4...C9 2.42 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C4...H33 1.77 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C5...C8 2.53 A (1-5)"
+        },
+        {
+          "level": "ERROR",
+          "text": "clash C5...C9 1.92 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C5...C10 2.65 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C5...H33 1.80 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C6...H32 2.21 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C8...H32 1.82 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C9...H29 2.34 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C9...H31 1.71 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C9...H32 1.72 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C10...H31 1.98 A (1-8)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash H29...H33 1.34 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash H31...H33 1.52 A (1-8)"
         }
       ],
       "file": "molecules/structures/med/entacapone.sdf",
@@ -40131,131 +40031,211 @@
       "aromatic_rings": 3,
       "chiral_centers": 6,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.5%, max angle diff 30.0%; first issue: angle C3-N5-C6  98.7  126.6  -22.0%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.4%, max angle diff 23.5%; first issue: angle C3-N5-C6  100.5  126.6  -20.6%  [calc]",
       "eval_issues": [
         {
-          "level": "ERROR",
-          "text": "angle C3-N5-C6  98.7  126.6  -22.0%  [calc]"
-        },
-        {
           "level": "WARN",
-          "text": "angle C6-N5-C16  115.2  121.9  -5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C8-C6-C19  118.9  111.6  +6.5%  [calc]"
+          "text": "angle C1-C2-N26  108.6  114.6  -5.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C6-C8-O9  107.2  122.8  -12.7%  [calc]"
+          "text": "angle C3-N5-C6  100.5  126.6  -20.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N5-C6-H7  110.3  104.8  +5.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C6-C8-N10  131.2  115.6  +13.5%  [calc]"
+          "text": "angle N5-C6-C8  102.2  115.2  -11.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C8-N10-C11  89.7  124.0  -27.7%  [calc]"
+          "text": "angle H7-C6-C8  114.6  103.7  +10.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C8-N10-C14  105.5  123.1  -14.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N10-C11-H52  118.2  108.1  +9.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H51-C11-H52  102.9  109.1  -5.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C13-C14  109.7  102.4  +7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C27-C29-C46  105.9  111.7  -5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C29-C31-N32  120.0  114.1  +5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C31-N32-C33  119.8  109.5  +9.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C31-N32-C47  104.5  111.1  -5.9%  [calc]"
+          "text": "angle H7-C6-C19  88.7  106.3  -16.6%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle N32-C33-H34  80.5  104.9  -23.3%  [calc]"
+          "text": "angle C8-C6-C19  130.3  111.6  +16.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C8-N10  106.9  115.6  -7.6%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle N32-C33-C35  144.4  112.4  +28.5%  [calc]"
+          "text": "angle O9-C8-N10  134.6  121.2  +11.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H34-C33-C35  87.6  104.5  -16.2%  [calc]"
+          "text": "angle C8-N10-C11  94.8  124.0  -23.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C11-N10-C14  105.6  112.3  -6.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N10-C11-C12  113.5  103.9  +9.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H34-C33-C45  92.1  104.0  -11.4%  [calc]"
+          "text": "angle N10-C11-H52  128.6  110.7  +16.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C35-C33-C45  94.3  115.4  -18.3%  [calc]"
+          "text": "angle C12-C11-H52  96.5  113.3  -14.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C33-C35-C36  137.9  110.7  +24.5%  [calc]"
+          "text": "angle C11-C12-H53  94.1  112.6  -16.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C33-C35-H68  101.9  109.8  -7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C33-C35-H69  102.0  111.1  -8.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C36-C35-H68  102.0  110.6  -7.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C35-C36-C37  143.5  133.1  +7.8%  [calc]"
+          "text": "angle C13-C12-H53  124.1  113.0  +9.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C35-C36-C44  83.6  119.4  -30.0%  [calc]"
+          "text": "angle C13-C12-H54  120.7  109.7  +10.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C36-C37-H70  124.9  131.8  -5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "aromatic ring slightly non-planar: 5-ring (aromatic) [C36 C37 N38 C39 C44]: max out-of-plane 0.059 A (ref 0.004); conformation sml envelope, ref planar; max ring-bond diff 1.8%"
+          "text": "angle C12-C13-C14  108.7  102.4  +6.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "non-planar aromatic ring: 6-ring (aromatic) [C39 C40 C41 C42 C43 C44]: max out-of-plane 0.116 A (ref 0.004); conformation sml twist/half-chair, ref planar; max ring-bond diff 2.2%"
+          "text": "angle C14-C13-H55  100.7  112.1  -10.1%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C14-C13-H56  128.5  112.5  +14.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C33 C35 C36 C44 C43 C45]: max out-of-plane 0.265 A (ref 0.238); conformation sml chair, ref twist/half-chair; max ring-bond diff 3.5%"
+          "text": "angle H55-C13-H56  102.4  108.3  -5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash O4...H7 2.22 A (1-5)"
+          "text": "angle N10-C14-C13  109.2  103.4  +5.7%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle N10-C14-H15  123.5  106.1  +16.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash C35...C43 2.49 A (1-4)"
+          "text": "angle N10-C14-C16  105.4  112.1  -6.0%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C13-C14-H15  89.9  108.6  -17.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N5-C16-O18  114.4  106.5  +7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C14-C16-O18  107.5  113.6  -5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C16-O18-H57  112.7  106.0  +6.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C6-C19-H58  125.2  110.8  +13.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C19-H59  99.4  108.5  -8.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C20-C19-H59  90.0  108.5  -17.0%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C19-C20-C21  134.8  120.0  +12.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C19-C20-C25  107.3  121.2  -11.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C29-C31-N32  120.3  114.1  +5.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C31-N32-C33  122.5  109.5  +11.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C31-N32-C47  104.6  111.1  -5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N38-C39-C40  140.5  132.0  +6.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C40-C39-C44  114.3  121.7  -6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C36-C44-C43  121.7  129.7  -6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C39-C44-C43  128.6  121.9  +5.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C2 C3 N5 C16 O17]: max out-of-plane 0.035 A (ref 0.154); conformation sml planar, ref envelope; max ring-bond diff 2.6%"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C29 C31 N32 C33 C45 C46]: max out-of-plane 0.001 A (ref 0.309); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.8%"
+        },
+        {
+          "level": "WARN",
+          "text": "clash O4...H7 2.16 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C6...H51 2.24 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C8...H51 1.86 A (1-4)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C12...C19 2.78 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C12...H59 2.17 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C13...H59 2.33 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C19...H51 2.37 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C19...H53 2.03 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash H53...H58 1.60 A (1-8)"
         },
         {
           "level": "WARN",
@@ -40267,7 +40247,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 641.1 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 252.9 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/ergotamine.sdf",
@@ -40905,223 +40885,107 @@
       "aromatic_rings": 0,
       "chiral_centers": 5,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.6%, max angle diff 30.3%; first issue: angle C2-C1-H26  136.4  112.4  +21.3%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.6%, max angle diff 18.9%; first issue: angle C1-C2-C3  125.2  111.3  +12.5%  [calc]",
       "eval_issues": [
         {
           "level": "ERROR",
-          "text": "angle C2-C1-H26  136.4  112.4  +21.3%  [calc]"
+          "text": "angle C1-C2-C3  125.2  111.3  +12.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1-C2-C9  108.1  116.0  -6.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C1-H27  144.7  112.9  +28.1%  [calc]"
+          "text": "angle C1-C2-C13  94.9  106.5  -10.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C1-H28  99.8  110.2  -9.4%  [calc]"
+          "text": "angle C3-C2-C9  101.0  107.8  -6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C9-C2-C13  105.2  98.3  +7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C3-C4  102.2  111.1  -8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C3-C4-H31  114.6  107.3  +6.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C4-C5-C24  108.9  114.7  -5.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H26-C1-H27  74.9  107.4  -30.3%  [calc]"
+          "text": "angle C2-C9-H10  123.5  108.5  +13.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C9-C11  111.3  104.2  +6.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H27-C1-H28  82.0  107.3  -23.6%  [calc]"
+          "text": "angle C7-C9-H10  86.4  106.5  -18.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C7-C9-C11  131.1  120.0  +9.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C1-C2-C9  137.6  116.0  +18.6%  [calc]"
+          "text": "angle H10-C9-C11  88.2  105.4  -16.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C11-C12-C13  108.6  103.0  +5.4%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C1-C2-C13  82.9  106.5  -22.2%  [calc]"
+          "text": "angle C18-C19-C20  99.4  121.7  -18.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C18-C19-H41  130.3  123.0  +5.9%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C3-C2-C9  85.3  107.8  -20.8%  [calc]"
+          "text": "angle C20-C19-H41  130.3  115.3  +13.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C3-C2-C13  145.8  116.6  +25.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C3-H29  123.8  110.2  +12.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-C3-H29  94.9  109.2  -13.1%  [calc]"
+          "text": "angle C22-C23-C24  103.9  124.9  -16.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H29-C3-H30  96.8  105.9  -8.6%  [calc]"
+          "text": "angle C22-C23-H43  127.2  117.4  +8.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-C5  103.8  113.9  -8.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C3-C4-H31  123.5  107.3  +15.1%  [calc]"
+          "text": "angle C24-C23-H43  128.9  117.6  +9.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-H32  101.0  108.8  -7.1%  [calc]"
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.001 A (ref 0.288); conformation sml planar, ref envelope; max ring-bond diff 1.4%"
         },
         {
           "level": "WARN",
-          "text": "angle H31-C4-H32  99.8  106.4  -6.2%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C7 C15 C16 C18 C24]: max out-of-plane 0.470 A (ref 0.248); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.6%"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-H6  97.0  105.3  -7.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-C5-C7  121.8  111.6  +9.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-C5-C24  107.3  114.7  -6.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H6-C5-C7  98.4  106.4  -7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H6-C5-C24  114.9  106.5  +7.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H8-C7-C9  96.1  109.0  -11.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H8-C7-C15  92.9  107.5  -13.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C9-C7-C15  137.6  111.8  +23.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C9-C7  123.7  111.7  +10.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C9-H10  131.0  108.5  +20.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C9-C11  113.4  104.2  +8.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C7-C9-H10  78.1  106.5  -26.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C9-C11  113.2  120.0  -5.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H10-C9-C11  89.9  105.4  -14.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C9-C11-H33  124.1  112.6  +10.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H33-C11-H34  101.0  107.7  -6.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C12-H35  115.1  108.8  +5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C12-H36  102.5  111.1  -7.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H35-C12-H36  104.3  110.9  -6.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C15-C16  101.7  111.4  -8.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C15-H38  101.9  110.1  -7.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C16-C15-H38  116.4  108.8  +7.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C15-C16-C17  112.2  122.8  -8.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C15-C16-C18  126.6  114.6  +10.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C18-C19-C20  98.4  121.7  -19.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C18-C19-H41  131.2  123.0  +6.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C20-C19-H41  130.4  115.3  +13.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C22-C23-C24  101.6  124.9  -18.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C23-H43  128.1  117.4  +9.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C24-C23-H43  130.2  117.6  +10.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C24-C18  102.5  108.3  -5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.036 A (ref 0.288); conformation sml planar, ref envelope; max ring-bond diff 1.4%"
-        },
-        {
-          "level": "ERROR",
-          "text": "ring conformation boat, expected chair: 6-ring (non-aromatic) [C2 C3 C4 C5 C7 C9]: max out-of-plane 0.482 A (ref 0.296); conformation sml boat, ref chair; max ring-bond diff 3.2%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C7 C15 C16 C18 C24]: max out-of-plane 0.416 A (ref 0.248); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.6%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C18 C19 C20 C22 C23 C24]: max out-of-plane 0.378 A (ref 0.025); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.3%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...O14 2.39 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C18...C22 2.40 A (1-4)"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C18 C19 C20 C22 C23 C24]: max out-of-plane 0.358 A (ref 0.025); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.3%"
         },
         {
           "level": "WARN",
           "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2755"
+        },
+        {
+          "level": "WARN",
+          "text": "large TotalP2 = 1078.8 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/exemestane.sdf",
@@ -41391,7 +41255,7 @@
       "aromatic_rings": 3,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 8.7%; first issue: angle C7-C10-C11  109.5  117.9  -7.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.7%, max angle diff 7.2%; first issue: angle C7-C10-C11  109.5  117.9  -7.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -41399,11 +41263,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle C17-C20-C21  104.6  110.7  -5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C20-C27  118.5  108.9  +8.7%  [calc]"
+          "text": "angle C17-C20-C27  109.5  115.5  -5.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -41597,63 +41457,59 @@
       "aromatic_rings": 0,
       "chiral_centers": 7,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 22.6%; first issue: angle C2-C9-H10  96.7  108.2  -10.7%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 15.2%; first issue: angle C2-C9-H10  124.7  108.2  +15.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C2-C13  109.5  115.7  -5.4%  [calc]"
+          "text": "angle C3-C4-C5  105.9  113.4  -6.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C2-C13  106.5  99.4  +7.1%  [calc]"
+          "text": "angle C5-C7-C9  99.8  108.5  -8.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-C5  105.1  113.4  -7.3%  [calc]"
+          "text": "angle H8-C7-C9  119.0  108.7  +9.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C9  114.3  108.7  +5.1%  [calc]"
+          "text": "angle C9-C7-C22  103.9  111.5  -6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C22  114.9  106.8  +7.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C9-C7-C22  101.5  111.5  -9.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C9-C7  102.7  113.2  -9.3%  [calc]"
+          "text": "angle C2-C9-C7  105.8  113.2  -6.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C9-H10  96.7  108.2  -10.7%  [calc]"
+          "text": "angle C2-C9-H10  124.7  108.2  +15.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-H10  96.7  106.5  -9.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C7-C9-C11  145.5  118.7  +22.6%  [calc]"
+          "text": "angle C7-C9-H10  98.0  106.5  -8.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H10-C9-C11  96.7  106.0  -8.8%  [calc]"
+          "text": "angle C7-C9-C11  125.0  118.7  +5.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H25-C24-N31  109.9  104.3  +5.4%  [calc]"
+          "text": "angle H10-C9-C11  98.7  106.0  -6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C26-C27-C28  114.7  122.1  -6.1%  [calc]"
+          "text": "angle C12-C13-C15  106.9  113.2  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C29-N31-H60  121.4  113.1  +7.4%  [calc]"
+          "text": "angle H25-C24-N31  109.5  104.3  +5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C26-C27-C28  114.6  122.1  -6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C29-N31-H60  121.2  113.1  +7.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -42379,11 +42235,27 @@
       "aromatic_rings": 2,
       "chiral_centers": 3,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 1.8%, max angle diff 5.1%; first issue: ring conformation boat, expected chair: 6-ring (non-aromatic) [N2 C3 C5 C6 C7 C8]: max out-of-plane 0.459 A (ref 0.259); conformation sml boat, ref chair; max ring-bond diff 1.5%",
+      "eval_summary": "ERROR; max bond diff 1.8%, max angle diff 6.7%; first issue: ring conformation boat, expected chair: 6-ring (non-aromatic) [N2 C3 C5 C6 C7 C8]: max out-of-plane 0.459 A (ref 0.259); conformation sml boat, ref chair; max ring-bond diff 1.5%",
       "eval_issues": [
         {
           "level": "WARN",
           "text": "angle C14-N13-H40  119.9  114.1  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C14-C16-N17  127.6  121.2  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N17-C16-C24  104.7  111.3  -6.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C16-N17-N18  110.8  103.9  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C16-C24-C23  128.7  135.8  -5.3%  [calc]"
         },
         {
           "level": "ERROR",
@@ -43637,199 +43509,195 @@
       "aromatic_rings": 0,
       "chiral_centers": 6,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 23.3%; first issue: angle C4-C5-C6  97.9  113.0  -13.3%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 20.8%; first issue: angle C4-C5-C6  100.6  113.0  -10.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C2-C1-H29  121.6  111.5  +9.0%  [calc]"
+          "text": "angle C1-C2-C3  109.5  116.5  -6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C2-H31  99.7  106.1  -6.0%  [calc]"
+          "text": "angle C2-C3-C14  117.9  110.4  +6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C3-C14  118.1  110.4  +7.0%  [calc]"
+          "text": "angle C4-C3-C14  111.2  117.1  -5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C3-C14  107.6  117.1  -8.1%  [calc]"
+          "text": "angle C3-C4-H33  118.2  110.7  +6.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C4-C5-C6  97.9  113.0  -13.3%  [calc]"
+          "text": "angle C4-C5-C6  100.6  113.0  -10.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H35-C5-H36  111.9  106.4  +5.2%  [calc]"
+          "text": "angle C5-C6-H7  111.9  106.4  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C6-H7  114.7  106.4  +7.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H7-C6-C8  116.4  107.2  +8.6%  [calc]"
+          "text": "angle C5-C6-C8  117.4  111.8  +5.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C8-C6-C26  99.4  111.1  -10.5%  [calc]"
+          "text": "angle C8-C6-C26  99.5  111.1  -10.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C6-C8-C10  101.0  109.2  -7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H9-C8-C18  115.3  107.0  +7.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C10-C8-C18  103.1  112.0  -7.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C10-C8  104.1  113.7  -8.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C10-H11  101.0  108.6  -7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C10-C12  110.9  103.8  +6.9%  [calc]"
+          "text": "angle C6-C8-H9  115.1  109.2  +5.4%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C8-C10-H11  94.4  105.8  -10.8%  [calc]"
+          "text": "angle C6-C8-C10  92.5  109.2  -15.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C8-C18  115.2  109.7  +5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H9-C8-C10  115.6  109.8  +5.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C8-C10-C12  140.4  118.4  +18.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H11-C10-C12  96.7  106.1  -8.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C14-C13  111.2  103.2  +7.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C14-O17  121.6  112.7  +7.9%  [calc]"
+          "text": "angle C3-C10-H11  131.2  108.6  +20.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C13-C14-O17  97.7  109.4  -10.7%  [calc]"
+          "text": "angle C8-C10-H11  92.1  105.8  -12.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H11-C10-C12  97.6  106.1  -8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C10-C12-C13  95.3  104.5  -8.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C3-C14-C13  109.6  103.2  +6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C3-C14-O17  119.1  112.7  +5.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C13-C14-O17  102.5  109.4  -6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C15-C14-O17  99.0  107.5  -8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C8-C18-C19  103.2  110.7  -6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C19-C18-H44  115.5  109.9  +5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C18-C19-H46  99.7  108.9  -8.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C20-C19-H45  114.1  108.3  +5.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C20-C19-H46  118.8  111.3  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C19-C20-C26  105.8  116.4  -9.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C14-O17-H42  122.0  107.1  +14.0%  [calc]"
+          "text": "angle C20-C21-C22  97.6  121.1  -19.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C18-C19  104.1  110.7  -5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C18-C19-H46  101.1  108.9  -7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C20-C19-H45  114.7  108.3  +5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C20-C19-H46  119.3  111.3  +7.2%  [calc]"
+          "text": "angle C20-C21-H47  135.2  123.2  +9.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C19-C20-C26  104.7  116.4  -10.1%  [calc]"
+          "text": "angle C22-C21-H47  127.2  115.5  +10.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C21-C20-C26  131.6  123.6  +6.5%  [calc]"
+          "text": "angle O23-C22-C24  116.3  122.6  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C22-C24-C25  118.7  110.2  +7.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C22-C24-H49  101.1  108.6  -7.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C20-C21-C22  100.7  121.1  -16.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C20-C21-H47  134.4  123.2  +9.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C21-H47  124.9  115.5  +8.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C24-C25  120.7  110.2  +9.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C24-H49  99.6  108.6  -8.3%  [calc]"
+          "text": "angle C25-C24-H48  122.0  109.4  +11.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C25-C24-H48  124.0  109.4  +13.3%  [calc]"
+          "text": "angle H48-C24-H49  92.8  108.4  -14.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C24-C25-C26  102.3  112.9  -9.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C24-C25-H50  115.1  108.4  +6.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H48-C24-H49  90.9  108.4  -16.2%  [calc]"
+          "text": "angle C24-C25-H51  129.6  108.7  +19.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C24-C25-C26  105.0  112.9  -7.0%  [calc]"
+          "text": "angle C26-C25-H50  117.4  110.1  +6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C24-C25-H50  115.0  108.4  +6.0%  [calc]"
+          "text": "angle C26-C25-H51  103.3  109.6  -5.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C24-C25-H51  131.0  108.7  +20.5%  [calc]"
+          "text": "angle H50-C25-H51  89.9  106.9  -16.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C26-C25-H50  116.6  110.1  +6.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C26-C25-H51  102.3  109.6  -6.7%  [calc]"
+          "text": "angle C6-C26-C20  117.1  111.0  +5.4%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H50-C25-H51  86.8  106.9  -18.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C26-C20  117.9  111.0  +6.2%  [calc]"
+          "text": "angle C6-C26-C25  123.9  110.5  +12.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C6-C26-C25  126.2  110.5  +14.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C26-H27  83.2  108.4  -23.3%  [calc]"
+          "text": "angle C6-C26-H27  87.2  108.4  -19.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C18 C19 C20 C26]: max out-of-plane 0.536 A (ref 0.284); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.6%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C18 C19 C20 C26]: max out-of-plane 0.496 A (ref 0.284); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.6%"
         },
         {
           "level": "WARN",
-          "text": "clash C8...C20 2.50 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C20...C24 2.49 A (1-4)"
+          "text": "clash C20...C24 2.50 A (1-4)"
         },
         {
           "level": "WARN",
           "text": ".info reports: Error? ring#1 num_fixed=2 strains=0.2933"
+        },
+        {
+          "level": "WARN",
+          "text": "large TotalP2 = 535.8 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/levonorgestrel.sdf",
@@ -44065,63 +43933,51 @@
       "aromatic_rings": 0,
       "chiral_centers": 7,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 39.1%; first issue: angle C5-C12-C14  145.7  118.3  +23.2%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 39.0%; first issue: angle C11-C12-H13  121.0  108.6  +11.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C1-C2-C23  109.8  116.2  -5.5%  [calc]"
+          "text": "angle C1-C2-C23  110.0  116.2  -5.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-H6  115.0  107.5  +7.0%  [calc]"
+          "text": "angle C4-C5-C12  103.9  111.4  -6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-C12  100.9  111.4  -9.4%  [calc]"
+          "text": "angle H6-C5-C12  119.3  109.1  +9.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H6-C5-C12  115.0  109.1  +5.4%  [calc]"
+          "text": "angle C7-C5-C12  99.3  109.0  -8.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C7-H8  111.5  105.8  +5.4%  [calc]"
+          "text": "angle C7-C9-C10  106.5  113.5  -6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-C10  106.0  113.5  -6.6%  [calc]"
+          "text": "angle C5-C12-C11  105.9  113.5  -6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C11-C16  109.6  116.8  -6.1%  [calc]"
+          "text": "angle C5-C12-H13  100.3  106.3  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C12-C11-C16  106.5  99.9  +6.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C12-C11  102.4  113.5  -9.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C12-H13  96.5  106.3  -9.2%  [calc]"
+          "text": "angle C5-C12-C14  124.8  118.3  +5.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C12-C14  145.7  118.3  +23.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C11-C12-H13  96.5  108.6  -11.1%  [calc]"
+          "text": "angle C11-C12-H13  121.0  108.6  +11.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H13-C12-C14  96.5  106.1  -9.1%  [calc]"
+          "text": "angle H13-C12-C14  99.9  106.1  -5.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C23-C24-C25  74.7  122.7  -39.1%  [calc]"
+          "text": "angle C23-C24-C25  74.8  122.7  -39.0%  [calc]"
         },
         {
           "level": "ERROR",
@@ -44129,15 +43985,15 @@
         },
         {
           "level": "ERROR",
-          "text": "angle C25-C24-H50  142.7  113.5  +25.7%  [calc]"
+          "text": "angle C25-C24-H50  142.6  113.5  +25.6%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C22-C28-C27  83.3  113.9  -26.9%  [calc]"
+          "text": "angle C22-C28-C27  83.1  113.9  -27.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C22-C28-H53  115.6  109.4  +5.6%  [calc]"
+          "text": "angle C22-C28-H53  115.6  109.4  +5.7%  [calc]"
         },
         {
           "level": "WARN",
@@ -44149,35 +44005,39 @@
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C2 C4 C5 C7 C22 C23]: max out-of-plane 0.485 A (ref 0.259); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.7%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C2 C4 C5 C7 C22 C23]: max out-of-plane 0.471 A (ref 0.259); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.7%"
         },
         {
           "level": "WARN",
-          "text": "clash C1...H52 2.20 A (1-7)"
+          "text": "clash C1...H52 2.17 A (1-7)"
         },
         {
           "level": "WARN",
-          "text": "clash C9...H57 1.92 A (1-5)"
+          "text": "clash C9...H57 1.93 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C17...H49 2.36 A (1-5)"
+          "text": "clash C17...C21 2.48 A (1-4)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C17...H47 2.35 A (1-5)"
         },
         {
           "level": "ERROR",
-          "text": "clash C22...C25 1.89 A (1-4)"
+          "text": "clash C22...C25 1.87 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash C22...O26 2.47 A (1-5)"
+          "text": "clash C22...O26 2.44 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C23...C27 2.17 A (1-4)"
+          "text": "clash C23...C27 2.19 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash C23...H52 2.21 A (1-5)"
+          "text": "clash C23...H52 2.25 A (1-5)"
         },
         {
           "level": "WARN",
@@ -44185,35 +44045,35 @@
         },
         {
           "level": "ERROR",
-          "text": "clash C25...C29 1.76 A (1-5)"
+          "text": "clash C25...C29 1.72 A (1-5)"
         },
         {
           "level": "ERROR",
-          "text": "clash C25...H55 1.67 A (1-6)"
+          "text": "clash C25...H55 1.65 A (1-6)"
         },
         {
           "level": "WARN",
-          "text": "clash C25...H56 1.83 A (1-6)"
+          "text": "clash C25...H56 1.79 A (1-6)"
         },
         {
           "level": "ERROR",
-          "text": "clash O26...C29 1.45 A (1-6)"
+          "text": "clash O26...C29 1.39 A (1-6)"
         },
         {
           "level": "ERROR",
-          "text": "clash O26...H55 1.23 A (1-7)"
+          "text": "clash O26...H55 1.19 A (1-7)"
         },
         {
           "level": "ERROR",
-          "text": "clash O26...H56 1.23 A (1-7)"
+          "text": "clash O26...H56 1.18 A (1-7)"
         },
         {
           "level": "WARN",
-          "text": "clash C27...H56 2.28 A (1-5)"
+          "text": "clash C27...H56 2.24 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash H36...H57 1.52 A (1-6)"
+          "text": "clash H36...H57 1.54 A (1-6)"
         },
         {
           "level": "WARN",
@@ -44650,7 +44510,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 2,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 1.8%, max angle diff 3.2%; first issue: .info reports: Error? ring#2 num_fixed=3 strains=1.1981",
+      "eval_summary": "MINOR; max bond diff 1.8%, max angle diff 3.6%; first issue: .info reports: Error? ring#2 num_fixed=3 strains=1.1981",
       "eval_issues": [
         {
           "level": "WARN",
@@ -44662,7 +44522,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 4172.1 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 3037.9 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/memantine.sdf",
@@ -45141,8 +45001,8 @@
       ],
       "aromatic_rings": 1,
       "chiral_centers": 0,
-      "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.0%, max angle diff 9.6%; first issue: bond N8-C9  1.460  1.364  +7.0%  [calc]",
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 7.0%, max angle diff 12.9%; first issue: angle C2-C1-C6  121.4  110.3  +10.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -45153,28 +45013,24 @@
           "text": "bond C12-N14  1.460  1.385  +5.4%  [calc]"
         },
         {
-          "level": "WARN",
-          "text": "angle C2-C1-C6  117.0  110.3  +6.1%  [calc]"
+          "level": "ERROR",
+          "text": "angle C2-C1-C6  121.4  110.3  +10.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C2-C3  120.0  111.4  +7.7%  [calc]"
+          "text": "angle C1-C2-C3  120.0  111.2  +7.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C3-N4  121.0  110.4  +9.6%  [calc]"
+          "text": "angle C2-C3-N4  118.7  110.5  +7.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-N4-C5  120.9  112.9  +7.1%  [calc]"
+          "text": "angle C3-N4-C5  120.8  112.9  +7.0%  [calc]"
         },
         {
-          "level": "WARN",
-          "text": "angle N4-C5-C6  120.0  110.5  +8.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C1-C6-C5  121.0  111.2  +8.8%  [calc]"
+          "level": "ERROR",
+          "text": "angle N4-C5-C6  124.7  110.4  +12.9%  [calc]"
         },
         {
           "level": "WARN",
@@ -45186,7 +45042,7 @@
         },
         {
           "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C1 C6 C5 N4 C3 C2]: max out-of-plane 0.000 A (ref 0.237); conformation sml planar, ref chair; max ring-bond diff 1.1%"
+          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C1 C2 C3 N4 C5 C6]: max out-of-plane 0.000 A (ref 0.237); conformation sml planar, ref chair; max ring-bond diff 1.1%"
         }
       ],
       "file": "molecules/structures/med/minoxidil.sdf",
@@ -45283,251 +45139,135 @@
       "aromatic_rings": 1,
       "chiral_centers": 5,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.8%, max angle diff 50.3%; first issue: angle C1-N2-C8  141.0  113.2  +24.6%  [calc]",
+      "eval_summary": "ERROR; max bond diff 4.0%, max angle diff 57.2%; first issue: angle C1-N2-C8  126.0  113.2  +11.4%  [calc]",
       "eval_issues": [
         {
-          "level": "WARN",
-          "text": "angle N2-C1-H26  116.5  110.8  +5.1%  [calc]"
-        },
-        {
           "level": "ERROR",
-          "text": "angle C1-N2-C8  141.0  113.2  +24.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C3-N2-C8  91.2  113.5  -19.6%  [calc]"
+          "text": "angle C1-N2-C8  126.0  113.2  +11.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C3-C4  104.6  112.1  -6.7%  [calc]"
+          "text": "angle C3-N2-C8  104.9  113.5  -7.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C3-H29  115.5  109.5  +5.5%  [calc]"
+          "text": "angle C3-C4-C5  119.9  112.6  +6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C3-H30  103.5  111.1  -6.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-C3-H29  118.7  107.7  +10.2%  [calc]"
+          "text": "angle C4-C5-C12  103.0  109.8  -6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C4-H32  116.2  108.7  +6.9%  [calc]"
+          "text": "angle C6-C5-C19  107.1  117.8  -9.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C4-C5-C12  94.0  109.8  -14.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-C5-C19  129.8  112.5  +15.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C5-C12  96.2  108.7  -11.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C5-C19  104.5  117.8  -11.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C12-C5-C19  117.3  97.6  +20.1%  [calc]"
+          "text": "angle C12-C5-C19  120.3  97.6  +23.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C6-H7  99.9  109.5  -8.8%  [calc]"
+          "text": "angle C5-C6-C8  99.9  106.4  -6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C6-C8  100.0  106.4  -6.1%  [calc]"
+          "text": "angle C5-C6-C24  119.0  112.1  +6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H7-C6-C8  101.7  107.9  -5.8%  [calc]"
+          "text": "angle H7-C6-C24  98.4  105.4  -6.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H7-C6-C24  86.1  105.4  -18.3%  [calc]"
+          "text": "angle N2-C8-C6  123.6  106.7  +15.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C8-C6-C24  142.9  115.3  +24.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle N2-C8-C6  139.8  106.7  +31.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle N2-C8-H9  92.6  106.8  -13.3%  [calc]"
+          "text": "angle N2-C8-H9  80.3  106.8  -24.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C8-C10  109.2  115.6  -5.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C8-C10  91.0  112.5  -19.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C8-C10-C11  135.5  114.6  +18.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C8-C10-H33  96.2  107.3  -10.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C11-C10-H33  95.2  107.0  -11.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C10-C11-C12  80.9  118.7  -31.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C10-C11-C16  161.0  123.9  +30.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C12-C11  147.4  126.5  +16.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C11-C12-C13  102.4  122.6  -16.4%  [calc]"
+          "text": "angle N2-C8-C10  123.0  115.6  +6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C12-C13-C14  131.9  120.5  +9.5%  [calc]"
+          "text": "angle C11-C10-H33  113.6  107.0  +6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C10-C11-C16  114.7  123.9  -7.4%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C12-C13-O18  61.5  112.9  -45.6%  [calc]"
+          "text": "angle C5-C12-C13  97.9  110.8  -11.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C11-C12-C13  115.8  122.6  -5.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C14-C13-O18  153.7  126.4  +21.6%  [calc]"
+          "text": "angle C12-C13-O18  81.8  112.9  -27.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C14-C13-O18  119.3  126.4  -5.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C13-C14-C15  104.3  118.7  -12.1%  [calc]"
+          "text": "angle C14-C15-C16  106.5  120.3  -11.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C15-C14-O17  130.0  119.8  +8.6%  [calc]"
+          "text": "angle C14-C15-H35  126.7  119.7  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C14-C15-C16  109.3  120.3  -9.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C14-O17-H37  113.3  106.2  +6.7%  [calc]"
+          "text": "angle C16-C15-H35  126.7  119.9  +5.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C13-O18-C19  139.9  104.1  +34.4%  [calc]"
+          "text": "angle C13-O18-C19  126.4  104.1  +21.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C19-O18  53.6  107.8  -50.3%  [calc]"
+          "text": "angle C5-C19-O18  65.7  107.8  -39.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C5-C19-C21  133.5  114.5  +16.7%  [calc]"
+          "text": "angle O18-C19-H20  165.8  105.5  +57.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle O18-C19-H20  156.7  105.5  +48.6%  [calc]"
+          "text": "angle O18-C19-C21  85.9  110.4  -22.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O18-C19-C21  104.3  110.4  -5.5%  [calc]"
+          "text": "angle H22-C21-C23  99.4  106.0  -6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H20-C19-C21  98.8  107.6  -8.1%  [calc]"
+          "text": "angle C21-C23-H38  126.2  117.2  +7.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C24-C23-H38  111.5  119.8  -6.9%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C19-C21-H22  130.3  108.0  +20.7%  [calc]"
+          "text": "angle C6-C24-C23  105.7  121.2  -12.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C24-H39  129.3  118.9  +8.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C19-C21-C23  92.3  116.2  -20.6%  [calc]"
+          "text": "ring conformation twist/half-chair, expected chair: 6-ring (non-aromatic) [N2 C3 C4 C5 C6 C8]: max out-of-plane 0.489 A (ref 0.317); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.9%"
         },
         {
           "level": "ERROR",
-          "text": "angle C19-C21-O25  126.9  111.8  +13.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H22-C21-C23  114.2  106.0  +7.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H22-C21-O25  83.5  106.2  -21.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C24-H39  127.8  118.9  +7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C23-C24-H39  111.6  119.9  -6.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C21-O25-H40  134.5  106.0  +26.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "ring conformation twist/half-chair, expected chair: 6-ring (non-aromatic) [N2 C3 C4 C5 C6 C8]: max out-of-plane 0.561 A (ref 0.317); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.8%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C6 C8 C10 C11 C12]: max out-of-plane 0.478 A (ref 0.383); conformation sml chair, ref twist/half-chair; max ring-bond diff 3.4%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 6-ring (aromatic) [C11 C12 C13 C14 C15 C16]: max out-of-plane 0.323 A (ref 0.035); conformation sml twist/half-chair, ref planar; max ring-bond diff 2.0%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C4...C8 2.42 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C4...O18 2.50 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C6...O18 2.49 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C6...H30 2.33 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C6...H33 1.82 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C12...H33 1.89 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C13...C16 2.50 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C13...O25 2.70 A (1-5)"
+          "text": "non-planar aromatic ring: 6-ring (aromatic) [C11 C12 C13 C14 C15 C16]: max out-of-plane 0.279 A (ref 0.035); conformation sml twist/half-chair, ref planar; max ring-bond diff 2.0%"
         },
         {
           "level": "WARN",
@@ -45547,7 +45287,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 922.1 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 2830.6 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/morphine.sdf",
@@ -46136,187 +45876,151 @@
       "aromatic_rings": 0,
       "chiral_centers": 6,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.6%, max angle diff 24.1%; first issue: angle C3-C4-C5  99.5  113.5  -12.4%  [calc]",
+      "eval_summary": "ERROR; max bond diff 2.6%, max angle diff 19.9%; first issue: angle C3-C4-C5  100.8  113.5  -11.2%  [calc]",
       "eval_issues": [
         {
+          "level": "ERROR",
+          "text": "angle C3-C4-C5  100.8  113.5  -11.2%  [calc]"
+        },
+        {
           "level": "WARN",
-          "text": "angle C3-C2-C13  107.2  117.2  -8.5%  [calc]"
+          "text": "angle H32-C4-H33  111.7  106.1  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C7-C5-C25  100.2  111.1  -9.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5-C7-H8  117.6  109.1  +7.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C3-C4-C5  99.5  113.5  -12.4%  [calc]"
+          "text": "angle C5-C7-C9  92.1  109.0  -15.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H32-C4-H33  112.1  106.1  +5.7%  [calc]"
+          "text": "angle H8-C7-C9  118.9  109.6  +8.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-H6  114.7  106.4  +7.8%  [calc]"
+          "text": "angle C9-C7-C17  104.1  111.8  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H6-C5-C7  116.3  107.1  +8.6%  [calc]"
+          "text": "angle C2-C9-C7  104.7  112.8  -7.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C7-C5-C25  98.3  111.1  -11.6%  [calc]"
+          "text": "angle C2-C9-H10  122.6  108.8  +12.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C7-C9  100.7  109.0  -7.7%  [calc]"
+          "text": "angle C7-C9-H10  99.9  106.3  -6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C17  115.8  107.4  +7.9%  [calc]"
+          "text": "angle C9-C11-C12  97.2  104.8  -7.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C7-C17  101.6  111.8  -9.2%  [calc]"
+          "text": "angle C7-C17-C18  104.1  110.7  -6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-C7  102.0  112.8  -9.6%  [calc]"
+          "text": "angle C17-C18-H43  102.5  108.9  -5.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C19-C18-H42  113.8  108.3  +5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C19-C18-H43  117.7  111.3  +5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C18-C19-C25  106.4  116.4  -8.6%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C9-H10  97.9  108.8  -10.0%  [calc]"
+          "text": "angle C19-C20-C21  97.0  121.1  -19.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-C11  109.7  103.5  +5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C9-H10  95.8  106.3  -9.9%  [calc]"
+          "text": "angle C19-C20-H44  135.0  123.2  +9.6%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C7-C9-C11  143.3  118.6  +20.8%  [calc]"
+          "text": "angle C21-C20-H44  128.0  115.5  +10.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H10-C9-C11  97.7  106.3  -8.0%  [calc]"
+          "text": "angle O22-C21-C23  116.2  122.6  -5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C13-C12  108.1  102.9  +5.0%  [calc]"
+          "text": "angle C21-C23-C24  118.3  110.2  +7.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C17-C18  103.4  110.7  -6.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C17-C18-H43  100.8  108.9  -7.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C19-C18-H42  115.0  108.3  +6.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C19-C18-H43  119.4  111.3  +7.2%  [calc]"
+          "text": "angle C21-C23-H46  101.3  108.6  -6.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C18-C19-C25  104.1  116.4  -10.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C20-C19-C25  132.2  123.6  +7.0%  [calc]"
+          "text": "angle C24-C23-H45  121.7  109.4  +11.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C19-C20-C21  101.4  121.1  -16.2%  [calc]"
+          "text": "angle H45-C23-H46  93.5  108.4  -13.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C19-C20-H44  134.5  123.2  +9.2%  [calc]"
+          "text": "angle C23-C24-C25  101.8  112.9  -9.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C21-C20-H44  124.0  115.5  +7.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C23-C24  121.1  110.2  +9.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C23-H46  99.2  108.6  -8.7%  [calc]"
+          "text": "angle C23-C24-H47  114.9  108.4  +5.9%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C24-C23-H45  124.4  109.4  +13.6%  [calc]"
+          "text": "angle C23-C24-H48  128.6  108.7  +18.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C25-C24-H47  117.4  110.1  +6.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H45-C23-H46  90.5  108.4  -16.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C23-C24-C25  105.7  112.9  -6.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C23-C24-H47  115.1  108.4  +6.1%  [calc]"
+          "text": "angle H47-C24-H48  90.7  106.9  -15.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C23-C24-H48  131.3  108.7  +20.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C25-C24-H47  116.4  110.1  +5.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C25-C24-H48  101.7  109.6  -7.2%  [calc]"
+          "text": "angle C5-C25-C24  124.0  110.4  +12.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H47-C24-H48  86.1  106.9  -19.5%  [calc]"
+          "text": "angle C5-C25-H26  88.1  108.4  -18.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C25-C19  118.5  111.2  +6.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C25-C24  126.8  110.4  +14.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C5-C25-H26  82.3  108.4  -24.1%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C7 C17 C18 C19 C25]: max out-of-plane 0.523 A (ref 0.280); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.6%"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C7 C17 C18 C19 C25]: max out-of-plane 0.539 A (ref 0.280); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.6%"
+          "text": "clash C1...H8 2.35 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C1...H8 2.38 A (1-5)"
+          "text": "clash C1...O16 2.48 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash C1...O16 2.49 A (1-4)"
+          "text": "clash C7...C19 2.48 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash C3...C14 2.49 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C4...H26 1.90 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C7...C19 2.49 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C19...C23 2.49 A (1-4)"
+          "text": "clash C19...C23 2.50 A (1-4)"
         },
         {
           "level": "WARN",
@@ -46425,72 +46129,24 @@
       ],
       "aromatic_rings": 3,
       "chiral_centers": 1,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.3%, max angle diff 34.4%; first issue: angle C9-C10-C11  120.8  109.0  +10.8%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.3%, max angle diff 9.5%; first issue: angle C8-C9-C10  121.2  112.3  +7.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C8-C9-C10  120.6  112.3  +7.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C9-C10-C11  120.8  109.0  +10.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C10-C11-N21  161.4  126.3  +27.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C12-C11-N21  72.9  108.2  -32.7%  [calc]"
+          "text": "angle C8-C9-C10  121.2  112.3  +7.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C11-C12-C15  116.4  107.6  +8.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C8-C13-C12  127.8  116.0  +10.2%  [calc]"
+          "text": "angle C9-C10-C11  119.4  109.0  +9.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C13-O14  109.9  121.8  -9.7%  [calc]"
+          "text": "angle C8-C13-C12  122.7  116.0  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C12-C15-C16  126.6  134.0  -5.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C15-C20  114.7  107.1  +7.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C15-C20-N21  73.6  107.3  -31.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C19-C20-N21  161.8  131.0  +23.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C11-N21-C20  147.5  109.7  +34.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C11-N21-C22  106.2  125.8  -15.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C20-N21-C22  106.3  124.4  -14.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 5-ring (aromatic) [C11 C12 C15 C20 N21]: max out-of-plane 0.196 A (ref 0.011); conformation sml envelope, ref planar; max ring-bond diff 1.3%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C8 C9 C10 C11 C12 C13]: max out-of-plane 0.003 A (ref 0.331); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.0%"
+          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C8 C9 C10 C11 C12 C13]: max out-of-plane 0.000 A (ref 0.331); conformation sml planar, ref twist/half-chair; max ring-bond diff 1.9%"
         },
         {
           "level": "WARN",
@@ -46913,28 +46569,32 @@
       ],
       "aromatic_rings": 1,
       "chiral_centers": 2,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.1%, max angle diff 10.6%; first issue: angle H4-C3-C9  118.4  107.0  +10.6%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.1%, max angle diff 7.4%; first issue: angle H4-C3-C9  112.4  107.0  +5.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H4-C3-C5  101.6  109.0  -6.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H4-C3-C9  118.4  107.0  +10.6%  [calc]"
+          "text": "angle H4-C3-C9  112.4  107.0  +5.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C5-H6  105.3  110.9  -5.1%  [calc]"
+          "text": "angle C11-C12-C13  124.1  130.6  -5.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C5-C11  120.8  113.9  +6.1%  [calc]"
+          "text": "angle C13-C12-N16  111.9  104.2  +7.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C3 C5 C7 O8 C9]: max out-of-plane 0.231 A (ref 0.246); conformation sml twist, ref envelope; max ring-bond diff 1.6%"
+          "text": "angle C12-C13-N14  103.7  111.2  -6.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N14-C13-H27  128.1  121.0  +5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C3 C5 C7 O8 C9]: max out-of-plane 0.232 A (ref 0.246); conformation sml twist, ref envelope; max ring-bond diff 1.6%"
         }
       ],
       "file": "molecules/structures/med/pilocarpine.sdf",
@@ -47208,99 +46868,127 @@
       "aromatic_rings": 0,
       "chiral_centers": 7,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 28.0%; first issue: angle C3-C2-C14  103.6  116.1  -10.7%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 28.5%; first issue: angle H7-C6-C28  121.6  105.9  +14.8%  [calc]",
       "eval_issues": [
         {
-          "level": "ERROR",
-          "text": "angle C3-C2-C14  103.6  116.1  -10.7%  [calc]"
+          "level": "WARN",
+          "text": "angle H32-C1-H33  111.9  105.7  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C2-C14  107.3  99.7  +7.6%  [calc]"
+          "text": "angle C10-C2-C14  104.9  99.7  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C3-C4  103.7  113.4  -8.5%  [calc]"
+          "text": "angle C2-C3-C4  103.1  113.4  -9.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H34-C3-H35  112.9  106.7  +5.7%  [calc]"
+          "text": "angle H34-C3-H35  113.5  106.7  +6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C6-C8  102.6  112.1  -8.5%  [calc]"
+          "text": "angle C4-C6-H7  98.2  104.4  -5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C6-C28  109.1  115.8  -5.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H7-C6-C28  118.5  105.9  +11.9%  [calc]"
+          "text": "angle C4-C6-C8  106.1  112.1  -5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C8-C20  100.9  110.5  -8.6%  [calc]"
+          "text": "angle C4-C6-C28  109.5  115.8  -5.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C10-C8  101.8  113.5  -10.3%  [calc]"
+          "text": "angle H7-C6-C28  121.6  105.9  +14.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C8-H9  115.7  109.6  +5.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C8-C10  101.9  108.7  -6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H9-C8-C10  117.3  109.6  +7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C10-C8-C20  103.6  110.5  -6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C10-C8  105.0  113.5  -7.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C10-H11  97.2  108.6  -10.4%  [calc]"
+          "text": "angle C2-C10-H11  121.9  108.6  +12.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C10-H11  96.3  106.0  -9.1%  [calc]"
+          "text": "angle C8-C10-H11  100.6  106.0  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C8-C10-C12  126.0  118.9  +5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H11-C10-C12  100.2  105.8  -5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C10-C12-C13  98.8  104.5  -5.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C14-C15  108.0  114.0  -5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C13-C14-C15  109.4  117.2  -6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C13-C14-O19  112.3  106.4  +5.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C8-C20-C21  103.9  112.4  -7.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C20-C21-H47  102.2  108.9  -6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C22-C21-H46  118.9  110.0  +8.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C21-C22-C23  109.9  120.4  -8.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C21-C22-C28  123.6  115.8  +6.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C8-C10-C12  146.7  118.9  +23.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H11-C10-C12  96.6  105.8  -8.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C14-C15  110.6  117.2  -5.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C8-C20-C21  104.7  112.4  -6.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C20-C21-H47  102.3  108.9  -6.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C21-H46  118.3  110.0  +7.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C22-C23  110.9  120.4  -7.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C22-C28  123.0  115.8  +6.2%  [calc]"
+          "text": "angle C22-C23-C24  87.1  121.9  -28.5%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C22-C23-C24  87.8  121.9  -28.0%  [calc]"
+          "text": "angle C22-C23-H48  139.8  122.9  +13.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C22-C23-H48  138.2  122.9  +12.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C24-C23-H48  133.9  115.2  +16.2%  [calc]"
+          "text": "angle C24-C23-H48  133.1  115.2  +15.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C23-C24-O25  114.9  121.4  -5.4%  [calc]"
+          "text": "angle C23-C24-O25  114.9  121.4  -5.3%  [calc]"
         },
         {
           "level": "WARN",
@@ -47308,79 +46996,67 @@
         },
         {
           "level": "WARN",
-          "text": "angle C24-C26-H49  109.6  116.4  -5.9%  [calc]"
+          "text": "angle C24-C26-H49  109.4  116.4  -6.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C26-C27-C28  98.5  125.3  -21.3%  [calc]"
+          "text": "angle C26-C27-C28  99.1  125.3  -20.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C26-C27-H50  128.0  117.6  +8.8%  [calc]"
+          "text": "angle C26-C27-H50  126.6  117.6  +7.6%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C28-C27-H50  133.3  117.1  +13.9%  [calc]"
+          "text": "angle C28-C27-H50  134.2  117.1  +14.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C22-C28-C27  104.6  110.9  -5.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C22-C28-C29  119.0  108.1  +10.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C28-C29-H51  124.8  111.0  +12.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C28-C29-H52  127.0  112.4  +12.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H51-C29-H52  93.7  106.0  -11.6%  [calc]"
+          "text": "angle C22-C28-C27  103.1  110.9  -7.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H51-C29-H53  96.4  107.0  -9.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H52-C29-H53  93.9  107.3  -12.5%  [calc]"
+          "text": "angle C22-C28-C29  118.5  108.1  +9.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C20 C21 C22 C28]: max out-of-plane 0.475 A (ref 0.238); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.7%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C20 C21 C22 C28]: max out-of-plane 0.471 A (ref 0.238); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.7%"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C22 C23 C24 C26 C27 C28]: max out-of-plane 0.409 A (ref 0.007); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.2%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C22 C23 C24 C26 C27 C28]: max out-of-plane 0.422 A (ref 0.007); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.2%"
         },
         {
           "level": "WARN",
-          "text": "clash C1...H9 2.36 A (1-5)"
+          "text": "clash C1...C15 2.42 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash C1...O30 2.49 A (1-5)"
+          "text": "clash C1...O30 2.59 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C3...O19 2.40 A (1-4)"
+          "text": "clash C4...H51 2.16 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C4...H52 2.30 A (1-5)"
+          "text": "clash H5...H51 1.59 A (1-6)"
         },
         {
           "level": "WARN",
-          "text": "clash C8...C22 2.49 A (1-4)"
+          "text": "clash C8...C22 2.48 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash C15...H32 2.24 A (1-5)"
+          "text": "clash C15...H32 2.08 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash O16...H32 2.13 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C17...H31 2.36 A (1-6)"
         },
         {
           "level": "WARN",
@@ -47388,19 +47064,19 @@
         },
         {
           "level": "WARN",
-          "text": "clash C24...C28 2.40 A (1-4)"
+          "text": "clash C24...C28 2.38 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash C24...C29 2.73 A (1-5)"
+          "text": "clash C24...C29 2.70 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash O25...C29 2.60 A (1-6)"
+          "text": "clash O25...C29 2.53 A (1-6)"
         },
         {
           "level": "WARN",
-          "text": "clash O25...H51 2.18 A (1-7)"
+          "text": "clash O25...H53 1.97 A (1-7)"
         },
         {
           "level": "WARN",
@@ -47408,7 +47084,7 @@
         },
         {
           "level": "WARN",
-          "text": "clash O30...H33 1.94 A (1-6)"
+          "text": "clash O30...H33 1.92 A (1-6)"
         },
         {
           "level": "WARN",
@@ -47532,187 +47208,187 @@
       "aromatic_rings": 0,
       "chiral_centers": 6,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.9%, max angle diff 26.5%; first issue: angle C2-C1-H32  134.0  112.6  +19.0%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.1%, max angle diff 28.2%; first issue: angle C3-C2-C10  124.4  106.9  +16.4%  [calc]",
       "eval_issues": [
         {
-          "level": "ERROR",
-          "text": "angle C2-C1-H32  134.0  112.6  +19.0%  [calc]"
+          "level": "WARN",
+          "text": "angle C1-C2-C10  105.2  113.3  -7.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H30-C1-H31  101.4  107.2  -5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H30-C1-H32  98.9  106.3  -7.0%  [calc]"
+          "text": "angle C1-C2-C14  103.7  110.6  -6.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle H31-C1-H32  91.9  107.1  -14.2%  [calc]"
+          "text": "angle C3-C2-C10  124.4  106.9  +16.4%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C1-C2-C3  121.8  109.4  +11.4%  [calc]"
+          "text": "angle C2-C3-C4  87.9  109.5  -19.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C3-H33  121.5  112.6  +7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C3-H34  119.2  111.4  +7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C4-C3-H34  114.5  108.5  +5.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C3-C4-O5  110.1  119.7  -8.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5-C4-C6  131.4  123.9  +6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C4-C6-C28  125.7  115.9  +8.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C8-C6-C28  104.1  112.9  -7.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C8-H9  119.8  109.6  +9.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C6-C8-C10  99.0  108.9  -9.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H9-C8-C10  101.9  108.7  -6.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C3-C2-C14  99.8  116.5  -14.3%  [calc]"
+          "text": "angle C2-C10-C12  117.2  103.7  +13.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C3-C4  82.4  109.5  -24.7%  [calc]"
+          "text": "angle C8-C10-H11  89.2  106.3  -16.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C3-H33  123.2  112.6  +9.4%  [calc]"
+          "text": "angle C8-C10-C12  126.7  118.1  +7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C3-H34  119.8  111.4  +7.5%  [calc]"
+          "text": "angle H11-C10-C12  97.3  106.2  -8.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C3-H33  112.9  107.3  +5.2%  [calc]"
+          "text": "angle C10-C12-C13  94.5  104.4  -9.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C10-C12-H36  105.1  111.5  -5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C13-C12-H36  116.9  110.4  +5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C14-C13  108.4  103.2  +5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C13-C14-O19  114.0  107.8  +5.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C4-C6-C8  124.0  108.8  +14.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-C6-C28  98.6  115.9  -14.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C8-C10  87.6  108.9  -19.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C8-C20  117.4  110.9  +5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C10-C12  109.7  103.7  +5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C8-C10-C12  108.3  118.1  -8.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C14-O19  116.6  109.3  +6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C14-O19  102.0  107.8  -5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C14-O19-H42  113.6  108.1  +5.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C8-C20-C21  84.1  111.8  -24.8%  [calc]"
+          "text": "angle C8-C20-C21  80.2  111.8  -28.2%  [calc]"
         },
         {
           "level": "WARN",
           "text": "angle C8-C20-H43  116.9  110.2  +6.1%  [calc]"
         },
         {
-          "level": "WARN",
-          "text": "angle C8-C20-H44  115.3  109.8  +5.0%  [calc]"
+          "level": "ERROR",
+          "text": "angle C21-C20-H43  121.8  108.7  +12.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C21-C20-H43  115.4  108.7  +6.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C20-H44  115.1  109.5  +5.1%  [calc]"
+          "text": "angle C21-C20-H44  115.3  109.5  +5.4%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C21-C22-C23  101.7  119.9  -15.2%  [calc]"
+          "text": "angle C20-C21-C22  125.1  110.3  +13.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C20-C21-H45  103.5  110.2  -6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C22-C21-H46  102.5  111.4  -7.9%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C23-C22-C28  106.3  123.7  -14.1%  [calc]"
+          "text": "angle C21-C22-C23  106.8  119.9  -10.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C22-C23-H47  116.5  122.9  -5.2%  [calc]"
+          "text": "angle C6-C28-C27  117.1  110.6  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C23-C24-O25  133.3  121.3  +9.8%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C23-C24-C26  94.9  117.2  -19.0%  [calc]"
+          "text": "angle C22-C28-C27  103.6  110.6  -6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O25-C24-C26  131.8  121.5  +8.5%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C2 C3 C4 C6 C8 C10]: max out-of-plane 0.497 A (ref 0.278); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.5%"
         },
         {
           "level": "WARN",
-          "text": "angle C24-C26-H48  122.6  116.5  +5.2%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C20 C21 C22 C28]: max out-of-plane 0.594 A (ref 0.238); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.1%"
         },
         {
           "level": "WARN",
-          "text": "angle C26-C27-C28  117.9  125.4  -6.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C28-C22  78.7  107.1  -26.5%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C22 C23 C24 C26 C27 C28]: max out-of-plane 0.231 A (ref 0.019); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.3%"
         },
         {
           "level": "WARN",
-          "text": "angle C6-C28-C29  119.6  113.1  +5.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C22-C28-C27  96.6  110.6  -12.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C22-C28-C29  119.8  108.4  +10.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C27-C28-C29  120.3  107.0  +12.5%  [calc]"
+          "text": "clash C1...H9 2.35 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C28-C29-H50  105.9  112.4  -5.8%  [calc]"
+          "text": "clash C1...C15 2.40 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "angle C28-C29-H52  100.3  111.0  -9.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H50-C29-H51  122.7  106.9  +14.7%  [calc]"
+          "text": "clash C4...C10 2.34 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C22 C23 C24 C26 C27 C28]: max out-of-plane 0.517 A (ref 0.019); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.5%"
+          "text": "clash C4...H11 1.99 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C1...C4 2.50 A (1-4)"
+          "text": "clash C8...C22 2.23 A (1-4)"
         },
         {
           "level": "WARN",
-          "text": "clash O5...C27 2.71 A (1-5)"
+          "text": "clash H9...C22 1.98 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash O5...C28 2.47 A (1-4)"
+          "text": "clash C15...H30 2.27 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C8...C22 2.47 A (1-4)"
+          "text": "clash C15...H31 2.32 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash O16...H31 2.20 A (1-6)"
         },
         {
           "level": "WARN",
@@ -47721,10 +47397,6 @@
         {
           "level": "WARN",
           "text": ".info reports: Error? ring#4 num_fixed=2 strains=0.2908"
-        },
-        {
-          "level": "WARN",
-          "text": "large TotalP2 = 50.5 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/prednisone.sdf",
@@ -48123,7 +47795,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 2087.9 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 2797.9 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/progesterone.sdf",
@@ -48837,7 +48509,7 @@
       "aromatic_rings": 2,
       "chiral_centers": 5,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 8.7%, max angle diff 9.1%; first issue: non-planar aromatic ring: 6-ring (aromatic) [C3 C4 C5 C10 C11 C12]: max out-of-plane 0.162 A (ref 0.001); conformation sml twist/half-chair, ref planar; max ring-bond diff 7.4%",
+      "eval_summary": "ERROR; max bond diff 8.7%, max angle diff 9.4%; first issue: non-planar aromatic ring: 6-ring (aromatic) [C3 C4 C5 C10 C11 C12]: max out-of-plane 0.161 A (ref 0.001); conformation sml twist/half-chair, ref planar; max ring-bond diff 7.4%",
       "eval_issues": [
         {
           "level": "WARN",
@@ -48881,47 +48553,43 @@
         },
         {
           "level": "WARN",
-          "text": "angle H14-C13-O28  109.3  103.9  +5.2%  [calc]"
+          "text": "angle H14-C13-O28  109.2  103.9  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C17-C18-C24  117.9  109.3  +7.8%  [calc]"
+          "text": "angle C17-C18-C24  117.7  109.3  +7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H19-C18-C20  120.3  110.7  +8.7%  [calc]"
+          "text": "angle H19-C18-C20  121.1  110.7  +9.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N22-C23-C24  102.0  112.2  -9.1%  [calc]"
+          "text": "angle N22-C23-C24  103.0  112.2  -8.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C18-C24-H25  99.4  107.7  -7.7%  [calc]"
+          "text": "angle C18-C24-H25  99.6  107.7  -7.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C15 C17 C18 C20 C21 N22]: max out-of-plane 0.540 A (ref 0.482); conformation sml twist/half-chair, ref boat; max ring-bond diff 2.5%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C15 C17 C18 C20 C21 N22]: max out-of-plane 0.539 A (ref 0.482); conformation sml twist/half-chair, ref boat; max ring-bond diff 2.5%"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C15 C17 C18 C24 C23 N22]: max out-of-plane 0.475 A (ref 0.466); conformation sml twist/half-chair, ref boat; max ring-bond diff 2.5%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C15 C17 C18 C24 C23 N22]: max out-of-plane 0.473 A (ref 0.466); conformation sml twist/half-chair, ref boat; max ring-bond diff 2.5%"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C18 C20 C21 N22 C23 C24]: max out-of-plane 0.490 A (ref 0.487); conformation sml twist/half-chair, ref boat; max ring-bond diff 2.0%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C18 C20 C21 N22 C23 C24]: max out-of-plane 0.485 A (ref 0.487); conformation sml twist/half-chair, ref boat; max ring-bond diff 2.0%"
         },
         {
           "level": "ERROR",
-          "text": "non-planar aromatic ring: 6-ring (aromatic) [C3 C4 C5 C10 C11 C12]: max out-of-plane 0.162 A (ref 0.001); conformation sml twist/half-chair, ref planar; max ring-bond diff 7.4%"
+          "text": "non-planar aromatic ring: 6-ring (aromatic) [C3 C4 C5 C10 C11 C12]: max out-of-plane 0.161 A (ref 0.001); conformation sml twist/half-chair, ref planar; max ring-bond diff 7.4%"
         },
         {
           "level": "WARN",
-          "text": "clash C18...N22 2.48 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C21...H25 2.31 A (1-5)"
+          "text": "clash C18...N22 2.49 A (1-4)"
         },
         {
           "level": "WARN",
@@ -48933,7 +48601,7 @@
         },
         {
           "level": "WARN",
-          "text": "large TotalP2 = 805.6 kJ/mol (strain or LJ overlap)"
+          "text": "large TotalP2 = 773.7 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/quinidine.sdf",
@@ -49312,7 +48980,7 @@
       "aromatic_rings": 1,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.4%, max angle diff 6.3%; first issue: bond N15-C16  1.460  1.385  +5.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.4%, max angle diff 5.9%; first issue: bond N15-C16  1.460  1.385  +5.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -49325,18 +48993,6 @@
         {
           "level": "WARN",
           "text": "angle H27-C5-H28  109.5  103.9  +5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C10-C11-C12  138.0  130.2  +5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C11-C16  102.0  108.9  -6.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C11-C12-C13  107.9  102.3  +5.4%  [calc]"
         },
         {
           "level": "WARN",
@@ -49896,19 +49552,19 @@
       "aromatic_rings": 3,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.5%, max angle diff 6.4%; first issue: angle C4-N5-N6  110.8  104.1  +6.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.5%, max angle diff 6.1%; first issue: angle C4-N5-N6  110.5  104.1  +6.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C4-N5-N6  110.8  104.1  +6.4%  [calc]"
+          "text": "angle C4-N5-N6  110.5  104.1  +6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N5-N6-C33  126.3  119.9  +5.3%  [calc]"
+          "text": "angle N5-N6-C7  106.8  113.1  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle S20-N23-C24  108.7  114.8  -5.4%  [calc]"
+          "text": "angle N5-N6-C33  126.5  119.9  +5.5%  [calc]"
         },
         {
           "level": "WARN",
@@ -50309,40 +49965,44 @@
       ],
       "aromatic_rings": 3,
       "chiral_centers": 2,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 10.1%; first issue: angle C4-N6-C14  127.3  115.6  +10.1%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.2%, max angle diff 9.2%; first issue: angle C1-N2-C3  124.9  117.5  +6.3%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C1-N2-C3  124.5  117.5  +5.9%  [calc]"
+          "text": "angle C1-N2-C3  124.9  117.5  +6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-N2-C9  125.2  118.7  +5.5%  [calc]"
+          "text": "angle C1-N2-C9  124.9  118.7  +5.2%  [calc]"
         },
         {
           "level": "WARN",
           "text": "angle C3-N2-C9  110.2  117.9  -6.5%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle C4-N6-C14  127.3  115.6  +10.1%  [calc]"
+          "level": "WARN",
+          "text": "angle C4-N6-C14  126.3  115.6  +9.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C11-C12  120.1  109.8  +9.4%  [calc]"
+          "text": "angle C7-C11-C12  117.9  109.8  +7.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C12-C13-C14  120.4  127.5  -5.5%  [calc]"
+          "text": "angle C12-C13-C14  118.9  127.5  -6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N6-C14-C13  120.0  110.7  +8.4%  [calc]"
+          "text": "angle C14-C13-N25  133.6  124.7  +7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-C14-C16  103.9  111.5  -6.8%  [calc]"
+          "text": "angle N6-C14-C13  119.5  110.7  +7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C13-C14-C16  104.0  111.5  -6.7%  [calc]"
         },
         {
           "level": "WARN",
@@ -50358,11 +50018,11 @@
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [N2 C3 C4 N6 C7 C9]: max out-of-plane 0.250 A (ref 0.328); conformation sml chair, ref twist/half-chair; max ring-bond diff 3.2%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [N2 C3 C4 N6 C7 C9]: max out-of-plane 0.249 A (ref 0.328); conformation sml chair, ref twist/half-chair; max ring-bond diff 3.2%"
         },
         {
           "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [N6 C7 C11 C12 C13 C14]: max out-of-plane 0.010 A (ref 0.246); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.7%"
+          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [N6 C7 C11 C12 C13 C14]: max out-of-plane 0.010 A (ref 0.246); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.6%"
         }
       ],
       "file": "molecules/structures/med/tadalafil.sdf",
@@ -50704,147 +50364,243 @@
       "aromatic_rings": 0,
       "chiral_centers": 6,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 38.7%; first issue: angle C2-C9-H10  96.5  108.4  -11.0%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 24.6%; first issue: angle H6-C5-C24  120.5  106.3  +13.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C9-C2-C13  106.6  99.2  +7.4%  [calc]"
+          "text": "angle H27-C1-H28  112.5  107.1  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-C5  106.0  113.6  -6.7%  [calc]"
+          "text": "angle C9-C2-C13  105.6  99.2  +6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-H6  110.8  105.4  +5.1%  [calc]"
+          "text": "angle C2-C3-C4  100.5  111.5  -9.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H6-C5-C7  111.2  105.7  +5.2%  [calc]"
+          "text": "angle H29-C3-H30  115.2  106.3  +8.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C9  115.4  109.2  +5.6%  [calc]"
+          "text": "angle C3-C4-H31  101.7  107.5  -5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C16  114.8  107.6  +6.6%  [calc]"
+          "text": "angle H31-C4-H32  112.6  106.3  +6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C7-C16  100.8  111.4  -9.5%  [calc]"
+          "text": "angle C4-C5-H6  98.1  105.4  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-C7  102.5  112.7  -9.0%  [calc]"
+          "text": "angle C4-C5-C7  104.1  112.0  -7.0%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C2-C9-H10  96.5  108.4  -11.0%  [calc]"
+          "text": "angle H6-C5-C24  120.5  106.3  +13.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-H10  96.5  106.6  -9.5%  [calc]"
+          "text": "angle C5-C7-H8  115.6  109.8  +5.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5-C7-C9  101.5  108.8  -6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H8-C7-C9  118.2  109.2  +8.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C9-C7-C16  102.9  111.4  -7.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C9-C7  105.2  112.7  -6.7%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C7-C9-C11  145.6  119.2  +22.2%  [calc]"
+          "text": "angle C2-C9-H10  121.8  108.4  +12.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H10-C9-C11  96.5  105.9  -8.9%  [calc]"
+          "text": "angle C7-C9-H10  101.1  106.6  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C7-C9-C11  125.4  119.2  +5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H10-C9-C11  100.6  105.9  -5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C9-C11-C12  98.8  104.1  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C13-O15  108.0  114.1  -5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C7-C16-C17  103.6  111.2  -6.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C16-C17-H41  101.9  108.7  -6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C18-C17-H40  117.1  108.9  +7.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C18-C17-H41  117.3  111.2  +5.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C17-C18-C19  113.1  119.5  -5.4%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C18-C19-C20  74.7  121.9  -38.7%  [calc]"
+          "text": "angle C18-C19-C20  91.8  121.9  -24.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C18-C19-H42  133.0  122.9  +8.2%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C18-C19-H42  142.7  122.9  +16.1%  [calc]"
+          "text": "angle C20-C19-H42  135.1  115.2  +17.3%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C20-C19-H42  142.7  115.2  +23.9%  [calc]"
+          "text": "angle C19-C20-C22  130.0  118.0  +10.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O21-C20-C22  113.9  122.4  -7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C20-C22-H43  118.2  108.5  +9.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C20-C22-H44  102.7  108.8  -5.6%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C22-C23-C24  84.2  113.8  -26.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C23-H45  115.4  108.4  +6.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C23-H46  115.4  107.9  +6.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C24-C23-H46  115.4  109.4  +5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C7 C16 C17 C18 C24]: max out-of-plane 0.482 A (ref 0.264); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.7%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C4...H48 1.88 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C17...H44 2.36 A (1-6)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C18...C22 2.08 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C18...H44 2.06 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C19...H49 2.14 A (1-5)"
+          "text": "angle C23-C22-H43  123.1  109.1  +12.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "clash C20...C24 1.97 A (1-4)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash C20...C25 1.92 A (1-5)"
+          "text": "angle H43-C22-H44  94.2  108.2  -12.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash C20...H47 2.01 A (1-6)"
+          "text": "angle C22-C23-C24  102.7  113.8  -9.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash C20...H49 1.77 A (1-6)"
+          "text": "angle C22-C23-H46  116.0  107.9  +7.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash O21...C24 2.63 A (1-5)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash O21...C25 1.76 A (1-6)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash O21...H47 1.48 A (1-7)"
-        },
-        {
-          "level": "ERROR",
-          "text": "clash O21...H49 1.50 A (1-7)"
+          "text": "angle C24-C23-H45  119.2  110.7  +7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash H31...H48 1.53 A (1-6)"
+          "text": "angle C24-C23-H46  118.7  109.4  +8.6%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle H45-C23-H46  91.3  106.4  -14.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5-C24-C18  100.6  109.5  -8.1%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C5-C24-C25  100.2  112.0  -10.6%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C18-C24-C25  122.8  108.2  +13.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C7 C16 C17 C18 C24]: max out-of-plane 0.478 A (ref 0.264); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.7%"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C1...O15 2.44 A (1-4)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C1...H32 2.35 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C4...C25 2.40 A (1-4)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C4...H48 2.29 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C4...H49 2.16 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C7...C18 2.43 A (1-4)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash O15...H27 2.17 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C20...C24 2.27 A (1-4)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C20...C25 2.73 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C20...H47 2.29 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash O21...C25 2.66 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash O21...H47 1.81 A (1-7)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash C25...H31 2.16 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash H31...H48 1.58 A (1-6)"
         },
         {
           "level": "WARN",
           "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
+        },
+        {
+          "level": "WARN",
+          "text": "large TotalP2 = 144.0 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/testosterone.sdf",
@@ -50941,19 +50697,19 @@
       "aromatic_rings": 2,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.3%, max angle diff 5.9%; first issue: bond N2-C3  1.460  1.373  +6.3%  [calc]",
+      "eval_summary": "MINOR; max bond diff 6.2%, max angle diff 5.7%; first issue: bond N2-C3  1.458  1.373  +6.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond N2-C3  1.460  1.373  +6.3%  [calc]"
+          "text": "bond N2-C3  1.458  1.373  +6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C3-N13  133.6  126.7  +5.4%  [calc]"
+          "text": "angle N2-C3-N13  134.0  126.7  +5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-N7  119.2  112.6  +5.9%  [calc]"
+          "text": "angle C4-C5-N7  118.9  112.6  +5.6%  [calc]"
         }
       ],
       "file": "molecules/structures/med/theophylline.sdf",
@@ -51272,7 +51028,7 @@
       "aromatic_rings": 3,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.6%, max angle diff 5.7%; first issue: bond N8-N9  1.447  1.357  +6.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 6.6%, max angle diff 8.3%; first issue: bond N8-N9  1.447  1.357  +6.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -51280,7 +51036,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle S20-N23-C24  108.7  115.2  -5.7%  [calc]"
+          "text": "angle C4-N8-N9  137.9  127.4  +8.3%  [calc]"
         }
       ],
       "file": "molecules/structures/med/vardenafil.sdf",
