@@ -552,6 +552,39 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
   margin: 0;
 }
 
+.meta-repeat {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 6px 14px;
+  margin: 14px 0 0;
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-user-select: text;
+  user-select: text;
+  cursor: text;
+}
+
+.meta-repeat[hidden] { display: none; }
+
+.meta-repeat dt {
+  margin: 0;
+  font-weight: 650;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.meta-repeat dd {
+  margin: 0;
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 .props {
   width: 100%;
   border-collapse: collapse;

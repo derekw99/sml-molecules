@@ -53,6 +53,7 @@ const els = {
   smilesLabel: document.getElementById("smiles-label"),
   summary: document.getElementById("summary"),
   issues: document.getElementById("issues"),
+  metaRepeat: document.getElementById("meta-repeat"),
   specials: document.getElementById("specials"),
   movieWrap: document.getElementById("movie-wrap"),
   movie: document.getElementById("movie"),
@@ -413,6 +414,7 @@ function clearStage() {
   els.smiles.textContent = "";
   els.summary.textContent = "";
   els.status.hidden = true;
+  clearMetaRepeat();
 }
 
 function fileName(mol) {
@@ -432,6 +434,37 @@ function fieldText(value) {
   if (Array.isArray(value)) return value.map((item) => String(item).trim()).filter(Boolean).join(", ");
   if (value == null) return "";
   return String(value).trim();
+}
+
+// Repeat NAME, AKA, $CHMP and $PHYP below the 3D graph, as plain selectable
+// text, because the header above the graph can be hard to read and copy.
+function fillMetaRepeat(mol) {
+  const box = els.metaRepeat;
+  if (!box) return;
+  const rows = [["NAME", fieldText(mol.name)]];
+  const aka = fieldText(mol.aka != null ? mol.aka : mol.aliases);
+  if (aka) rows.push(["AKA", aka]);
+  const chmp = fieldText(mol.chmp);
+  if (chmp) rows.push(["$CHMP", chmp]);
+  const phyp = fieldText(mol.phyp);
+  if (phyp) rows.push(["$PHYP", phyp]);
+  const nodes = [];
+  for (const [label, value] of rows) {
+    const dt = document.createElement("dt");
+    dt.textContent = label;
+    const dd = document.createElement("dd");
+    dd.textContent = value || "\u2014";
+    nodes.push(dt, dd);
+  }
+  box.replaceChildren(...nodes);
+  box.hidden = false;
+}
+
+function clearMetaRepeat() {
+  const box = els.metaRepeat;
+  if (!box) return;
+  box.replaceChildren();
+  box.hidden = true;
 }
 
 function fillInfo(mol) {
@@ -683,6 +716,7 @@ async function showMolecule(mol) {
   const index = list.findIndex((item) => item.id === mol.id);
   els.pos.textContent = index >= 0 ? `${index + 1} / ${list.length}` : `— / ${list.length}`;
   fillInfo(mol);
+  fillMetaRepeat(mol);
   fillProps(mol);
   renderSpecials(mol);
   showMovie(mol);
