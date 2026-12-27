@@ -10978,19 +10978,27 @@
       "aromatic_rings": 0,
       "chiral_centers": 8,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.9%, max angle diff 8.8%; first issue: angle H36-C1-H37  111.7  105.3  +6.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.0%, max angle diff 9.1%; first issue: angle H36-C1-H37  111.7  105.3  +6.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H36-C1-H37  111.7  105.3  +6.0%  [calc]"
+          "text": "angle H36-C1-H37  111.7  105.3  +6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H15-C14-C16  117.1  107.9  +8.5%  [calc]"
+          "text": "angle H15-C14-C16  117.7  107.9  +9.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H15-C14-C21  98.2  106.5  -7.7%  [calc]"
+          "text": "angle H15-C14-C21  98.2  106.5  -7.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C23-C24-C25  118.3  124.7  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C24-C25-C31  111.4  120.1  -7.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -10998,19 +11006,19 @@
         },
         {
           "level": "WARN",
-          "text": "angle C19-C26-C33  101.6  111.4  -8.8%  [calc]"
+          "text": "angle C25-C26-C27  102.4  109.1  -6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C25-C26-C27  116.0  109.1  +6.3%  [calc]"
+          "text": "angle C25-C31-C29  102.0  112.3  -9.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H72-C34-H73  115.9  106.7  +8.6%  [calc]"
+          "text": "angle H73-C34-H74  115.9  106.7  +8.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash C33...H58 2.24 A (1-5)"
+          "text": "clash C33...H58 2.26 A (1-5)"
         },
         {
           "level": "WARN",
@@ -37553,15 +37561,11 @@
       "aromatic_rings": 1,
       "chiral_centers": 5,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 16.2%; first issue: angle C3-N2-C8  126.9  113.5  +11.8%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 11.5%; first issue: angle C22-C24-C25  109.2  123.3  -11.5%  [calc]",
       "eval_issues": [
         {
-          "level": "ERROR",
-          "text": "angle C3-N2-C8  126.9  113.5  +11.8%  [calc]"
-        },
-        {
           "level": "WARN",
-          "text": "angle C4-C5-C6  117.6  109.5  +7.5%  [calc]"
+          "text": "angle C4-C5-C12  116.0  109.7  +5.8%  [calc]"
         },
         {
           "level": "WARN",
@@ -37573,11 +37577,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle N2-C8-C6  101.1  106.8  -5.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle N2-C8-C10  134.3  115.6  +16.2%  [calc]"
+          "text": "angle N2-C8-C10  123.2  115.6  +6.6%  [calc]"
         },
         {
           "level": "WARN",
@@ -37614,10 +37614,6 @@
         {
           "level": "WARN",
           "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C5 C12 C13 O19 C20]: max out-of-plane 0.020 A (ref 0.168); conformation sml planar, ref envelope; max ring-bond diff 3.2%"
-        },
-        {
-          "level": "ERROR",
-          "text": "ring conformation boat, expected chair: 6-ring (non-aromatic) [N2 C3 C4 C5 C6 C8]: max out-of-plane 0.451 A (ref 0.318); conformation sml boat, ref chair; max ring-bond diff 2.2%"
         },
         {
           "level": "WARN",
@@ -37965,67 +37961,67 @@
       "aromatic_rings": 0,
       "chiral_centers": 7,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.0%, max angle diff 10.3%; first issue: angle C18-C19-H20  119.4  108.2  +10.3%  [calc]",
+      "eval_summary": "ERROR; max bond diff 3.9%, max angle diff 10.7%; first issue: angle C17-C18-C23  127.8  116.2  +10.0%  [calc]",
       "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle C2-C3-C4  121.9  113.8  +7.1%  [calc]"
+        },
         {
           "level": "WARN",
           "text": "angle C3-C4-C5  116.9  110.3  +6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H12-C11-C13  102.2  109.9  -7.0%  [calc]"
+          "text": "angle C2-C13-C15  107.0  115.8  -7.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-C11-C19  114.3  108.6  +5.2%  [calc]"
+          "text": "angle H14-C13-C15  112.2  104.2  +7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C11-C19-C18  105.8  114.3  -7.4%  [calc]"
+          "text": "angle C17-C18-C19  116.3  106.9  +8.8%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle C18-C19-H20  119.4  108.2  +10.3%  [calc]"
+          "text": "angle C17-C18-C23  127.8  116.2  +10.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C18 C19 C21 C22 C23]: max out-of-plane 0.249 A (ref 0.294); conformation sml twist, ref envelope; max ring-bond diff 2.9%"
+          "text": "angle C17-C18-C29  102.2  111.2  -8.1%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "ring conformation twist/half-chair, expected chair: 6-ring (non-aromatic) [C11 C13 C15 C17 C18 C19]: max out-of-plane 0.359 A (ref 0.280); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.7%"
+          "text": "angle C19-C18-C29  101.1  113.2  -10.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash C1...O30 2.66 A (1-5)"
+          "text": "angle C23-C18-C29  101.4  109.2  -7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash C3...O30 2.70 A (1-5)"
+          "text": "angle C11-C19-H20  97.9  105.8  -7.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash H12...C29 2.20 A (1-5)"
+          "text": "clash C1...O30 2.50 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C15...H34 2.19 A (1-5)"
+          "text": "clash C21...H53 2.34 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C24...H53 2.19 A (1-5)"
+          "text": "clash C22...H53 2.30 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash O25...H48 2.17 A (1-5)"
+          "text": "clash O25...H48 2.16 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash O30...H34 2.03 A (1-6)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#3 num_fixed=4 strains=1.8943"
+          "text": ".info reports: Error? ring#3 num_fixed=4 strains=0.5220"
         }
       ],
       "file": "molecules/structures/med/cortisol.sdf",
@@ -38139,51 +38135,35 @@
       "aromatic_rings": 0,
       "chiral_centers": 6,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 7.4%; first issue: angle C3-C2-C8  115.0  109.4  +5.1%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 7.7%; first issue: angle C2-C3-C4  120.7  113.9  +5.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C2-C8  115.0  109.4  +5.1%  [calc]"
+          "text": "angle C2-C3-C4  120.7  113.9  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C3-C4  120.1  113.9  +5.4%  [calc]"
+          "text": "angle C3-C4-C5  118.8  110.3  +7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-C5  118.4  110.3  +7.4%  [calc]"
+          "text": "angle C18-C19-H20  116.2  108.7  +6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C11-C13  116.3  109.9  +5.8%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C18 C19 C21 C22 C23]: max out-of-plane 0.231 A (ref 0.291); conformation sml twist, ref envelope; max ring-bond diff 2.8%"
         },
         {
           "level": "WARN",
-          "text": "angle H14-C13-C15  110.4  103.9  +6.3%  [calc]"
+          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C2 C3 C4 C5 C7 C8]: max out-of-plane 0.000 A (ref 0.312); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.6%"
         },
         {
           "level": "WARN",
-          "text": "angle C18-C19-H20  115.9  108.7  +6.7%  [calc]"
+          "text": "clash C24...H53 2.30 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C18 C19 C21 C22 C23]: max out-of-plane 0.239 A (ref 0.291); conformation sml twist, ref envelope; max ring-bond diff 2.8%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C2 C3 C4 C5 C7 C8]: max out-of-plane 0.046 A (ref 0.312); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.6%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C15...H33 2.37 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C24...H52 2.33 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#3 num_fixed=4 strains=1.9728"
+          "text": ".info reports: Error? ring#3 num_fixed=4 strains=0.6624"
         }
       ],
       "file": "molecules/structures/med/cortisone.sdf",
@@ -39400,108 +39380,48 @@
       ],
       "aromatic_rings": 1,
       "chiral_centers": 7,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.1%, max angle diff 14.8%; first issue: angle C1-C2-C3  98.1  110.0  -10.7%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.2%, max angle diff 9.0%; first issue: angle C2-C9-C7  107.1  113.4  -5.5%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C2-C1-H45  105.2  112.5  -6.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C1-C2-C3  98.1  110.0  -10.7%  [calc]"
+          "text": "angle C2-C9-C7  107.1  113.4  -5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C2-C13  123.7  115.0  +7.6%  [calc]"
+          "text": "angle C2-C9-H10  118.0  108.3  +9.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C2-C13  108.5  98.9  +9.7%  [calc]"
+          "text": "angle H35-C34-N41  109.9  104.3  +5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-C36  108.4  114.7  -5.5%  [calc]"
+          "text": "angle C36-C37-C38  114.7  122.2  -6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C7-C9  99.7  108.6  -8.1%  [calc]"
+          "text": "angle C39-N41-H64  122.0  113.1  +7.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C9  117.6  108.8  +8.0%  [calc]"
+          "text": "aromatic ring slightly non-planar: 6-ring (aromatic) [C18 C19 C20 C21 C22 C23]: max out-of-plane 0.060 A (ref 0.005); conformation sml twist/half-chair, ref planar; max ring-bond diff 0.8%"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-C7  106.6  113.4  -6.0%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.252 A (ref 0.306); conformation sml twist, ref envelope; max ring-bond diff 2.1%"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-H10  102.1  108.3  -5.7%  [calc]"
+          "text": "clash C1...H8 2.31 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-C11  109.0  103.3  +5.5%  [calc]"
+          "text": "clash C15...H44 2.33 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-H10  98.7  106.3  -7.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C7-C9-C11  135.1  119.0  +13.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H10-C9-C11  99.7  106.0  -5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-C13-C15  106.1  114.1  -7.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C15-O16  132.8  122.1  +8.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C15-N17  120.3  112.3  +7.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O16-C15-N17  106.9  125.4  -14.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H35-C34-N41  109.6  104.3  +5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C36-C37-C38  114.6  122.2  -6.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C39-N41-H64  121.8  113.1  +7.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.007 A (ref 0.306); conformation sml planar, ref envelope; max ring-bond diff 2.2%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...H8 2.20 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C4...H43 2.27 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C7...H43 2.34 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.4598"
         }
       ],
       "file": "molecules/structures/med/dutasteride.sdf",
@@ -40371,32 +40291,32 @@
       ],
       "aromatic_rings": 1,
       "chiral_centers": 5,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.5%, max angle diff 10.2%; first issue: angle C2-C9-H10  119.6  108.6  +10.2%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 8.3%; first issue: angle C2-C9-H10  117.6  108.6  +8.3%  [calc]",
       "eval_issues": [
         {
-          "level": "ERROR",
-          "text": "angle C2-C9-H10  119.6  108.6  +10.2%  [calc]"
+          "level": "WARN",
+          "text": "angle C2-C9-H10  117.6  108.6  +8.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-H10  98.5  106.8  -7.8%  [calc]"
+          "text": "angle C17-C18-C19  114.7  122.4  -6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H10-C9-C11  100.4  106.0  -5.3%  [calc]"
+          "text": "angle C5-C19-C18  112.1  120.4  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C17-C18-C19  114.5  122.4  -6.5%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.249 A (ref 0.298); conformation sml twist, ref envelope; max ring-bond diff 1.4%"
         },
         {
           "level": "WARN",
-          "text": "clash C1...O15 2.45 A (1-4)"
+          "text": "clash C1...H8 2.34 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.4598"
         }
       ],
       "file": "molecules/structures/med/estradiol.sdf",
@@ -40498,35 +40418,31 @@
       "aromatic_rings": 1,
       "chiral_centers": 5,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 9.8%; first issue: angle C2-C9-H10  119.6  108.9  +9.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 8.0%; first issue: angle C2-C9-H10  117.6  108.9  +8.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C2-C9-H10  119.6  108.9  +9.8%  [calc]"
+          "text": "angle C2-C9-H10  117.6  108.9  +8.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-H10  98.5  106.4  -7.4%  [calc]"
+          "text": "angle C18-C19-C20  114.7  122.4  -6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H10-C9-C11  100.4  106.3  -5.6%  [calc]"
+          "text": "angle C5-C20-C19  112.1  120.5  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C11-C12  99.4  104.8  -5.1%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.249 A (ref 0.293); conformation sml twist, ref envelope; max ring-bond diff 2.5%"
         },
         {
           "level": "WARN",
-          "text": "angle C18-C19-C20  114.5  122.4  -6.5%  [calc]"
+          "text": "clash C1...H8 2.34 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C1...O16 2.46 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.4598"
         }
       ],
       "file": "molecules/structures/med/ethinylestradiol.sdf",
@@ -40637,108 +40553,28 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 5,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.6%, max angle diff 27.7%; first issue: angle C2-C3-C4  95.7  111.1  -13.9%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 5.6%; first issue: angle C9-C2-C13  103.3  98.3  +5.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C2-C1-H27  104.2  112.4  -7.3%  [calc]"
+          "text": "angle C9-C2-C13  103.3  98.3  +5.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C1-H28  119.0  112.9  +5.4%  [calc]"
+          "text": "angle C4-C5-C24  108.7  114.7  -5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H26-C1-H28  115.3  107.3  +7.5%  [calc]"
+          "text": "angle C2-C13-C12  105.1  111.3  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C2-C3  118.9  111.3  +6.8%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C18 C19 C20 C22 C23 C24]: max out-of-plane 0.237 A (ref 0.025); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.3%"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C2-C9  109.0  116.0  -6.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C2-C9  101.8  107.8  -5.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C9-C2-C13  105.6  98.3  +7.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C3-C4  95.7  111.1  -13.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C9-H10  123.2  108.5  +13.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C9-C11  111.0  104.2  +6.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C7-C9-H10  87.1  106.5  -18.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C9-C11  130.4  120.0  +8.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H10-C9-C11  89.2  105.4  -15.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C11-C12-C13  109.1  103.0  +5.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C16-C18-C19  87.0  120.3  -27.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C19-C18-C24  130.5  123.8  +5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C18-C19-C20  113.8  121.7  -6.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.003 A (ref 0.288); conformation sml planar, ref envelope; max ring-bond diff 1.4%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C7 C15 C16 C18 C24]: max out-of-plane 0.471 A (ref 0.248); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.6%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...H32 2.02 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C17...C19 2.13 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C17...H41 2.34 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C19...H39 1.81 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2755"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#4 num_fixed=2 strains=0.4043"
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.4493"
         }
       ],
       "file": "molecules/structures/med/exemestane.sdf",
@@ -41209,44 +41045,20 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 7,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 12.4%; first issue: angle H8-C7-C9  119.7  108.7  +10.1%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.2%, max angle diff 9.3%; first issue: angle C2-C9-C7  106.6  113.2  -5.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C4-C5  106.2  113.4  -6.4%  [calc]"
+          "text": "angle C2-C9-C7  106.6  113.2  -5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C7-C9  99.8  108.5  -8.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H8-C7-C9  119.7  108.7  +10.1%  [calc]"
+          "text": "angle C2-C9-H10  118.3  108.2  +9.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C7-C22  102.5  111.5  -8.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C9-C7  105.8  113.2  -6.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C9-H10  121.6  108.2  +12.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C9-H10  99.8  106.5  -6.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C9-C11  125.6  118.7  +5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H10-C9-C11  99.3  106.0  -6.3%  [calc]"
+          "text": "angle H25-C24-N31  109.7  104.3  +5.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -41254,23 +41066,35 @@
         },
         {
           "level": "WARN",
-          "text": "angle C29-N31-H60  122.4  113.1  +8.2%  [calc]"
+          "text": "angle C29-N31-H60  122.9  113.1  +8.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "clash C1...C15 2.47 A (1-4)"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.253 A (ref 0.292); conformation sml twist, ref envelope; max ring-bond diff 2.2%"
         },
         {
           "level": "WARN",
-          "text": "clash C7...H33 2.38 A (1-5)"
+          "text": "clash C1...H8 2.29 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "clash C15...H35 2.30 A (1-5)"
+          "text": "clash C1...O16 2.40 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
+          "text": "clash C7...H33 2.28 A (1-5)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash H8...H33 1.51 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": "clash O16...H34 1.85 A (1-6)"
+        },
+        {
+          "level": "WARN",
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.4598"
         }
       ],
       "file": "molecules/structures/med/finasteride.sdf",
@@ -43257,84 +43081,60 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 6,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 10.7%; first issue: angle C3-C10-H11  120.2  108.6  +10.7%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.8%, max angle diff 9.7%; first issue: angle C1-C2-C3  109.4  116.5  -6.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C4-C5-C6  105.6  113.0  -6.5%  [calc]"
+          "text": "angle C1-C2-C3  109.4  116.5  -6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C6-C8-C10  99.1  109.2  -9.3%  [calc]"
+          "text": "angle C18-C19-C20  118.7  112.4  +5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H9-C8-C10  118.9  109.8  +8.2%  [calc]"
+          "text": "angle C20-C21-C22  111.0  121.1  -8.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C8-C18  103.9  112.0  -7.2%  [calc]"
+          "text": "angle C22-C21-H47  123.5  115.5  +6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C10-C8  106.7  113.7  -6.2%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C3-C10-H11  120.2  108.6  +10.7%  [calc]"
+          "text": "angle C6-C26-C20  119.1  111.0  +7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C10-H11  99.8  105.8  -5.7%  [calc]"
+          "text": "angle C6-C26-C25  104.1  110.5  -5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C10-C12  124.8  118.4  +5.3%  [calc]"
+          "text": "angle C20-C26-H27  100.5  106.9  -6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H11-C10-C12  99.6  106.1  -6.1%  [calc]"
+          "text": "angle C25-C26-H27  118.6  108.1  +9.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C12-C13  98.2  104.5  -6.0%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C3 C10 C12 C13 C14]: max out-of-plane 0.259 A (ref 0.296); conformation sml twist, ref envelope; max ring-bond diff 3.1%"
         },
         {
           "level": "WARN",
-          "text": "angle C21-C20-C26  115.9  123.6  -6.2%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C18 C19 C20 C26]: max out-of-plane 0.391 A (ref 0.284); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.6%"
         },
         {
           "level": "WARN",
-          "text": "angle C20-C21-C22  111.4  121.1  -8.0%  [calc]"
+          "text": "clash O17...H28 2.22 A (1-6)"
         },
         {
           "level": "WARN",
-          "text": "angle C22-C21-H47  124.3  115.5  +7.6%  [calc]"
+          "text": ".info reports: Error? ring#1 num_fixed=2 strains=0.4598"
         },
         {
           "level": "WARN",
-          "text": "angle C22-C24-C25  117.6  110.2  +6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C18 C19 C20 C26]: max out-of-plane 0.466 A (ref 0.284); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.6%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...O17 2.69 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C8...H31 2.36 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#1 num_fixed=2 strains=0.2933"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#4 num_fixed=2 strains=0.8485"
+          "text": ".info reports: Error? ring#3 num_fixed=2 strains=1.3335"
         }
       ],
       "file": "molecules/structures/med/levonorgestrel.sdf",
@@ -43569,92 +43369,52 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 7,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 11.6%; first issue: angle H6-C5-C12  120.0  109.1  +10.0%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.7%, max angle diff 8.6%; first issue: angle C1-C2-C23  109.6  116.2  -5.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C1-C2-C23  109.8  116.2  -5.5%  [calc]"
+          "text": "angle C1-C2-C23  109.6  116.2  -5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-C12  103.0  111.4  -7.6%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle H6-C5-C12  120.0  109.1  +10.0%  [calc]"
+          "text": "angle C5-C7-C9  119.8  111.5  +7.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C5-C12  99.4  109.0  -8.8%  [calc]"
+          "text": "angle H8-C7-C9  99.8  105.5  -5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-C10  106.1  113.5  -6.5%  [calc]"
+          "text": "angle H13-C12-C14  115.2  106.1  +8.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C12-C11  106.0  113.5  -6.6%  [calc]"
+          "text": "angle C2-C23-C24  115.1  122.1  -5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C12-H13  99.9  106.3  -6.0%  [calc]"
+          "text": "angle C25-C24-H50  119.4  113.5  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C12-C14  125.2  118.3  +5.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C11-C12-H13  121.2  108.6  +11.6%  [calc]"
+          "text": "angle C25-C27-C28  116.2  109.9  +5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H13-C12-C14  99.6  106.1  -6.1%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C11 C12 C14 C15 C16]: max out-of-plane 0.252 A (ref 0.293); conformation sml twist, ref envelope; max ring-bond diff 2.6%"
         },
         {
           "level": "WARN",
-          "text": "angle C12-C14-C15  99.1  104.5  -5.1%  [calc]"
+          "text": "clash C1...H50 2.25 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C22-C23-C24  128.9  122.2  +5.5%  [calc]"
+          "text": "clash C9...H53 2.37 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C25-C24-H50  119.7  113.5  +5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C25-C27-C28  117.9  109.9  +7.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C28-C27  121.4  113.9  +6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C22 C23 C24 C25 C27 C28]: max out-of-plane 0.000 A (ref 0.311); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.6%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...H50 2.15 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C17...C21 2.48 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C17...H47 2.35 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#1 num_fixed=2 strains=0.2933"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#4 num_fixed=2 strains=0.8404"
+          "text": ".info reports: Error? ring#1 num_fixed=2 strains=0.4598"
         }
       ],
       "file": "molecules/structures/med/medroxyprogesterone.sdf",
@@ -45376,80 +45136,32 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 6,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.6%, max angle diff 11.2%; first issue: angle C2-C9-H10  121.0  108.8  +11.2%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.6%, max angle diff 8.4%; first issue: angle C2-C9-H10  117.9  108.8  +8.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C4-C5  106.1  113.5  -6.5%  [calc]"
+          "text": "angle C2-C9-H10  117.9  108.8  +8.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C7-C9  98.9  109.0  -9.3%  [calc]"
+          "text": "angle C19-C20-C21  112.6  121.1  -7.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C9  119.0  109.6  +8.6%  [calc]"
+          "text": "angle C21-C20-H44  122.8  115.5  +6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C7-C17  103.9  111.8  -7.1%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.251 A (ref 0.292); conformation sml twist, ref envelope; max ring-bond diff 2.5%"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-C7  106.0  112.8  -6.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C9-H10  121.0  108.8  +11.2%  [calc]"
+          "text": "clash C1...H8 2.32 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C9-H10  100.1  106.3  -5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C9-C11  124.9  118.6  +5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H10-C9-C11  99.9  106.3  -6.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C9-C11-C12  99.2  104.8  -5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C20-C19-C25  115.9  123.6  -6.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C19-C20-C21  111.4  121.1  -8.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C20-H44  124.3  115.5  +7.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C23-C24  117.6  110.2  +6.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C7 C17 C18 C19 C25]: max out-of-plane 0.466 A (ref 0.280); conformation sml twist/half-chair, ref chair; max ring-bond diff 2.6%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...O16 2.45 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#4 num_fixed=2 strains=0.8483"
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.4598"
         }
       ],
       "file": "molecules/structures/med/norethindrone.sdf",
@@ -46268,124 +45980,48 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 7,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 11.6%; first issue: angle C2-C10-H11  121.1  108.6  +11.6%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.7%, max angle diff 8.7%; first issue: angle C2-C10-C8  107.1  113.5  -5.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C4-C6  106.4  113.4  -6.2%  [calc]"
+          "text": "angle C2-C10-C8  107.1  113.5  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C6-C28  109.3  115.8  -5.7%  [calc]"
+          "text": "angle C2-C10-H11  118.0  108.6  +8.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C6-C8-C10  99.4  108.7  -8.5%  [calc]"
+          "text": "angle C13-C14-C15  109.4  117.2  -6.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H9-C8-C10  118.6  109.6  +8.3%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C2 C10 C12 C13 C14]: max out-of-plane 0.247 A (ref 0.292); conformation sml twist, ref envelope; max ring-bond diff 2.6%"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C8-C20  104.0  110.5  -5.9%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C22 C23 C24 C26 C27 C28]: max out-of-plane 0.211 A (ref 0.007); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.1%"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C10-C8  105.8  113.5  -6.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C10-H11  121.1  108.6  +11.6%  [calc]"
+          "text": "clash C1...H9 2.30 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C10-H11  100.3  106.0  -5.4%  [calc]"
+          "text": "clash C15...H32 2.38 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C10-C12  124.9  118.9  +5.0%  [calc]"
+          "text": "clash C29...O30 2.50 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle H11-C10-C12  99.9  105.8  -5.7%  [calc]"
+          "text": "clash O30...H31 2.13 A (1-6)"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C12-C13  99.2  104.5  -5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C13-C14-C15  108.3  117.2  -7.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C21-C22-C28  123.0  115.8  +6.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C23-C22-C28  117.4  123.8  -5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C23-C24  110.1  121.9  -9.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C24-C23-H48  124.9  115.2  +8.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C28-C22  115.6  107.1  +8.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C20 C21 C22 C28]: max out-of-plane 0.432 A (ref 0.238); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.7%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C22 C23 C24 C26 C27 C28]: max out-of-plane 0.314 A (ref 0.007); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.2%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...C15 2.48 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...O30 2.57 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C4...H53 2.22 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C8...H31 2.27 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C15...H33 2.16 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C29...O30 2.45 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash O30...H31 1.90 A (1-6)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash O30...H51 2.05 A (1-6)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#4 num_fixed=2 strains=0.8529"
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.4598"
         }
       ],
       "file": "molecules/structures/med/prednisolone.sdf",
@@ -46504,108 +46140,52 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 6,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.0%, max angle diff 10.8%; first issue: angle C6-C28-C22  118.7  107.1  +10.8%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.0%, max angle diff 7.9%; first issue: angle C10-C2-C14  107.5  99.9  +7.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H31-C1-H32  113.6  107.2  +6.0%  [calc]"
+          "text": "angle C10-C2-C14  107.5  99.9  +7.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C6-H7  111.1  104.2  +6.6%  [calc]"
+          "text": "angle C2-C3-C4  100.8  109.5  -7.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H7-C6-C8  101.8  107.6  -5.4%  [calc]"
+          "text": "angle C2-C10-H11  116.2  108.6  +7.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C6-C8-H9  103.1  109.6  -5.9%  [calc]"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C22 C23 C24 C26 C27 C28]: max out-of-plane 0.217 A (ref 0.019); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.3%"
         },
         {
           "level": "WARN",
-          "text": "angle C6-C8-C20  117.1  110.9  +5.6%  [calc]"
+          "text": "clash C1...H9 2.27 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle H9-C8-C20  100.8  107.3  -6.1%  [calc]"
+          "text": "clash C4...H32 2.03 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C10-H11  102.7  108.6  -5.4%  [calc]"
+          "text": "clash O5...C27 2.68 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C10-C12  127.2  118.1  +7.7%  [calc]"
+          "text": "clash O5...H52 2.16 A (1-6)"
         },
         {
           "level": "WARN",
-          "text": "angle C10-C12-C13  98.3  104.4  -5.9%  [calc]"
+          "text": "clash C8...H32 2.31 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C20-C21-C22  119.9  110.3  +8.6%  [calc]"
+          "text": "clash C15...H31 2.29 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C22-C23-C24  110.3  122.0  -9.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C24-C23-H47  123.9  115.1  +7.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C26-C27-C28  113.5  125.4  -9.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C26-C27-H49  124.1  117.2  +5.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C6-C28-C22  118.7  107.1  +10.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C28-C27  104.2  110.6  -5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C28-C29  104.2  113.1  -7.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C6 C8 C20 C21 C22 C28]: max out-of-plane 0.259 A (ref 0.238); conformation sml twist/half-chair, ref chair; max ring-bond diff 3.0%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C22 C23 C24 C26 C27 C28]: max out-of-plane 0.303 A (ref 0.019); conformation sml twist/half-chair, ref planar; max ring-bond diff 1.4%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...C15 2.50 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C4...H51 2.23 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash O5...C29 2.50 A (1-5)"
-        },
-        {
-          "level": "WARN",
-          "text": "clash O5...H50 2.13 A (1-6)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=1.0829"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#3 num_fixed=2 strains=1.3652"
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2851"
         }
       ],
       "file": "molecules/structures/med/prednisone.sdf",
@@ -49628,72 +49208,32 @@
       ],
       "aromatic_rings": 0,
       "chiral_centers": 6,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.7%, max angle diff 11.7%; first issue: angle C2-C9-H10  121.0  108.4  +11.7%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.7%, max angle diff 8.8%; first issue: angle C2-C9-H10  117.9  108.4  +8.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C4-C5  106.2  113.6  -6.6%  [calc]"
+          "text": "angle C2-C9-H10  117.9  108.4  +8.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-C24  107.7  113.9  -5.4%  [calc]"
+          "text": "angle C18-C19-C20  112.5  121.9  -7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C7-C9  99.2  108.8  -8.8%  [calc]"
+          "text": "angle C20-C19-H42  122.8  115.2  +6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C9  119.5  109.2  +9.5%  [calc]"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C2 C9 C11 C12 C13]: max out-of-plane 0.252 A (ref 0.297); conformation sml twist, ref envelope; max ring-bond diff 1.5%"
         },
         {
           "level": "WARN",
-          "text": "angle C9-C7-C16  103.5  111.4  -7.1%  [calc]"
+          "text": "clash C1...H8 2.34 A (1-5)"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-C7  106.1  112.7  -5.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C9-H10  121.0  108.4  +11.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C7-C9-H10  100.0  106.6  -6.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H10-C9-C11  99.9  105.9  -5.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C18-C19-C20  115.4  121.9  -5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C20-C19-H42  121.5  115.2  +5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C20-C22-C23  117.4  110.5  +6.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C22-C23-C24  120.0  113.8  +5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C1...O15 2.44 A (1-4)"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.2933"
-        },
-        {
-          "level": "WARN",
-          "text": ".info reports: Error? ring#4 num_fixed=2 strains=0.8483"
+          "text": ".info reports: Error? ring#2 num_fixed=2 strains=0.4598"
         }
       ],
       "file": "molecules/structures/med/testosterone.sdf",
