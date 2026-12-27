@@ -35978,12 +35978,12 @@
       ],
       "aromatic_rings": 1,
       "chiral_centers": 3,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.8%, max angle diff 8.0%; first issue: non-planar aromatic ring: 6-ring (aromatic) [C14 C15 C16 C17 C18 C19]: max out-of-plane 0.124 A (ref 0.007); conformation sml twist/half-chair, ref planar; max ring-bond diff 0.9%",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.7%, max angle diff 8.8%; first issue: angle C3-N2-C20  121.2  111.4  +8.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-N2-C20  120.3  111.4  +8.0%  [calc]"
+          "text": "angle C3-N2-C20  121.2  111.4  +8.8%  [calc]"
         },
         {
           "level": "WARN",
@@ -35995,23 +35995,19 @@
         },
         {
           "level": "WARN",
-          "text": "angle C16-C15-O21  117.0  126.2  -7.3%  [calc]"
+          "text": "angle C16-C15-O21  118.0  126.2  -6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C15-C16-C17  114.1  120.5  -5.4%  [calc]"
+          "text": "angle C15-C16-C17  114.3  120.5  -5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C14-C19-C18  113.5  120.7  -5.9%  [calc]"
+          "text": "angle C17-C18-C20  111.1  117.9  -5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C20-C18  110.5  117.5  -5.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 6-ring (aromatic) [C14 C15 C16 C17 C18 C19]: max out-of-plane 0.124 A (ref 0.007); conformation sml twist/half-chair, ref planar; max ring-bond diff 0.9%"
+          "text": "angle C19-C18-C20  114.6  125.4  -8.6%  [calc]"
         },
         {
           "level": "WARN",
@@ -36024,10 +36020,6 @@
         {
           "level": "WARN",
           "text": ".info reports: Error? ring#3 num_fixed=3 strains=1.0014"
-        },
-        {
-          "level": "WARN",
-          "text": "large TotalP2 = 55.4 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/galantamine.sdf",
