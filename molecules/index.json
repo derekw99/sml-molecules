@@ -37482,72 +37482,52 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 1,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 11.1%, max angle diff 8.4%; first issue: bond C16-C17  1.488  1.339  +11.1%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 6.1%, max angle diff 8.8%; first issue: bond C18-C19  1.430  1.523  -6.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C15-C22  1.489  1.366  +9.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "bond C16-C17  1.488  1.339  +11.1%  [calc]"
+          "text": "bond C18-C19  1.430  1.523  -6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C5-C22  108.6  114.8  -5.3%  [calc]"
+          "text": "bond C19-C21  1.430  1.513  -5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C7-C8  109.6  116.5  -5.9%  [calc]"
+          "text": "angle N4-C5-C22  119.1  109.5  +8.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C14-C15-C16  120.9  111.5  +8.4%  [calc]"
+          "text": "angle C7-C5-C22  104.9  114.8  -8.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C16-C15-C22  119.8  130.2  -8.0%  [calc]"
+          "text": "angle C7-C8-C9  117.1  111.2  +5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C15-C16-C17  127.2  134.7  -5.6%  [calc]"
+          "text": "angle C8-C9-C10  111.2  119.5  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C17-C16-H40  116.4  110.2  +5.7%  [calc]"
+          "text": "angle C19-C21-C22  137.0  126.5  +8.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C17-C18-C19  127.9  120.0  +6.6%  [calc]"
+          "text": "angle C22-C21-H42  111.5  120.3  -7.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C19-C18-O23  115.1  121.4  -5.2%  [calc]"
+          "text": "angle C5-C22-C15  112.4  122.4  -8.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C22-C21  121.8  113.2  +7.6%  [calc]"
+          "text": "angle C13-O25-C26  118.0  111.1  +6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-O25-C26  119.0  111.1  +7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C12-O27-C28  118.0  109.7  +7.5%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 7-ring (aromatic) [C15 C16 C17 C18 C19 C21 C22]: max out-of-plane 0.273 A (ref 0.219); conformation sml puckered, ref puckered; max ring-bond diff 11.1%"
-        },
-        {
-          "level": "ERROR",
-          "text": "ring closure: a ring bond is off by 11.1% [C15 C16 C17 C18 C19 C21 C22]"
-        },
-        {
-          "level": "WARN",
-          "text": "clash C15...H35 2.29 A (1-5)"
+          "text": "angle C12-O27-C28  118.0  109.7  +7.6%  [calc]"
         }
       ],
       "file": "molecules/structures/med/colchicine.sdf",
@@ -37649,23 +37629,23 @@
         },
         {
           "label": "C15",
-          "type": "C1"
+          "type": "C4"
         },
         {
           "label": "C16",
-          "type": "C1"
+          "type": "C4"
         },
         {
           "label": "C17",
-          "type": "C1"
+          "type": "C4"
         },
         {
           "label": "C18",
-          "type": "C1"
+          "type": "C4"
         },
         {
           "label": "C19",
-          "type": "C1"
+          "type": "C5"
         },
         {
           "label": "O20",
@@ -37673,11 +37653,11 @@
         },
         {
           "label": "C21",
-          "type": "C1"
+          "type": "C4"
         },
         {
           "label": "C22",
-          "type": "C1"
+          "type": "C4"
         }
       ],
       "video": "molecules/videos/med/colchicine.mp4",
@@ -46714,16 +46694,8 @@
       "aromatic_rings": 3,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 6.9%; first issue: angle C6-C7-H31  123.9  131.1  -5.5%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 6.9%; first issue: angle C15-N16-N20  129.6  121.2  +6.9%  [calc]",
       "eval_issues": [
-        {
-          "level": "WARN",
-          "text": "angle C6-C7-H31  123.9  131.1  -5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C10-C11  126.8  134.0  -5.3%  [calc]"
-        },
         {
           "level": "WARN",
           "text": "angle C15-N16-N20  129.6  121.2  +6.9%  [calc]"
@@ -47444,28 +47416,12 @@
       ],
       "aromatic_rings": 3,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 4.5%, max angle diff 10.2%; first issue: angle C4-N5-N6  114.7  104.1  +10.2%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 4.5%, max angle diff 5.5%; first issue: angle C4-N5-N6  109.8  104.1  +5.5%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C4-N5  127.9  121.0  +5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N5-C4-C8  104.1  110.6  -5.9%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C4-N5-N6  114.7  104.1  +10.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N5-N6-C7  105.0  113.1  -7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N5-N6-C33  127.4  119.9  +6.2%  [calc]"
+          "text": "angle C4-N5-N6  109.8  104.1  +5.5%  [calc]"
         },
         {
           "level": "WARN",
@@ -48725,35 +48681,11 @@
       "aromatic_rings": 3,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.6%, max angle diff 8.7%; first issue: bond N8-N9  1.446  1.357  +6.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 6.6%, max angle diff 5.0%; first issue: bond N8-N9  1.446  1.357  +6.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
           "text": "bond N8-N9  1.446  1.357  +6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N5-C6-C7  103.5  110.0  -5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N5-C6-C34  128.2  120.9  +6.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C7-N8  113.1  106.1  +6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C6-C7-C12  126.8  134.0  -5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-N8-C7  101.4  107.2  -5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-N8-N9  138.5  127.4  +8.7%  [calc]"
         }
       ],
       "file": "molecules/structures/med/vardenafil.sdf",
