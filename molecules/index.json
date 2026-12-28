@@ -21191,47 +21191,23 @@
       "aromatic_rings": 0,
       "chiral_centers": 2,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 10.0%; first issue: angle C1-C2-C10  104.0  110.6  -6.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 9.2%; first issue: angle C5-C6-C8  119.1  109.1  +9.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C1-C2-C10  104.0  110.6  -6.0%  [calc]"
+          "text": "angle C5-C6-C8  119.1  109.1  +9.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C2-C10  120.0  110.8  +8.3%  [calc]"
+          "text": "angle C5-C6-C11  104.2  114.3  -8.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C4-C5  120.0  111.0  +8.1%  [calc]"
+          "text": "angle C2-C10-C8  119.1  110.8  +7.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C4-H17  104.0  109.9  -5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C4-H18  104.0  110.3  -5.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-C5-C6  120.0  111.8  +7.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C6-C8  120.0  109.1  +10.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C5-C6-C11  104.0  114.3  -9.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C2-C10-C8  120.0  110.8  +8.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C2 C4 C5 C6 C8 C10]: max out-of-plane 0.000 A (ref 0.259); conformation sml planar, ref chair; max ring-bond diff 1.0%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C2 C4 C5 C6 C8 C10]: max out-of-plane 0.355 A (ref 0.259); conformation sml twist/half-chair, ref chair; max ring-bond diff 1.0%"
         }
       ],
       "file": "molecules/structures/data/menthone.sdf",
@@ -37983,16 +37959,8 @@
       "aromatic_rings": 0,
       "chiral_centers": 6,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 7.7%; first issue: angle C2-C3-C4  120.7  113.9  +5.9%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 6.9%; first issue: angle C18-C19-H20  116.2  108.7  +6.9%  [calc]",
       "eval_issues": [
-        {
-          "level": "WARN",
-          "text": "angle C2-C3-C4  120.7  113.9  +5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C4-C5  118.8  110.3  +7.7%  [calc]"
-        },
         {
           "level": "WARN",
           "text": "angle C18-C19-H20  116.2  108.7  +6.9%  [calc]"
@@ -38000,10 +37968,6 @@
         {
           "level": "WARN",
           "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C18 C19 C21 C22 C23]: max out-of-plane 0.231 A (ref 0.291); conformation sml twist, ref envelope; max ring-bond diff 2.8%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C2 C3 C4 C5 C7 C8]: max out-of-plane 0.000 A (ref 0.312); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.6%"
         },
         {
           "level": "WARN",
@@ -39519,8 +39483,8 @@
       ],
       "aromatic_rings": 3,
       "chiral_centers": 6,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 3.6%, max angle diff 11.8%; first issue: angle C31-N32-C33  122.5  109.5  +11.8%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 9.4%; first issue: angle H7-C6-C8  109.3  103.7  +5.3%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -39560,15 +39524,15 @@
         },
         {
           "level": "WARN",
-          "text": "angle C29-C31-N32  120.3  114.1  +5.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C31-N32-C33  122.5  109.5  +11.8%  [calc]"
+          "text": "angle C31-N32-C33  119.8  109.5  +9.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C31-N32-C47  104.6  111.1  -5.9%  [calc]"
+          "text": "angle C31-N32-C47  105.3  111.1  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H34-C33-C35  113.9  104.5  +9.0%  [calc]"
         },
         {
           "level": "WARN",
@@ -39597,10 +39561,6 @@
         {
           "level": "WARN",
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [N5 C6 C8 N10 C14 C16]: max out-of-plane 0.238 A (ref 0.303); conformation sml chair, ref twist/half-chair; max ring-bond diff 2.5%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C29 C31 N32 C33 C45 C46]: max out-of-plane 0.001 A (ref 0.309); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.8%"
         },
         {
           "level": "WARN",
@@ -43164,8 +43124,8 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 6.6%, max angle diff 10.1%; first issue: angle C10-N21-S18  124.8  113.3  +10.1%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 6.6%, max angle diff 7.9%; first issue: bond C5-N7  1.460  1.369  +6.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -43201,15 +43161,15 @@
         },
         {
           "level": "WARN",
-          "text": "angle C11-C10-N21  124.9  118.6  +5.3%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C10-N21-S18  124.8  113.3  +10.1%  [calc]"
+          "text": "angle C11-C10-N21  111.0  118.6  -6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C10 C11 C12 C17 S18 N21]: max out-of-plane 0.000 A (ref 0.364); conformation sml planar, ref twist/half-chair; max ring-bond diff 5.8%"
+          "text": "angle C17-S18-N21  107.8  101.1  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle S18-N21-C22  122.5  115.8  +5.8%  [calc]"
         }
       ],
       "file": "molecules/structures/med/meloxicam.sdf",
@@ -43846,8 +43806,8 @@
       ],
       "aromatic_rings": 1,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 7.0%, max angle diff 12.9%; first issue: angle C2-C1-C6  121.4  110.3  +10.1%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.0%, max angle diff 7.6%; first issue: bond N8-C9  1.460  1.364  +7.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -43858,24 +43818,16 @@
           "text": "bond C12-N14  1.460  1.385  +5.4%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle C2-C1-C6  121.4  110.3  +10.1%  [calc]"
+          "level": "WARN",
+          "text": "angle C2-C3-N4  118.8  110.5  +7.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C2-C3  120.0  111.2  +7.9%  [calc]"
+          "text": "angle C3-N4-C5  119.4  112.9  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C3-N4  118.7  110.5  +7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-N4-C5  120.8  112.9  +7.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle N4-C5-C6  124.7  110.4  +12.9%  [calc]"
+          "text": "angle N4-C5-C6  118.8  110.4  +7.6%  [calc]"
         },
         {
           "level": "WARN",
@@ -43887,7 +43839,7 @@
         },
         {
           "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C1 C2 C3 N4 C5 C6]: max out-of-plane 0.000 A (ref 0.237); conformation sml planar, ref chair; max ring-bond diff 1.1%"
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C1 C2 C3 N4 C5 C6]: max out-of-plane 0.358 A (ref 0.237); conformation sml twist/half-chair, ref chair; max ring-bond diff 1.1%"
         }
       ],
       "file": "molecules/structures/med/minoxidil.sdf",
@@ -44771,23 +44723,11 @@
       "aromatic_rings": 3,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.3%, max angle diff 8.9%; first issue: angle C8-C9-C10  121.2  112.3  +8.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.7%, max angle diff 8.1%; first issue: angle C9-C10-C11  117.9  109.0  +8.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C8-C9-C10  121.2  112.3  +8.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C9-C10-C11  118.7  109.0  +8.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C8-C13-C12  122.6  116.0  +5.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [C8 C9 C10 C11 C12 C13]: max out-of-plane 0.000 A (ref 0.331); conformation sml planar, ref twist/half-chair; max ring-bond diff 1.9%"
+          "text": "angle C9-C10-C11  117.9  109.0  +8.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -45303,7 +45243,7 @@
       "aromatic_rings": 2,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 9.9%; first issue: bond N2-C3  1.356  1.440  -5.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 7.0%; first issue: bond N2-C3  1.356  1.440  -5.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -45311,11 +45251,15 @@
         },
         {
           "level": "WARN",
-          "text": "angle C3-N2-S11  124.8  113.5  +9.9%  [calc]"
+          "text": "angle C1-N2-S11  122.5  115.7  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C3-C4  124.9  118.5  +5.4%  [calc]"
+          "text": "angle N2-C3-C4  111.0  118.5  -6.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N2-S11-C10  107.8  101.1  +6.6%  [calc]"
         },
         {
           "level": "WARN",
@@ -45328,10 +45272,6 @@
         {
           "level": "WARN",
           "text": "angle N17-C18-N23  119.3  113.1  +5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [N2 C3 C4 C5 C10 S11]: max out-of-plane 0.000 A (ref 0.361); conformation sml planar, ref twist/half-chair; max ring-bond diff 5.8%"
         }
       ],
       "file": "molecules/structures/med/piroxicam.sdf",
@@ -48279,7 +48219,7 @@
       "aromatic_rings": 3,
       "chiral_centers": 2,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.2%, max angle diff 9.5%; first issue: angle C1-N2-C3  124.5  117.5  +5.9%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.0%, max angle diff 8.9%; first issue: angle C1-N2-C3  124.5  117.5  +5.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -48299,35 +48239,35 @@
         },
         {
           "level": "WARN",
-          "text": "angle C4-N6-C14  126.6  115.6  +9.5%  [calc]"
+          "text": "angle C4-N6-C14  125.9  115.6  +8.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C9  113.7  107.1  +6.2%  [calc]"
+          "text": "angle H8-C7-C11  103.5  109.1  -5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-C7-C11  103.3  109.1  -5.4%  [calc]"
+          "text": "angle C9-C7-C11  115.0  107.6  +6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-C11-C12  117.9  109.8  +7.3%  [calc]"
+          "text": "angle C7-C11-C12  119.6  109.8  +8.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C12-C13-C14  118.8  127.5  -6.8%  [calc]"
+          "text": "angle C12-C13-C14  117.9  127.5  -7.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C14-C13-N25  133.4  124.7  +7.0%  [calc]"
+          "text": "angle C14-C13-N25  133.7  124.7  +7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N6-C14-C13  119.5  110.7  +7.9%  [calc]"
+          "text": "angle N6-C14-C13  118.9  110.7  +7.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-C14-C16  104.1  111.5  -6.6%  [calc]"
+          "text": "angle C13-C14-C16  104.2  111.5  -6.5%  [calc]"
         },
         {
           "level": "WARN",
@@ -48344,14 +48284,6 @@
         {
           "level": "WARN",
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [N2 C3 C4 N6 C7 C9]: max out-of-plane 0.254 A (ref 0.328); conformation sml chair, ref twist/half-chair; max ring-bond diff 3.2%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 6-ring (non-aromatic) [N6 C7 C11 C12 C13 C14]: max out-of-plane 0.000 A (ref 0.246); conformation sml planar, ref twist/half-chair; max ring-bond diff 2.6%"
-        },
-        {
-          "level": "WARN",
-          "text": "clash O10...H37 2.13 A (1-5)"
         }
       ],
       "file": "molecules/structures/med/tadalafil.sdf",
