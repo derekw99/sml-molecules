@@ -44420,10 +44420,6 @@
         },
         {
           "level": "WARN",
-          "text": "angle C10-C11-C16  114.1  123.9  -7.9%  [calc]"
-        },
-        {
-          "level": "WARN",
           "text": "angle C13-O18-C19  110.3  104.1  +6.0%  [calc]"
         },
         {
@@ -44441,10 +44437,6 @@
         {
           "level": "WARN",
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5 C6 C24 C23 C21 C19]: max out-of-plane 0.282 A (ref 0.265); conformation sml chair, ref twist/half-chair; max ring-bond diff 2.5%"
-        },
-        {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 6-ring (aromatic) [C11 C12 C13 C14 C15 C16]: max out-of-plane 0.134 A (ref 0.035); conformation sml twist/half-chair, ref planar; max ring-bond diff 2.0%"
         },
         {
           "level": "WARN",
@@ -47213,12 +47205,12 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 5,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 8.7%, max angle diff 9.0%; first issue: non-planar aromatic ring: 6-ring (aromatic) [C3 C4 C5 C10 C11 C12]: max out-of-plane 0.168 A (ref 0.001); conformation sml twist/half-chair, ref planar; max ring-bond diff 7.4%",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 8.7%, max angle diff 9.0%; first issue: bond C3-C12  1.488  1.386  +7.3%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C3-C12  1.488  1.386  +7.4%  [calc]"
+          "text": "bond C3-C12  1.488  1.386  +7.3%  [calc]"
         },
         {
           "level": "WARN",
@@ -47238,15 +47230,11 @@
         },
         {
           "level": "WARN",
-          "text": "bond C10-C11  1.490  1.387  +7.4%  [calc]"
+          "text": "bond C10-C11  1.488  1.387  +7.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O2-C3-C4  121.1  114.9  +5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O2-C3-C12  119.3  126.2  -5.5%  [calc]"
+          "text": "angle O2-C3-C12  118.2  126.2  -6.3%  [calc]"
         },
         {
           "level": "WARN",
@@ -47263,6 +47251,10 @@
         {
           "level": "WARN",
           "text": "angle C5-C10-N9  130.8  123.4  +6.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N9-C10-C11  108.7  117.4  -7.4%  [calc]"
         },
         {
           "level": "WARN",
@@ -47297,10 +47289,6 @@
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C18 C20 C21 N22 C23 C24]: max out-of-plane 0.490 A (ref 0.487); conformation sml twist/half-chair, ref boat; max ring-bond diff 2.0%"
         },
         {
-          "level": "ERROR",
-          "text": "non-planar aromatic ring: 6-ring (aromatic) [C3 C4 C5 C10 C11 C12]: max out-of-plane 0.168 A (ref 0.001); conformation sml twist/half-chair, ref planar; max ring-bond diff 7.4%"
-        },
-        {
           "level": "WARN",
           "text": "clash C18...N22 2.48 A (1-4)"
         },
@@ -47315,10 +47303,6 @@
         {
           "level": "WARN",
           "text": ".info reports: Error? ring#2 num_fixed=6 strains=1.6387"
-        },
-        {
-          "level": "WARN",
-          "text": "large TotalP2 = 622.0 kJ/mol (strain or LJ overlap)"
         }
       ],
       "file": "molecules/structures/med/quinidine.sdf",
