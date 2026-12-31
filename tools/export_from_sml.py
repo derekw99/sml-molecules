@@ -65,6 +65,7 @@ SUMMARY_RE = re.compile(r"(?m)^summary:\s*(.+?)\s*$")
 ISSUE_RE = re.compile(r"^\*\*(ERROR|WARN)\*\*\s*(.*\S)\s*$")
 MOL_LINE_RE = re.compile(r"(?m)^\$MOL\b")
 SML_LINE_RE = re.compile(r"(?m)^\$SML\s+(\S.*?)\s*$")
+SUGAR_LIBRARY_RE = re.compile(r"(?m)^\$BIOP\s+sugar library\b")
 TAG_RE = re.compile(r"^(\$[A-Za-z0-9_+-]+)\s*(.*)$")
 
 
@@ -476,6 +477,9 @@ def category_of(directory: str, mol_text: str | None, frags: list) -> str:
         assembled = bool(mol_text and MOL_LINE_RE.search(mol_text))
         if assembled or len(frags) >= 2:
             return "Clusters"
+        # Basic sugars moved from sugar/ to mol/ on 2026-12-31 keep the Sugars label.
+        if mol_text and SUGAR_LIBRARY_RE.search(mol_text):
+            return "Sugars"
         return "CHOPNS"
     return CATEGORY_FOR[directory]
 
@@ -618,11 +622,12 @@ def write_version(out: Path) -> str:
 # Layout before the 2026-12-30 restructure of the SML repository:
 # data/ held the basic molecules and the hydrogen-bond clusters, ATP/ held ATP.
 LEGACY_DIRS = {"data": ("mol", "cluster"), "ATP": ("atp", "mol")}
-# Old directories a moved molecule may take its picture/movie from. sugar/ and
-# med/ did not move, so their files are never taken (mol/sucrose is not
-# sugar/sucrose).
+# Old directories a moved molecule may take its picture/movie from. med/ did not
+# move, so its files are never taken. sugar/ lost its basic molecules to mol/ on
+# 2026-12-31; a sugar/ picture is taken only when sugar/ no longer exports that
+# stem (the sac-* chains stay in sugar/).
 MEDIA_SOURCES = {
-    "mol": ("data", "protein", "dna", "rna", "atp", "ATP"),
+    "mol": ("data", "protein", "dna", "rna", "atp", "ATP", "sugar"),
     "cluster": ("data",),
     "atp": ("ATP",),
 }

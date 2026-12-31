@@ -1621,6 +1621,101 @@
       "jpg": "molecules/images/mol/trioxane.jpg"
     },
     {
+      "id": "mol/1_3-bisphosphoglyceric_acid",
+      "name": "1,3-Bisphosphoglyceric acid",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(OP(=O)(O)O)[C@H](O)COP(=O)(O)O",
+      "formula": "C3H8O10P2",
+      "molecular_weight": 266.03,
+      "heavy_atoms": 15,
+      "atom_count": 23,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 3.3%, max angle diff 10.3%; first issue: angle C1-O2-P1  120.0  133.7  -10.3%  [calc]",
+      "eval_issues": [
+        {
+          "level": "ERROR",
+          "text": "angle C1-O2-P1  120.0  133.7  -10.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-P1-O4  105.4  98.6  +6.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle P1-O4-H1  108.9  114.8  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O7-P2-O10  105.4  99.4  +6.1%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/1_3-bisphosphoglyceric_acid.sdf",
+      "structure_atoms": 23,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "P1",
+        "O3",
+        "O4",
+        "O5",
+        "C2",
+        "H3",
+        "O6",
+        "C3",
+        "O7",
+        "P2",
+        "O8",
+        "O9",
+        "O10",
+        "H1",
+        "H2",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O3",
+          "type": "O1"
+        },
+        {
+          "label": "P2",
+          "type": "P2"
+        },
+        {
+          "label": "O8",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "1,3-BPG",
+        "1,3-Bisphosphoglycerate",
+        "3-Phospho-D-glyceroyl phosphate"
+      ]
+    },
+    {
       "id": "mol/1-3-cyclohexadiene",
       "name": "1,3-Cyclohexadiene",
       "category": "CHOPNS",
@@ -4173,6 +4268,72 @@
       "phyp": "colorless liquid; slightly soluble in water",
       "chmp": "secondary alcohol plus terminal alkene (homoallylic alcohol); oxidizable to ketone; alkene addition/cyclization",
       "jpg": "molecules/images/mol/3-methylhex-5-en-2-ol.jpg"
+    },
+    {
+      "id": "mol/3-phosphoglyceric_acid",
+      "name": "3-Phosphoglyceric acid",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(O)[C@H](O)COP(=O)(O)O",
+      "formula": "C3H7O7P",
+      "molecular_weight": 186.06,
+      "heavy_atoms": 11,
+      "atom_count": 18,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.1%, max angle diff 4.0%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/3-phosphoglyceric_acid.sdf",
+      "structure_atoms": 18,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "C2",
+        "H2",
+        "O3",
+        "C3",
+        "O4",
+        "P1",
+        "O5",
+        "O6",
+        "O7",
+        "H1",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O5",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "3-PGA",
+        "3-Phosphoglycerate",
+        "3-Phosphoglyceric acid",
+        "PGA"
+      ]
     },
     {
       "id": "mol/4-dimethylamino-pyridine",
@@ -10016,6 +10177,59 @@
       "jpg": "molecules/images/mol/beta-pinene.jpg"
     },
     {
+      "id": "mol/bicarbonate",
+      "name": "Bicarbonate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "OC(=O)[O-]",
+      "formula": "CHO3-",
+      "molecular_weight": 61.02,
+      "heavy_atoms": 4,
+      "atom_count": 5,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 9.5%, max angle diff 6.3%; first issue: bond C1-O3  1.347  1.231  +9.5%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond C1-O3  1.347  1.231  +9.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-C1-O3  120.9  129.1  -6.3%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/bicarbonate.sdf",
+      "structure_atoms": 5,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "O3",
+        "H1"
+      ],
+      "special_types": [
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "O2",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "HCO3-",
+        "Hydrogen carbonate",
+        "Bicarbonate ion"
+      ]
+    },
+    {
       "id": "mol/bicyclo-2-2-2-octane",
       "name": "Bicyclo(2.2.2)octane",
       "category": "CHOPNS",
@@ -15062,6 +15276,310 @@
       ]
     },
     {
+      "id": "mol/erythrose_4-phosphate",
+      "name": "D-Erythrose 4-phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C4H9O7P",
+      "molecular_weight": 200.08,
+      "heavy_atoms": 12,
+      "atom_count": 21,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.2%, max angle diff 4.1%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/erythrose_4-phosphate.sdf",
+      "structure_atoms": 21,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "H2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "O4",
+        "P1",
+        "O5",
+        "O6",
+        "O7",
+        "H1",
+        "H3",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O5",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "E4P",
+        "Erythrose-4-phosphate",
+        "D-Erythrose 4-phosphate"
+      ]
+    },
+    {
+      "id": "mol/fructose_1_6-bisphosphate",
+      "name": "D-Fructose 1,6-bisphosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(COP(=O)(O)O)[C@@H](O)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C6H14O12P2",
+      "molecular_weight": 340.11,
+      "heavy_atoms": 20,
+      "atom_count": 34,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 3,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 6.3%; first issue: angle O11-P2-O12  105.4  99.2  +6.3%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle O11-P2-O12  105.4  99.2  +6.3%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/fructose_1_6-bisphosphate.sdf",
+      "structure_atoms": 34,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "P1",
+        "O3",
+        "O4",
+        "O5",
+        "C3",
+        "H5",
+        "O6",
+        "C4",
+        "H7",
+        "O7",
+        "C5",
+        "H9",
+        "O8",
+        "C6",
+        "O9",
+        "P2",
+        "O10",
+        "O11",
+        "O12",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H6",
+        "H8",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H14"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O3",
+          "type": "O1"
+        },
+        {
+          "label": "P2",
+          "type": "P2"
+        },
+        {
+          "label": "O10",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "F1,6BP",
+        "FBP",
+        "Fructose-1,6-bisphosphate",
+        "D-Fructose 1,6-bisphosphate"
+      ]
+    },
+    {
+      "id": "mol/fructose_6-phosphate",
+      "name": "D-Fructose 6-phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(CO)[C@@H](O)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C6H13O9P",
+      "molecular_weight": 260.13,
+      "heavy_atoms": 16,
+      "atom_count": 29,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 3,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.3%, max angle diff 4.7%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/fructose_6-phosphate.sdf",
+      "structure_atoms": 29,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "H8",
+        "O5",
+        "C6",
+        "O6",
+        "P1",
+        "O7",
+        "O8",
+        "O9",
+        "H1",
+        "H2",
+        "H3",
+        "H5",
+        "H7",
+        "H9",
+        "H10",
+        "H11",
+        "H12",
+        "H13"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O7",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "F6P",
+        "Fructose-6-phosphate",
+        "D-Fructose 6-phosphate"
+      ]
+    },
+    {
+      "id": "mol/glyceraldehyde_3-phosphate",
+      "name": "D-Glyceraldehyde 3-phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C[C@H](O)COP(=O)(O)O",
+      "formula": "C3H7O6P",
+      "molecular_weight": 170.06,
+      "heavy_atoms": 10,
+      "atom_count": 17,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 1.8%, max angle diff 5.0%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/glyceraldehyde_3-phosphate.sdf",
+      "structure_atoms": 17,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "H2",
+        "O2",
+        "C3",
+        "O3",
+        "P1",
+        "O4",
+        "O5",
+        "O6",
+        "H1",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O4",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "G3P",
+        "GAP",
+        "Glyceraldehyde-3-phosphate",
+        "D-Glyceraldehyde 3-phosphate"
+      ]
+    },
+    {
       "id": "mol/ribose",
       "name": "D-Ribose (aldehydo form)",
       "category": "CHOPNS",
@@ -15181,6 +15699,499 @@
       "phyp": "white crystalline solid; mp ~95 \u00b0C; very soluble in water",
       "chmp": "D-ribofuranose hemiacetal, anomeric C1 unspecified; reducing aldopentose; in water mostly pyranose with ~20% furanose; 2-OH makes RNA alkali-labile",
       "jpg": "molecules/images/mol/ribofuranose.jpg"
+    },
+    {
+      "id": "mol/ribose_5-phosphate",
+      "name": "D-Ribose 5-phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C5H11O8P",
+      "molecular_weight": 230.11,
+      "heavy_atoms": 14,
+      "atom_count": 25,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 3,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.4%, max angle diff 3.8%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/ribose_5-phosphate.sdf",
+      "structure_atoms": 25,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "H2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "O5",
+        "P1",
+        "O6",
+        "O7",
+        "O8",
+        "H1",
+        "H3",
+        "H5",
+        "H7",
+        "H8",
+        "H9",
+        "H10",
+        "H11"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O6",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "R5P",
+        "Ribose-5-phosphate",
+        "D-Ribose 5-phosphate"
+      ]
+    },
+    {
+      "id": "mol/ribulose_1_5_bisphosphate",
+      "name": "D-Ribulose 1,5-bisphosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(COP(=O)(O)O)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C5H12O11P2",
+      "molecular_weight": 310.09,
+      "heavy_atoms": 18,
+      "atom_count": 30,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.4%, max angle diff 7.1%; first issue: angle O3-P1-O4  113.2  119.5  -5.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle O3-P1-O4  113.2  119.5  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  105.4  98.4  +7.1%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/ribulose_1_5_bisphosphate.sdf",
+      "structure_atoms": 30,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "P1",
+        "O3",
+        "O4",
+        "O5",
+        "C3",
+        "H5",
+        "O6",
+        "C4",
+        "H7",
+        "O7",
+        "C5",
+        "O8",
+        "P2",
+        "O9",
+        "O10",
+        "O11",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H6",
+        "H8",
+        "H9",
+        "H10",
+        "H11",
+        "H12"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O3",
+          "type": "O1"
+        },
+        {
+          "label": "P2",
+          "type": "P2"
+        },
+        {
+          "label": "O9",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "RuBP",
+        "D-Ribulose-1,5-bisphosphate",
+        "Ribulose bisphosphate"
+      ]
+    },
+    {
+      "id": "mol/ribulose_5-phosphate",
+      "name": "D-Ribulose 5-phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(CO)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C5H11O8P",
+      "molecular_weight": 230.11,
+      "heavy_atoms": 14,
+      "atom_count": 25,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.2%, max angle diff 3.7%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/ribulose_5-phosphate.sdf",
+      "structure_atoms": 25,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "O5",
+        "P1",
+        "O6",
+        "O7",
+        "O8",
+        "H1",
+        "H2",
+        "H3",
+        "H5",
+        "H7",
+        "H8",
+        "H9",
+        "H10",
+        "H11"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O6",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "Ru5P",
+        "Ribulose-5-phosphate",
+        "D-Ribulose 5-phosphate"
+      ]
+    },
+    {
+      "id": "mol/sedoheptulose_1_7-bisphosphate",
+      "name": "D-Sedoheptulose 1,7-bisphosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(COP(=O)(O)O)[C@@H](O)[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C7H16O13P2",
+      "molecular_weight": 370.14,
+      "heavy_atoms": 22,
+      "atom_count": 38,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 4,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.4%, max angle diff 7.0%; first issue: angle O3-P1-O4  113.2  119.4  -5.1%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle O3-P1-O4  113.2  119.4  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  105.4  98.5  +7.0%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/sedoheptulose_1_7-bisphosphate.sdf",
+      "structure_atoms": 38,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "P1",
+        "O3",
+        "O4",
+        "O5",
+        "C3",
+        "H5",
+        "O6",
+        "C4",
+        "H7",
+        "O7",
+        "C5",
+        "H9",
+        "O8",
+        "C6",
+        "H11",
+        "O9",
+        "C7",
+        "O10",
+        "P2",
+        "O11",
+        "O12",
+        "O13",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H6",
+        "H8",
+        "H10",
+        "H12",
+        "H13",
+        "H14",
+        "H15",
+        "H16"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O3",
+          "type": "O1"
+        },
+        {
+          "label": "P2",
+          "type": "P2"
+        },
+        {
+          "label": "O11",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "S1,7BP",
+        "SBP",
+        "Sedoheptulose-1,7-bisphosphate",
+        "D-Sedoheptulose 1,7-bisphosphate"
+      ]
+    },
+    {
+      "id": "mol/sedoheptulose_7-phosphate",
+      "name": "D-Sedoheptulose 7-phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(CO)[C@@H](O)[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C7H15O10P",
+      "molecular_weight": 290.16,
+      "heavy_atoms": 18,
+      "atom_count": 33,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 4,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.3%, max angle diff 3.3%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/sedoheptulose_7-phosphate.sdf",
+      "structure_atoms": 33,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "H8",
+        "O5",
+        "C6",
+        "H10",
+        "O6",
+        "C7",
+        "O7",
+        "P1",
+        "O8",
+        "O9",
+        "O10",
+        "H1",
+        "H2",
+        "H3",
+        "H5",
+        "H7",
+        "H9",
+        "H11",
+        "H12",
+        "H13",
+        "H14",
+        "H15"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O8",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "S7P",
+        "Sedoheptulose-7-phosphate",
+        "D-Sedoheptulose 7-phosphate"
+      ]
+    },
+    {
+      "id": "mol/xylulose_5-phosphate",
+      "name": "D-Xylulose 5-phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(CO)[C@@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C5H11O8P",
+      "molecular_weight": 230.11,
+      "heavy_atoms": 14,
+      "atom_count": 25,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.3%, max angle diff 3.9%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/xylulose_5-phosphate.sdf",
+      "structure_atoms": 25,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "O5",
+        "P1",
+        "O6",
+        "O7",
+        "O8",
+        "H1",
+        "H2",
+        "H3",
+        "H5",
+        "H7",
+        "H8",
+        "H9",
+        "H10",
+        "H11"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O6",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "Xu5P",
+        "Xylulose-5-phosphate",
+        "D-Xylulose 5-phosphate"
+      ]
     },
     {
       "id": "mol/dabco",
@@ -16896,6 +17907,133 @@
       "phyp": "colorless odorless gas; mp -136 \u00b0C; bp -51.7 \u00b0C; slightly soluble in water",
       "chmp": "distorted tetrahedral (F-C-F ~108.3\u00b0, H-C-H ~113.7\u00b0 per Bent's rule); polar hydrofluorocarbon",
       "jpg": "molecules/images/mol/CH2F2.jpg"
+    },
+    {
+      "id": "mol/dihydrogen_phosphate",
+      "name": "Dihydrogen phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "OP(=O)(O)[O-]",
+      "formula": "H2O4P-",
+      "molecular_weight": 96.99,
+      "heavy_atoms": 5,
+      "atom_count": 7,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 6.3%, max angle diff 6.3%; first issue: bond P1-O4  1.586  1.492  +6.3%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond P1-O4  1.586  1.492  +6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-P1-O4  113.2  120.8  -6.3%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/dihydrogen_phosphate.sdf",
+      "structure_atoms": 7,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "P1",
+        "O2",
+        "O3",
+        "O4",
+        "H1",
+        "H2"
+      ],
+      "special_types": [
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O2",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "H2PO4-",
+        "Dihydrogenphosphate"
+      ]
+    },
+    {
+      "id": "mol/dihydroxyacetone_phosphate",
+      "name": "Dihydroxyacetone phosphate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(CO)COP(=O)(O)O",
+      "formula": "C3H7O6P",
+      "molecular_weight": 170.06,
+      "heavy_atoms": 10,
+      "atom_count": 17,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 6.8%; first issue: angle O4-P1-O6  113.2  119.7  -5.4%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O6  113.2  119.7  -5.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5-P1-O6  105.4  98.7  +6.8%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/dihydroxyacetone_phosphate.sdf",
+      "structure_atoms": 17,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "O3",
+        "P1",
+        "O4",
+        "O5",
+        "O6",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O4",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "DHAP",
+        "Glycerone phosphate",
+        "Dihydroxyacetone phosphate"
+      ]
     },
     {
       "id": "mol/dimethyl-carbonate",
@@ -22380,6 +23518,40 @@
       "phyp": "colorless gas, rotten-egg odor; bp -60 \u00b0C; mp -85.5 \u00b0C; moderately soluble in water",
       "chmp": "weak acid (pKa1 ~7.0); reducing agent; precipitates metal sulfides",
       "jpg": "molecules/images/mol/h2s.jpg"
+    },
+    {
+      "id": "mol/hydronium",
+      "name": "Hydronium",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "[OH3+]",
+      "formula": "H3O+",
+      "molecular_weight": 19.02,
+      "heavy_atoms": 1,
+      "atom_count": 4,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 1.8%, max angle diff 2.3%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/hydronium.sdf",
+      "structure_atoms": 4,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "special_types": [],
+      "aka": [
+        "H3O+",
+        "Hydronium ion",
+        "Oxonium"
+      ]
     },
     {
       "id": "mol/hydroquinone",
@@ -28555,6 +29727,516 @@
       "jpg": "molecules/images/mol/N-phenylmethanimine.jpg"
     },
     {
+      "id": "mol/NADP",
+      "name": "NADP+",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "NC(=O)c1ccc[n+](C[C@H]2O[C@@H](OP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](OP(=O)(O)O)[C@@H]3O)[C@H](O)[C@@H]2O)c1",
+      "formula": "C21H29N7O17P3+",
+      "molecular_weight": 744.42,
+      "heavy_atoms": 48,
+      "atom_count": 77,
+      "ring_count": 5,
+      "ring_sizes": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 3,
+      "chiral_centers": 10,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 9.7%; first issue: angle PB_2-O2B_2-HOB2_2  108.9  115.4  -5.6%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle PB_2-O2B_2-HOB2_2  108.9  115.4  -5.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle PB_2-O3A_2-PA_2  126.2  119.9  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle PA_2-O2A_2-HOA2_2  108.9  118.8  -8.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H61_2-N6_2-H62_2  110.0  121.7  -9.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_2-N3_2-C4_2  119.0  112.6  +5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2'_2-P10_2-O11_2  105.4  97.2  +8.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle P10_2-O11_2-H10_2  108.9  115.2  -5.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle P10_2-O12_2-H11_2  108.9  115.5  -5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_1-C3_1-O3_1  109.2  115.3  -5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.228 A (ref 0.203); conformation sml twist, ref envelope; max ring-bond diff 1.4%"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4_1 O4_1 C1_1 C2_1 C3_1]: max out-of-plane 0.228 A (ref 0.236); conformation sml twist, ref envelope; max ring-bond diff 2.7%"
+        }
+      ],
+      "file": "molecules/structures/mol/NADP.sdf",
+      "structure_atoms": 77,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6_1",
+        "C6_1",
+        "O6_1",
+        "C7_1",
+        "C8_1",
+        "C9_1",
+        "C10_1",
+        "N5_1",
+        "C5_1",
+        "C4_1",
+        "H4_1",
+        "O4_1",
+        "C1_1",
+        "H1_1",
+        "O1_1",
+        "PB_2",
+        "O1B_2",
+        "O2B_2",
+        "O3A_2",
+        "PA_2",
+        "O1A_2",
+        "O2A_2",
+        "O5'_2",
+        "C5'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C1'_2",
+        "H1'_2",
+        "N9_2",
+        "C8_2",
+        "N7_2",
+        "C5_2",
+        "C6_2",
+        "N6_2",
+        "N1_2",
+        "C2_2",
+        "N3_2",
+        "C4_2",
+        "C2'_2",
+        "H2'_2",
+        "O2'_2",
+        "P10_2",
+        "O10_2",
+        "O11_2",
+        "O12_2",
+        "C3'_2",
+        "H3'_2",
+        "O3'_2",
+        "C2_1",
+        "H2_1",
+        "O2_1",
+        "C3_1",
+        "H3_1",
+        "O3_1",
+        "C11_1",
+        "H6_1",
+        "H7_1",
+        "H8_1",
+        "H9_1",
+        "H10_1",
+        "H51_1",
+        "H52_1",
+        "HOB2_2",
+        "HOA2_2",
+        "H5'_2",
+        "H5''_2",
+        "H8_2",
+        "H61_2",
+        "H62_2",
+        "H2_2",
+        "H10_2",
+        "H11_2",
+        "HO3'_2",
+        "HO2_1",
+        "HO3_1",
+        "H11_1"
+      ],
+      "special_types": [
+        {
+          "label": "N6_1",
+          "type": "N6"
+        },
+        {
+          "label": "C6_1",
+          "type": "C1"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1"
+        },
+        {
+          "label": "C7_1",
+          "type": "C4"
+        },
+        {
+          "label": "C8_1",
+          "type": "C4"
+        },
+        {
+          "label": "C9_1",
+          "type": "C4"
+        },
+        {
+          "label": "C10_1",
+          "type": "C4"
+        },
+        {
+          "label": "N5_1",
+          "type": "N4"
+        },
+        {
+          "label": "PB_2",
+          "type": "P2"
+        },
+        {
+          "label": "O1B_2",
+          "type": "O1"
+        },
+        {
+          "label": "PA_2",
+          "type": "P2"
+        },
+        {
+          "label": "O1A_2",
+          "type": "O1"
+        },
+        {
+          "label": "N9_2",
+          "type": "N4"
+        },
+        {
+          "label": "C8_2",
+          "type": "C4"
+        },
+        {
+          "label": "N7_2",
+          "type": "N3"
+        },
+        {
+          "label": "C5_2",
+          "type": "C6"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4"
+        },
+        {
+          "label": "N1_2",
+          "type": "N3"
+        },
+        {
+          "label": "C2_2",
+          "type": "C4"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3"
+        },
+        {
+          "label": "C4_2",
+          "type": "C6"
+        },
+        {
+          "label": "P10_2",
+          "type": "P2"
+        },
+        {
+          "label": "O10_2",
+          "type": "O1"
+        },
+        {
+          "label": "C11_1",
+          "type": "C4"
+        }
+      ],
+      "aka": [
+        "NADP+",
+        "NADP",
+        "Nicotinamide adenine dinucleotide phosphate"
+      ]
+    },
+    {
+      "id": "mol/NADPH",
+      "name": "NADPH",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "NC(=O)C1=CN(C[C@H]2O[C@@H](OP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](OP(=O)(O)O)[C@@H]3O)[C@H](O)[C@@H]2O)C=CC1",
+      "formula": "C21H30N7O17P3",
+      "molecular_weight": 745.43,
+      "heavy_atoms": 48,
+      "atom_count": 78,
+      "ring_count": 5,
+      "ring_sizes": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 10,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.7%, max angle diff 7.1%; first issue: angle O1_1-PB_2-O3A_2  105.4  99.0  +6.5%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle O1_1-PB_2-O3A_2  105.4  99.0  +6.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2B_2-PB_2-O3A_2  105.4  99.4  +6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle PB_2-O2B_2-HOB2_2  108.9  115.5  -5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle PB_2-O3A_2-PA_2  126.2  117.8  +7.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3A_2-PA_2-O2A_2  105.4  100.3  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle PA_2-O5'_2-C5'_2  118.6  127.1  -6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H61_2-N6_2-H62_2  110.0  118.0  -6.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_2-N3_2-C4_2  119.0  113.1  +5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle P10_2-O12_2-H11_2  108.9  117.2  -7.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.228 A (ref 0.228); conformation sml twist, ref envelope; max ring-bond diff 1.5%"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4_1 O4_1 C1_1 C2_1 C3_1]: max out-of-plane 0.228 A (ref 0.231); conformation sml twist, ref envelope; max ring-bond diff 3.2%"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C7_1 C8_1 N5_1 C9_1 C10_1 C11_1]: max out-of-plane 0.156 A (ref 0.020); conformation sml twist/half-chair, ref planar; max ring-bond diff 2.2%"
+        }
+      ],
+      "file": "molecules/structures/mol/NADPH.sdf",
+      "structure_atoms": 78,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6_1",
+        "C6_1",
+        "O6_1",
+        "C7_1",
+        "C8_1",
+        "N5_1",
+        "C5_1",
+        "C4_1",
+        "H4_1",
+        "O4_1",
+        "C1_1",
+        "H1_1",
+        "O1_1",
+        "PB_2",
+        "O1B_2",
+        "O2B_2",
+        "O3A_2",
+        "PA_2",
+        "O1A_2",
+        "O2A_2",
+        "O5'_2",
+        "C5'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C1'_2",
+        "H1'_2",
+        "N9_2",
+        "C8_2",
+        "N7_2",
+        "C5_2",
+        "C6_2",
+        "N6_2",
+        "N1_2",
+        "C2_2",
+        "N3_2",
+        "C4_2",
+        "C2'_2",
+        "H2'_2",
+        "O2'_2",
+        "P10_2",
+        "O10_2",
+        "O11_2",
+        "O12_2",
+        "C3'_2",
+        "H3'_2",
+        "O3'_2",
+        "C2_1",
+        "H2_1",
+        "O2_1",
+        "C3_1",
+        "H3_1",
+        "O3_1",
+        "C9_1",
+        "C10_1",
+        "C11_1",
+        "H6_1",
+        "H7_1",
+        "H8_1",
+        "H51_1",
+        "H52_1",
+        "HOB2_2",
+        "HOA2_2",
+        "H5'_2",
+        "H5''_2",
+        "H8_2",
+        "H61_2",
+        "H62_2",
+        "H2_2",
+        "H10_2",
+        "H11_2",
+        "HO3'_2",
+        "HO2_1",
+        "HO3_1",
+        "H9_1",
+        "H10_1",
+        "H11_1",
+        "H12_1"
+      ],
+      "special_types": [
+        {
+          "label": "N6_1",
+          "type": "N6"
+        },
+        {
+          "label": "C6_1",
+          "type": "C1"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1"
+        },
+        {
+          "label": "C7_1",
+          "type": "C1"
+        },
+        {
+          "label": "C8_1",
+          "type": "C1"
+        },
+        {
+          "label": "N5_1",
+          "type": "N6"
+        },
+        {
+          "label": "PB_2",
+          "type": "P2"
+        },
+        {
+          "label": "O1B_2",
+          "type": "O1"
+        },
+        {
+          "label": "PA_2",
+          "type": "P2"
+        },
+        {
+          "label": "O1A_2",
+          "type": "O1"
+        },
+        {
+          "label": "N9_2",
+          "type": "N4"
+        },
+        {
+          "label": "C8_2",
+          "type": "C4"
+        },
+        {
+          "label": "N7_2",
+          "type": "N3"
+        },
+        {
+          "label": "C5_2",
+          "type": "C6"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4"
+        },
+        {
+          "label": "N1_2",
+          "type": "N3"
+        },
+        {
+          "label": "C2_2",
+          "type": "C4"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3"
+        },
+        {
+          "label": "C4_2",
+          "type": "C6"
+        },
+        {
+          "label": "P10_2",
+          "type": "P2"
+        },
+        {
+          "label": "O10_2",
+          "type": "O1"
+        },
+        {
+          "label": "C9_1",
+          "type": "C1"
+        },
+        {
+          "label": "C10_1",
+          "type": "C1"
+        }
+      ],
+      "aka": [
+        "NADPH",
+        "Reduced nicotinamide adenine dinucleotide phosphate"
+      ]
+    },
+    {
       "id": "mol/naphthalene",
       "name": "naphthalene",
       "category": "CHOPNS",
@@ -29078,6 +30760,47 @@
       "jpg": "molecules/images/mol/HNO3.jpg"
     },
     {
+      "id": "mol/nitric_oxide",
+      "name": "Nitric oxide",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "[N-]=[O+]",
+      "formula": "NO",
+      "molecular_weight": 30.01,
+      "heavy_atoms": 2,
+      "atom_count": 2,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 3.4%, max angle diff 0.0%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/nitric_oxide.sdf",
+      "structure_atoms": 2,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N1",
+        "O1"
+      ],
+      "special_types": [
+        {
+          "label": "N1",
+          "type": "N1"
+        },
+        {
+          "label": "O1",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "NO",
+        "Nitrogen monoxide",
+        "Nitric oxide radical"
+      ]
+    },
+    {
       "id": "mol/nitrobenzene",
       "name": "Nitrobenzene",
       "category": "CHOPNS",
@@ -29299,6 +31022,57 @@
       "phyp": "colorless odorless gas; bp -195.8 \u00b0C; mp -210 \u00b0C; 78% of air",
       "chmp": "very strong triple bond (~226 kcal/mol); inert; reduced to NH3 by Haber-Bosch",
       "jpg": "molecules/images/mol/n2.jpg"
+    },
+    {
+      "id": "mol/nitrogen_dioxide",
+      "name": "Nitrogen dioxide",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=[N+][O-]",
+      "formula": "NO2",
+      "molecular_weight": 46.01,
+      "heavy_atoms": 3,
+      "atom_count": 3,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 2.9%, max angle diff 16.5%; first issue: angle O1-N1-O2  115.1  137.9  -16.5%  [calc]",
+      "eval_issues": [
+        {
+          "level": "ERROR",
+          "text": "angle O1-N1-O2  115.1  137.9  -16.5%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/nitrogen_dioxide.sdf",
+      "structure_atoms": 3,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "N1",
+        "O2"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "N1",
+          "type": "N1"
+        },
+        {
+          "label": "O2",
+          "type": "O3"
+        }
+      ],
+      "aka": [
+        "NO2",
+        "Nitrogen peroxide",
+        "Nitrite radical"
+      ]
     },
     {
       "id": "mol/NCl3",
@@ -30688,6 +32462,83 @@
       "jpg": "molecules/images/mol/oxalic-acid.jpg"
     },
     {
+      "id": "mol/oxaloacetic_acid",
+      "name": "Oxaloacetic acid",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O=C(O)C(=O)CC(=O)O",
+      "formula": "C4H4O5",
+      "molecular_weight": 132.07,
+      "heavy_atoms": 9,
+      "atom_count": 13,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.3%, max angle diff 6.1%; first issue: angle O2-C1-C2  118.2  112.3  +5.3%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle O2-C1-C2  118.2  112.3  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1-C2-C3  118.2  111.4  +6.1%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/oxaloacetic_acid.sdf",
+      "structure_atoms": 13,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "C2",
+        "O3",
+        "C3",
+        "C4",
+        "O4",
+        "O5",
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "C1",
+          "type": "C1"
+        },
+        {
+          "label": "C2",
+          "type": "C1"
+        },
+        {
+          "label": "O3",
+          "type": "O1"
+        },
+        {
+          "label": "C4",
+          "type": "C1"
+        },
+        {
+          "label": "O4",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "OAA",
+        "Oxaloacetate",
+        "Oxaloacetic acid"
+      ]
+    },
+    {
       "id": "mol/oxazole",
       "name": "Oxazole",
       "category": "CHOPNS",
@@ -30848,6 +32699,52 @@
       "phyp": "colorless gas (condenses to pale yellow liquid); mp -223.8 \u00b0C; bp -144.8 \u00b0C",
       "chmp": "bent triatomic (O-F 1.405 \u00c5, F-O-F 103.3\u00b0); oxygen in +2 oxidation state; powerful fluorinating and oxidizing agent",
       "jpg": "molecules/images/mol/OF2.jpg"
+    },
+    {
+      "id": "mol/ozone",
+      "name": "Ozone",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "[O-][O+]=O",
+      "formula": "O3",
+      "molecular_weight": 48.0,
+      "heavy_atoms": 3,
+      "atom_count": 3,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 18.4%, max angle diff 9.5%; first issue: bond O1-O2  1.464  1.236  +18.4%  [calc]",
+      "eval_issues": [
+        {
+          "level": "ERROR",
+          "text": "bond O1-O2  1.464  1.236  +18.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1-O2-O3  108.9  120.4  -9.5%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/ozone.sdf",
+      "structure_atoms": 3,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "O2",
+        "O3"
+      ],
+      "special_types": [
+        {
+          "label": "O3",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "O3",
+        "Trioxygen"
+      ]
     },
     {
       "id": "mol/p-cresol",
@@ -35551,6 +37448,72 @@
       "jpg": "molecules/images/mol/pyrimidine.jpg"
     },
     {
+      "id": "mol/pyrophosphoric_acid",
+      "name": "Pyrophosphoric acid",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "OP(=O)(O)OP(=O)(O)O",
+      "formula": "H4O7P2",
+      "molecular_weight": 177.97,
+      "heavy_atoms": 9,
+      "atom_count": 13,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 3.2%, max angle diff 15.0%; first issue: angle P1-O4-P2  126.2  109.8  +15.0%  [calc]",
+      "eval_issues": [
+        {
+          "level": "ERROR",
+          "text": "angle P1-O4-P2  126.2  109.8  +15.0%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/pyrophosphoric_acid.sdf",
+      "structure_atoms": 13,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "P1",
+        "O2",
+        "O3",
+        "O4",
+        "P2",
+        "O5",
+        "O6",
+        "O7",
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "special_types": [
+        {
+          "label": "P1",
+          "type": "P2"
+        },
+        {
+          "label": "O2",
+          "type": "O1"
+        },
+        {
+          "label": "P2",
+          "type": "P2"
+        },
+        {
+          "label": "O5",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "PPi",
+        "Pyrophosphate",
+        "Diphosphoric acid",
+        "H4P2O7"
+      ]
+    },
+    {
       "id": "mol/pyrrole",
       "name": "pyrrole",
       "category": "CHOPNS",
@@ -37301,97 +39264,6 @@
       "phyp": "white crystalline solid; mp 125-127 \u00b0C; soluble in water",
       "chmp": "cyclic imide; the NH is acidic; N-bromosuccinimide is the allylic brominating agent",
       "jpg": "molecules/images/mol/succinimide.jpg"
-    },
-    {
-      "id": "mol/sucrose",
-      "name": "Sucrose",
-      "category": "CHOPNS",
-      "directory": "mol",
-      "smiles": "OC[C@H]1O[C@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
-      "formula": "C12H22O11",
-      "molecular_weight": 342.3,
-      "heavy_atoms": 23,
-      "atom_count": 45,
-      "ring_count": 2,
-      "ring_sizes": [
-        5,
-        6
-      ],
-      "aromatic_rings": 0,
-      "chiral_centers": 9,
-      "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.1%, max angle diff 6.0%; first issue: angle C2_1-O2_1-C1_2  108.9  115.9  -6.0%  [calc]",
-      "eval_issues": [
-        {
-          "level": "WARN",
-          "text": "angle C2_1-O2_1-C1_2  108.9  115.9  -6.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C1_2-C2_2-C3_2  104.1  110.1  -5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C5_1 O5_1 C2_1 C3_1 C4_1]: max out-of-plane 0.228 A (ref 0.219); conformation sml twist, ref envelope; max ring-bond diff 2.1%"
-        }
-      ],
-      "file": "molecules/structures/mol/sucrose.sdf",
-      "structure_atoms": 45,
-      "fragment_count": 1,
-      "properties": "rdkit",
-      "atom_labels": [
-        "O6_1",
-        "C6_1",
-        "C5_1",
-        "H5_1",
-        "O5_1",
-        "C2_1",
-        "C1_1",
-        "O1_1",
-        "O2_1",
-        "C1_2",
-        "H1_2",
-        "O5_2",
-        "C5_2",
-        "H5_2",
-        "C6_2",
-        "O6_2",
-        "C4_2",
-        "H4_2",
-        "O4_2",
-        "C3_2",
-        "H3_2",
-        "O3_2",
-        "C2_2",
-        "H2_2",
-        "O2_2",
-        "C3_1",
-        "H3_1",
-        "O3_1",
-        "C4_1",
-        "H4_1",
-        "O4_1",
-        "HO6_1",
-        "H61_1",
-        "H62_1",
-        "H12_1",
-        "H11_1",
-        "HO1_1",
-        "H62_2",
-        "H61_2",
-        "HO6_2",
-        "HO4_2",
-        "HO3_2",
-        "HO2_2",
-        "HO3_1",
-        "HO4_1"
-      ],
-      "special_types": [],
-      "aka": [
-        "sucrose"
-      ],
-      "phyp": "white crystalline solid; mp 186 \u00b0C with decomposition; very soluble in water",
-      "chmp": "nonreducing disaccharide (alpha-D-glucopyranosyl-beta-D-fructofuranoside); hydrolyzed by acid or invertase to glucose and fructose"
     },
     {
       "id": "mol/sulfene",
@@ -56723,10 +58595,10 @@
       "jpg": "molecules/images/cluster/water3.jpg"
     },
     {
-      "id": "sugar/drib-d-open",
+      "id": "mol/drib-d-open",
       "name": "2-Deoxy-D-ribose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=CC[C@@H](O)[C@H](O)CO",
       "formula": "C5H10O4",
       "molecular_weight": 134.13,
@@ -56739,7 +58611,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 1.9%, max angle diff 4.4%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/drib-d-open.sdf",
+      "file": "molecules/structures/mol/drib-d-open.sdf",
       "structure_atoms": 19,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -56774,17 +58646,17 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/drib-d-open.mp4",
+      "video": "molecules/videos/mol/drib-d-open.mp4",
       "aka": [
         "drib-d-open"
       ],
-      "jpg": "molecules/images/sugar/drib-d-open.jpg"
+      "jpg": "molecules/images/mol/drib-d-open.jpg"
     },
     {
-      "id": "sugar/drib-d-a-fur",
+      "id": "mol/drib-d-a-fur",
       "name": "alpha-D-2-Deoxyribofuranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@H](O)C[C@H]1O",
       "formula": "C5H10O4",
       "molecular_weight": 134.13,
@@ -56799,7 +58671,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 1.9%, max angle diff 4.9%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/drib-d-a-fur.sdf",
+      "file": "molecules/structures/mol/drib-d-a-fur.sdf",
       "structure_atoms": 19,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -56825,17 +58697,17 @@
         "HO3"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/drib-d-a-fur.mp4",
+      "video": "molecules/videos/mol/drib-d-a-fur.mp4",
       "aka": [
         "drib-d-a-fur"
       ],
-      "jpg": "molecules/images/sugar/drib-d-a-fur.jpg"
+      "jpg": "molecules/images/mol/drib-d-a-fur.jpg"
     },
     {
-      "id": "sugar/fru-d-a-fur",
+      "id": "mol/fru-d-a-fur",
       "name": "alpha-D-Fructofuranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@](O)(CO)[C@@H](O)[C@@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -56855,7 +58727,7 @@
           "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C5 O5 C2 C3 C4]: max out-of-plane 0.228 A (ref 0.249); conformation sml twist, ref envelope; max ring-bond diff 1.7%"
         }
       ],
-      "file": "molecules/structures/sugar/fru-d-a-fur.sdf",
+      "file": "molecules/structures/mol/fru-d-a-fur.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -56886,17 +58758,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/fru-d-a-fur.mp4",
+      "video": "molecules/videos/mol/fru-d-a-fur.mp4",
       "aka": [
         "fru-d-a-fur"
       ],
-      "jpg": "molecules/images/sugar/fru-d-a-fur.jpg"
+      "jpg": "molecules/images/mol/fru-d-a-fur.jpg"
     },
     {
-      "id": "sugar/gal-d-a-pyr",
+      "id": "mol/gal-d-a-pyr",
       "name": "alpha-D-Galactopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -56916,7 +58788,7 @@
           "text": "angle C6-C5-C4  103.7  112.4  -7.7%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/gal-d-a-pyr.sdf",
+      "file": "molecules/structures/mol/gal-d-a-pyr.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -56947,17 +58819,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/gal-d-a-pyr.mp4",
+      "video": "molecules/videos/mol/gal-d-a-pyr.mp4",
       "aka": [
         "gal-d-a-pyr"
       ],
-      "jpg": "molecules/images/sugar/gal-d-a-pyr.jpg"
+      "jpg": "molecules/images/mol/gal-d-a-pyr.jpg"
     },
     {
-      "id": "sugar/nag-a",
+      "id": "mol/nag-a",
       "name": "alpha-D-GlcNAc",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "CC(=O)N[C@H]1[C@@H](O)O[C@H](CO)[C@@H](O)[C@@H]1O",
       "formula": "C8H15NO6",
       "molecular_weight": 221.21,
@@ -56977,7 +58849,7 @@
           "text": "angle C2-C3-C4  104.5  111.0  -5.8%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/nag-a.sdf",
+      "file": "molecules/structures/mol/nag-a.sdf",
       "structure_atoms": 30,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -57027,17 +58899,17 @@
           "type": "N6"
         }
       ],
-      "video": "molecules/videos/sugar/nag-a.mp4",
+      "video": "molecules/videos/mol/nag-a.mp4",
       "aka": [
         "nag-a"
       ],
-      "jpg": "molecules/images/sugar/nag-a.jpg"
+      "jpg": "molecules/images/mol/nag-a.jpg"
     },
     {
-      "id": "sugar/AGLC",
+      "id": "mol/AGLC",
       "name": "alpha-D-Glucopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -57061,7 +58933,7 @@
           "text": "angle C5-C4-C3  104.1  109.5  -5.0%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/AGLC.sdf",
+      "file": "molecules/structures/mol/AGLC.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -57092,17 +58964,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/AGLC.mp4",
+      "video": "molecules/videos/mol/AGLC.mp4",
       "aka": [
         "AGLC"
       ],
-      "jpg": "molecules/images/sugar/AGLC.jpg"
+      "jpg": "molecules/images/mol/AGLC.jpg"
     },
     {
-      "id": "sugar/man-d-a-pyr",
+      "id": "mol/man-d-a-pyr",
       "name": "alpha-D-Mannopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@H](O)[C@@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -57130,7 +59002,7 @@
           "text": "angle C5-C4-C3  104.1  112.1  -7.2%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/man-d-a-pyr.sdf",
+      "file": "molecules/structures/mol/man-d-a-pyr.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -57161,17 +59033,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/man-d-a-pyr.mp4",
+      "video": "molecules/videos/mol/man-d-a-pyr.mp4",
       "aka": [
         "man-d-a-pyr"
       ],
-      "jpg": "molecules/images/sugar/man-d-a-pyr.jpg"
+      "jpg": "molecules/images/mol/man-d-a-pyr.jpg"
     },
     {
-      "id": "sugar/rib-d-a-fur",
+      "id": "mol/rib-d-a-fur",
       "name": "alpha-D-Ribofuranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@H](O)[C@H](O)[C@H]1O",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -57191,7 +59063,7 @@
           "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4 O4 C1 C2 C3]: max out-of-plane 0.228 A (ref 0.238); conformation sml twist, ref envelope; max ring-bond diff 2.1%"
         }
       ],
-      "file": "molecules/structures/sugar/rib-d-a-fur.sdf",
+      "file": "molecules/structures/mol/rib-d-a-fur.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -57218,17 +59090,17 @@
         "HO3"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/rib-d-a-fur.mp4",
+      "video": "molecules/videos/mol/rib-d-a-fur.mp4",
       "aka": [
         "rib-d-a-fur"
       ],
-      "jpg": "molecules/images/sugar/rib-d-a-fur.jpg"
+      "jpg": "molecules/images/mol/rib-d-a-fur.jpg"
     },
     {
-      "id": "sugar/xyl-d-a-pyr",
+      "id": "mol/xyl-d-a-pyr",
       "name": "alpha-D-Xylopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O[C@H]1OC[C@@H](O)[C@H](O)[C@H]1O",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -57248,7 +59120,7 @@
           "text": "angle C1-C2-C3  104.1  110.3  -5.7%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/xyl-d-a-pyr.sdf",
+      "file": "molecules/structures/mol/xyl-d-a-pyr.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -57275,17 +59147,17 @@
         "HO2"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/xyl-d-a-pyr.mp4",
+      "video": "molecules/videos/mol/xyl-d-a-pyr.mp4",
       "aka": [
         "xyl-d-a-pyr"
       ],
-      "jpg": "molecules/images/sugar/xyl-d-a-pyr.jpg"
+      "jpg": "molecules/images/mol/xyl-d-a-pyr.jpg"
     },
     {
-      "id": "sugar/fuc-l-a-pyr",
+      "id": "mol/fuc-l-a-pyr",
       "name": "alpha-L-Fucopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "C[C@@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@@H]1O",
       "formula": "C6H12O5",
       "molecular_weight": 164.16,
@@ -57309,7 +59181,7 @@
           "text": "angle C5-C4-C3  104.1  110.2  -5.6%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/fuc-l-a-pyr.sdf",
+      "file": "molecules/structures/mol/fuc-l-a-pyr.sdf",
       "structure_atoms": 23,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -57339,17 +59211,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/fuc-l-a-pyr.mp4",
+      "video": "molecules/videos/mol/fuc-l-a-pyr.mp4",
       "aka": [
         "fuc-l-a-pyr"
       ],
-      "jpg": "molecules/images/sugar/fuc-l-a-pyr.jpg"
+      "jpg": "molecules/images/mol/fuc-l-a-pyr.jpg"
     },
     {
-      "id": "sugar/glc-l-a-pyr",
+      "id": "mol/glc-l-a-pyr",
       "name": "alpha-L-Glucopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -57373,7 +59245,7 @@
           "text": "angle C5-C4-C3  104.1  109.7  -5.2%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/glc-l-a-pyr.sdf",
+      "file": "molecules/structures/mol/glc-l-a-pyr.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -57404,17 +59276,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/glc-l-a-pyr.mp4",
+      "video": "molecules/videos/mol/glc-l-a-pyr.mp4",
       "aka": [
         "glc-l-a-pyr"
       ],
-      "jpg": "molecules/images/sugar/glc-l-a-pyr.jpg"
+      "jpg": "molecules/images/mol/glc-l-a-pyr.jpg"
     },
     {
-      "id": "sugar/rha-l-a-pyr",
+      "id": "mol/rha-l-a-pyr",
       "name": "alpha-L-Rhamnopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "C[C@@H]1O[C@H](O)[C@H](O)[C@H](O)[C@H]1O",
       "formula": "C6H12O5",
       "molecular_weight": 164.16,
@@ -57438,7 +59310,7 @@
           "text": "angle C5-C4-C3  104.1  110.0  -5.4%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/rha-l-a-pyr.sdf",
+      "file": "molecules/structures/mol/rha-l-a-pyr.sdf",
       "structure_atoms": 23,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -57468,11 +59340,11 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/rha-l-a-pyr.mp4",
+      "video": "molecules/videos/mol/rha-l-a-pyr.mp4",
       "aka": [
         "rha-l-a-pyr"
       ],
-      "jpg": "molecules/images/sugar/rha-l-a-pyr.jpg"
+      "jpg": "molecules/images/mol/rha-l-a-pyr.jpg"
     },
     {
       "id": "sugar/sac-maltose",
@@ -58008,10 +59880,10 @@
       "jpg": "molecules/images/sugar/sac-amylose6.jpg"
     },
     {
-      "id": "sugar/drib-d-b-fur",
+      "id": "mol/drib-d-b-fur",
       "name": "beta-D-2-Deoxyribofuranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@@H](O)C[C@H]1O",
       "formula": "C5H10O4",
       "molecular_weight": 134.13,
@@ -58031,7 +59903,7 @@
           "text": "angle C5-C4-C3  109.1  115.3  -5.4%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/drib-d-b-fur.sdf",
+      "file": "molecules/structures/mol/drib-d-b-fur.sdf",
       "structure_atoms": 19,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58057,17 +59929,17 @@
         "HO3"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/drib-d-b-fur.mp4",
+      "video": "molecules/videos/mol/drib-d-b-fur.mp4",
       "aka": [
         "drib-d-b-fur"
       ],
-      "jpg": "molecules/images/sugar/drib-d-b-fur.jpg"
+      "jpg": "molecules/images/mol/drib-d-b-fur.jpg"
     },
     {
-      "id": "sugar/FRUF",
+      "id": "mol/FRUF",
       "name": "beta-D-Fructofuranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@@](O)(CO)[C@@H](O)[C@@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -58087,7 +59959,7 @@
           "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C5 O5 C2 C3 C4]: max out-of-plane 0.228 A (ref 0.248); conformation sml twist, ref envelope; max ring-bond diff 1.7%"
         }
       ],
-      "file": "molecules/structures/sugar/FRUF.sdf",
+      "file": "molecules/structures/mol/FRUF.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58118,17 +59990,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/FRUF.mp4",
+      "video": "molecules/videos/mol/FRUF.mp4",
       "aka": [
         "FRUF"
       ],
-      "jpg": "molecules/images/sugar/FRUF.jpg"
+      "jpg": "molecules/images/mol/FRUF.jpg"
     },
     {
-      "id": "sugar/fru-d-b-pyr",
+      "id": "mol/fru-d-b-pyr",
       "name": "beta-D-Fructopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@]1(O)OC[C@@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -58160,7 +60032,7 @@
           "text": "clash C1...H62 2.35 A (1-5)"
         }
       ],
-      "file": "molecules/structures/sugar/fru-d-b-pyr.sdf",
+      "file": "molecules/structures/mol/fru-d-b-pyr.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58191,17 +60063,17 @@
         "HO3"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/fru-d-b-pyr.mp4",
+      "video": "molecules/videos/mol/fru-d-b-pyr.mp4",
       "aka": [
         "fru-d-b-pyr"
       ],
-      "jpg": "molecules/images/sugar/fru-d-b-pyr.jpg"
+      "jpg": "molecules/images/mol/fru-d-b-pyr.jpg"
     },
     {
-      "id": "sugar/BGAL",
+      "id": "mol/BGAL",
       "name": "beta-D-Galactopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -58225,7 +60097,7 @@
           "text": "angle C5-C4-C3  104.1  109.9  -5.3%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/BGAL.sdf",
+      "file": "molecules/structures/mol/BGAL.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58256,17 +60128,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/BGAL.mp4",
+      "video": "molecules/videos/mol/BGAL.mp4",
       "aka": [
         "BGAL"
       ],
-      "jpg": "molecules/images/sugar/BGAL.jpg"
+      "jpg": "molecules/images/mol/BGAL.jpg"
     },
     {
-      "id": "sugar/NAG",
+      "id": "mol/NAG",
       "name": "beta-D-GlcNAc",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "CC(=O)N[C@H]1[C@H](O)O[C@H](CO)[C@@H](O)[C@@H]1O",
       "formula": "C8H15NO6",
       "molecular_weight": 221.21,
@@ -58290,7 +60162,7 @@
           "text": "angle C2-C3-C4  104.5  111.6  -6.3%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/NAG.sdf",
+      "file": "molecules/structures/mol/NAG.sdf",
       "structure_atoms": 30,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58340,17 +60212,17 @@
           "type": "N6"
         }
       ],
-      "video": "molecules/videos/sugar/NAG.mp4",
+      "video": "molecules/videos/mol/NAG.mp4",
       "aka": [
         "NAG"
       ],
-      "jpg": "molecules/images/sugar/NAG.jpg"
+      "jpg": "molecules/images/mol/NAG.jpg"
     },
     {
-      "id": "sugar/glc-d-b-fur",
+      "id": "mol/glc-d-b-fur",
       "name": "beta-D-Glucofuranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@@H](O)[C@H]1O[C@@H](O)[C@H](O)[C@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -58370,7 +60242,7 @@
           "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4 O4 C1 C2 C3]: max out-of-plane 0.228 A (ref 0.242); conformation sml twist, ref envelope; max ring-bond diff 1.6%"
         }
       ],
-      "file": "molecules/structures/sugar/glc-d-b-fur.sdf",
+      "file": "molecules/structures/mol/glc-d-b-fur.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58401,17 +60273,17 @@
         "HO3"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/glc-d-b-fur.mp4",
+      "video": "molecules/videos/mol/glc-d-b-fur.mp4",
       "aka": [
         "glc-d-b-fur"
       ],
-      "jpg": "molecules/images/sugar/glc-d-b-fur.jpg"
+      "jpg": "molecules/images/mol/glc-d-b-fur.jpg"
     },
     {
-      "id": "sugar/BGLC",
+      "id": "mol/BGLC",
       "name": "beta-D-Glucopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -58431,7 +60303,7 @@
           "text": "angle C6-C5-C4  103.7  112.2  -7.5%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/BGLC.sdf",
+      "file": "molecules/structures/mol/BGLC.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58462,17 +60334,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/BGLC.mp4",
+      "video": "molecules/videos/mol/BGLC.mp4",
       "aka": [
         "BGLC"
       ],
-      "jpg": "molecules/images/sugar/BGLC.jpg"
+      "jpg": "molecules/images/mol/BGLC.jpg"
     },
     {
-      "id": "sugar/BMAN",
+      "id": "mol/BMAN",
       "name": "beta-D-Mannopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@@H](O)[C@@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -58492,7 +60364,7 @@
           "text": "angle C6-C5-C4  103.7  112.2  -7.6%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/BMAN.sdf",
+      "file": "molecules/structures/mol/BMAN.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58523,17 +60395,17 @@
         "HO4"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/BMAN.mp4",
+      "video": "molecules/videos/mol/BMAN.mp4",
       "aka": [
         "BMAN"
       ],
-      "jpg": "molecules/images/sugar/BMAN.jpg"
+      "jpg": "molecules/images/mol/BMAN.jpg"
     },
     {
-      "id": "sugar/rib-d-b-fur",
+      "id": "mol/rib-d-b-fur",
       "name": "beta-D-Ribofuranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@@H](O)[C@H](O)[C@H]1O",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -58553,7 +60425,7 @@
           "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4 O4 C1 C2 C3]: max out-of-plane 0.228 A (ref 0.241); conformation sml twist, ref envelope; max ring-bond diff 2.0%"
         }
       ],
-      "file": "molecules/structures/sugar/rib-d-b-fur.sdf",
+      "file": "molecules/structures/mol/rib-d-b-fur.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58580,17 +60452,17 @@
         "HO3"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/rib-d-b-fur.mp4",
+      "video": "molecules/videos/mol/rib-d-b-fur.mp4",
       "aka": [
         "rib-d-b-fur"
       ],
-      "jpg": "molecules/images/sugar/rib-d-b-fur.jpg"
+      "jpg": "molecules/images/mol/rib-d-b-fur.jpg"
     },
     {
-      "id": "sugar/xyl-d-b-pyr",
+      "id": "mol/xyl-d-b-pyr",
       "name": "beta-D-Xylopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O[C@@H]1OC[C@@H](O)[C@H](O)[C@H]1O",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -58605,7 +60477,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 1.6%, max angle diff 4.9%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/xyl-d-b-pyr.sdf",
+      "file": "molecules/structures/mol/xyl-d-b-pyr.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58632,17 +60504,17 @@
         "HO2"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/xyl-d-b-pyr.mp4",
+      "video": "molecules/videos/mol/xyl-d-b-pyr.mp4",
       "aka": [
         "xyl-d-b-pyr"
       ],
-      "jpg": "molecules/images/sugar/xyl-d-b-pyr.jpg"
+      "jpg": "molecules/images/mol/xyl-d-b-pyr.jpg"
     },
     {
-      "id": "sugar/ara-l-b-pyr",
+      "id": "mol/ara-l-b-pyr",
       "name": "beta-L-Arabinopyranose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O[C@H]1OC[C@@H](O)[C@H](O)[C@@H]1O",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -58666,7 +60538,7 @@
           "text": "angle C1-C2-C3  104.1  110.2  -5.6%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/ara-l-b-pyr.sdf",
+      "file": "molecules/structures/mol/ara-l-b-pyr.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58693,17 +60565,17 @@
         "HO2"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/ara-l-b-pyr.mp4",
+      "video": "molecules/videos/mol/ara-l-b-pyr.mp4",
       "aka": [
         "ara-l-b-pyr"
       ],
-      "jpg": "molecules/images/sugar/ara-l-b-pyr.jpg"
+      "jpg": "molecules/images/mol/ara-l-b-pyr.jpg"
     },
     {
-      "id": "sugar/cellobiose",
+      "id": "mol/cellobiose",
       "name": "Cellobiose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C12H22O11",
       "molecular_weight": 342.3,
@@ -58740,7 +60612,7 @@
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5_1 O5_1 C1_1 C2_1 C3_1 C4_1]: max out-of-plane 0.275 A (ref 0.407); conformation sml chair, ref boat; max ring-bond diff 1.9%"
         }
       ],
-      "file": "molecules/structures/sugar/cellobiose.sdf",
+      "file": "molecules/structures/mol/cellobiose.sdf",
       "structure_atoms": 45,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -58792,13 +60664,13 @@
         "HO4_1"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/cellobiose.mp4",
+      "video": "molecules/videos/mol/cellobiose.mp4",
       "aka": [
         "cellobiose"
       ],
       "phyp": "white crystalline solid; soluble in water",
       "chmp": "reducing disaccharide (glucose-beta-1,4-glucose); the repeating link of cellulose; hydrolyzed by cellobiase",
-      "jpg": "molecules/images/sugar/cellobiose.jpg"
+      "jpg": "molecules/images/mol/cellobiose.jpg"
     },
     {
       "id": "sugar/sac-cellobiose",
@@ -59136,10 +61008,10 @@
       "jpg": "molecules/images/sugar/sac-cellulose.jpg"
     },
     {
-      "id": "sugar/ara-d-open",
+      "id": "mol/ara-d-open",
       "name": "D-Arabinose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@@H](O)[C@H](O)[C@H](O)CO",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -59152,7 +61024,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 2.1%, max angle diff 4.8%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/ara-d-open.sdf",
+      "file": "molecules/structures/mol/ara-d-open.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59188,17 +61060,17 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/ara-d-open.mp4",
+      "video": "molecules/videos/mol/ara-d-open.mp4",
       "aka": [
         "ara-d-open"
       ],
-      "jpg": "molecules/images/sugar/ara-d-open.jpg"
+      "jpg": "molecules/images/mol/ara-d-open.jpg"
     },
     {
-      "id": "sugar/fru-d-open",
+      "id": "mol/fru-d-open",
       "name": "D-Fructose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OCC(=O)[C@@H](O)[C@H](O)[C@H](O)CO",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -59211,7 +61083,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 2.1%, max angle diff 4.5%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/fru-d-open.sdf",
+      "file": "molecules/structures/mol/fru-d-open.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59251,19 +61123,19 @@
           "type": "O1"
         }
       ],
-      "video": "molecules/videos/sugar/fru-d-open.mp4",
+      "video": "molecules/videos/mol/fru-d-open.mp4",
       "aka": [
         "fru-d-open"
       ],
       "phyp": "the open-chain ketone is a minor form in water; the ordinary crystals are beta-D-fructopyranose, mp 103 \u00b0C",
       "chmp": "D-ketohexose; cyclizes to furanoses and the pyranose; a reducing sugar, sweeter than glucose",
-      "jpg": "molecules/images/sugar/fru-d-open.jpg"
+      "jpg": "molecules/images/mol/fru-d-open.jpg"
     },
     {
-      "id": "sugar/gal-d-open",
+      "id": "mol/gal-d-open",
       "name": "D-Galactose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -59281,7 +61153,7 @@
           "text": "angle C2-C3-C4  109.5  116.6  -6.2%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/gal-d-open.sdf",
+      "file": "molecules/structures/mol/gal-d-open.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59321,17 +61193,17 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/gal-d-open.mp4",
+      "video": "molecules/videos/mol/gal-d-open.mp4",
       "aka": [
         "gal-d-open"
       ],
-      "jpg": "molecules/images/sugar/gal-d-open.jpg"
+      "jpg": "molecules/images/mol/gal-d-open.jpg"
     },
     {
-      "id": "sugar/glc-d-open",
+      "id": "mol/glc-d-open",
       "name": "D-Glucose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -59353,7 +61225,7 @@
           "text": "angle C5-O5-HO5  108.9  103.4  +5.3%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/glc-d-open.sdf",
+      "file": "molecules/structures/mol/glc-d-open.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59393,19 +61265,19 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/glc-d-open.mp4",
+      "video": "molecules/videos/mol/glc-d-open.mp4",
       "aka": [
         "glc-d-open"
       ],
       "phyp": "the open-chain aldehyde is a minor form in water; the ordinary crystals are the pyranoses",
       "chmp": "D-aldohexose; cyclizes to alpha- and beta-glucopyranose; a reducing sugar",
-      "jpg": "molecules/images/sugar/glc-d-open.jpg"
+      "jpg": "molecules/images/mol/glc-d-open.jpg"
     },
     {
-      "id": "sugar/glyc-d",
+      "id": "mol/glyc-d",
       "name": "D-Glyceraldehyde",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@H](O)CO",
       "formula": "C3H6O3",
       "molecular_weight": 90.08,
@@ -59418,7 +61290,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 1.7%, max angle diff 2.7%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/glyc-d.sdf",
+      "file": "molecules/structures/mol/glyc-d.sdf",
       "structure_atoms": 12,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59446,19 +61318,19 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/glyc-d.mp4",
+      "video": "molecules/videos/mol/glyc-d.mp4",
       "aka": [
         "glyc-d"
       ],
       "phyp": "colorless syrup; the dimer is a solid; very soluble in water",
       "chmp": "the simplest aldose; the D enantiomer is (R)-2,3-dihydroxypropanal; a reducing sugar",
-      "jpg": "molecules/images/sugar/glyc-d.jpg"
+      "jpg": "molecules/images/mol/glyc-d.jpg"
     },
     {
-      "id": "sugar/man-d-open",
+      "id": "mol/man-d-open",
       "name": "D-Mannose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -59476,7 +61348,7 @@
           "text": "angle C3-C4-C5  109.5  117.8  -7.0%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/man-d-open.sdf",
+      "file": "molecules/structures/mol/man-d-open.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59516,17 +61388,17 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/man-d-open.mp4",
+      "video": "molecules/videos/mol/man-d-open.mp4",
       "aka": [
         "man-d-open"
       ],
-      "jpg": "molecules/images/sugar/man-d-open.jpg"
+      "jpg": "molecules/images/mol/man-d-open.jpg"
     },
     {
-      "id": "sugar/rib-d-open",
+      "id": "mol/rib-d-open",
       "name": "D-Ribose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@H](O)[C@H](O)[C@H](O)CO",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -59548,7 +61420,7 @@
           "text": "angle C3-C4-C5  109.5  116.8  -6.2%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/rib-d-open.sdf",
+      "file": "molecules/structures/mol/rib-d-open.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59584,17 +61456,17 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/rib-d-open.mp4",
+      "video": "molecules/videos/mol/rib-d-open.mp4",
       "aka": [
         "rib-d-open"
       ],
-      "jpg": "molecules/images/sugar/rib-d-open.jpg"
+      "jpg": "molecules/images/mol/rib-d-open.jpg"
     },
     {
-      "id": "sugar/xyl-d-open",
+      "id": "mol/xyl-d-open",
       "name": "D-Xylose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)CO",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -59607,7 +61479,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 1.8%, max angle diff 4.0%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/xyl-d-open.sdf",
+      "file": "molecules/structures/mol/xyl-d-open.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59643,17 +61515,17 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/xyl-d-open.mp4",
+      "video": "molecules/videos/mol/xyl-d-open.mp4",
       "aka": [
         "xyl-d-open"
       ],
-      "jpg": "molecules/images/sugar/xyl-d-open.jpg"
+      "jpg": "molecules/images/mol/xyl-d-open.jpg"
     },
     {
-      "id": "sugar/dha",
+      "id": "mol/dha",
       "name": "Dihydroxyacetone",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C(CO)CO",
       "formula": "C3H6O3",
       "molecular_weight": 90.08,
@@ -59666,7 +61538,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 1.9%, max angle diff 2.2%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/dha.sdf",
+      "file": "molecules/structures/mol/dha.sdf",
       "structure_atoms": 12,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59694,19 +61566,19 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/dha.mp4",
+      "video": "molecules/videos/mol/dha.mp4",
       "aka": [
         "dha"
       ],
       "phyp": "white crystalline solid; mp 75-80 \u00b0C; very soluble in water",
       "chmp": "the simplest ketose; a reducing sugar; dimerizes in the crystal",
-      "jpg": "molecules/images/sugar/dha.jpg"
+      "jpg": "molecules/images/mol/dha.jpg"
     },
     {
-      "id": "sugar/isomaltose",
+      "id": "mol/isomaltose",
       "name": "Isomaltose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@H](OC[C@H]2O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C12H22O11",
       "molecular_weight": 342.3,
@@ -59735,7 +61607,7 @@
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5_1 O5_1 C1_1 C2_1 C3_1 C4_1]: max out-of-plane 0.273 A (ref 0.408); conformation sml chair, ref twist/half-chair; max ring-bond diff 2.0%"
         }
       ],
-      "file": "molecules/structures/sugar/isomaltose.sdf",
+      "file": "molecules/structures/mol/isomaltose.sdf",
       "structure_atoms": 45,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59787,17 +61659,17 @@
         "HO4_1"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/isomaltose.mp4",
+      "video": "molecules/videos/mol/isomaltose.mp4",
       "aka": [
         "isomaltose"
       ],
-      "jpg": "molecules/images/sugar/isomaltose.jpg"
+      "jpg": "molecules/images/mol/isomaltose.jpg"
     },
     {
-      "id": "sugar/ara-l-open",
+      "id": "mol/ara-l-open",
       "name": "L-Arabinose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@H](O)[C@@H](O)[C@@H](O)CO",
       "formula": "C5H10O5",
       "molecular_weight": 150.13,
@@ -59810,7 +61682,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 2.1%, max angle diff 4.1%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/ara-l-open.sdf",
+      "file": "molecules/structures/mol/ara-l-open.sdf",
       "structure_atoms": 20,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59846,17 +61718,17 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/ara-l-open.mp4",
+      "video": "molecules/videos/mol/ara-l-open.mp4",
       "aka": [
         "ara-l-open"
       ],
-      "jpg": "molecules/images/sugar/ara-l-open.jpg"
+      "jpg": "molecules/images/mol/ara-l-open.jpg"
     },
     {
-      "id": "sugar/glc-l-open",
+      "id": "mol/glc-l-open",
       "name": "L-Glucose, open chain",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO",
       "formula": "C6H12O6",
       "molecular_weight": 180.16,
@@ -59882,7 +61754,7 @@
           "text": "angle C4-C5-C6  109.5  115.9  -5.5%  [calc]"
         }
       ],
-      "file": "molecules/structures/sugar/glc-l-open.sdf",
+      "file": "molecules/structures/mol/glc-l-open.sdf",
       "structure_atoms": 24,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59922,17 +61794,17 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/glc-l-open.mp4",
+      "video": "molecules/videos/mol/glc-l-open.mp4",
       "aka": [
         "glc-l-open"
       ],
-      "jpg": "molecules/images/sugar/glc-l-open.jpg"
+      "jpg": "molecules/images/mol/glc-l-open.jpg"
     },
     {
-      "id": "sugar/glyc-l",
+      "id": "mol/glyc-l",
       "name": "L-Glyceraldehyde",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "O=C[C@@H](O)CO",
       "formula": "C3H6O3",
       "molecular_weight": 90.08,
@@ -59945,7 +61817,7 @@
       "verdict": "OK",
       "eval_summary": "OK; max bond diff 1.7%, max angle diff 3.3%; no issues",
       "eval_issues": [],
-      "file": "molecules/structures/sugar/glyc-l.sdf",
+      "file": "molecules/structures/mol/glyc-l.sdf",
       "structure_atoms": 12,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -59973,19 +61845,19 @@
           "type": "C1"
         }
       ],
-      "video": "molecules/videos/sugar/glyc-l.mp4",
+      "video": "molecules/videos/mol/glyc-l.mp4",
       "aka": [
         "glyc-l"
       ],
       "phyp": "colorless syrup; the dimer is a solid; very soluble in water",
       "chmp": "the L enantiomer of glyceraldehyde, (S)-2,3-dihydroxypropanal; a reducing sugar",
-      "jpg": "molecules/images/sugar/glyc-l.jpg"
+      "jpg": "molecules/images/mol/glyc-l.jpg"
     },
     {
-      "id": "sugar/lactose",
+      "id": "mol/lactose",
       "name": "Lactose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@H](O)[C@H]1O",
       "formula": "C12H22O11",
       "molecular_weight": 342.3,
@@ -60018,7 +61890,7 @@
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5_1 O5_1 C1_1 C2_1 C3_1 C4_1]: max out-of-plane 0.276 A (ref 0.407); conformation sml chair, ref twist/half-chair; max ring-bond diff 1.9%"
         }
       ],
-      "file": "molecules/structures/sugar/lactose.sdf",
+      "file": "molecules/structures/mol/lactose.sdf",
       "structure_atoms": 45,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -60070,13 +61942,13 @@
         "HO4_1"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/lactose.mp4",
+      "video": "molecules/videos/mol/lactose.mp4",
       "aka": [
         "lactose"
       ],
       "phyp": "white crystalline solid; the alpha monohydrate melts near 202 \u00b0C; soluble in water",
       "chmp": "reducing disaccharide (galactose-beta-1,4-glucose); mutarotates; hydrolyzed by lactase",
-      "jpg": "molecules/images/sugar/lactose.jpg"
+      "jpg": "molecules/images/mol/lactose.jpg"
     },
     {
       "id": "sugar/sac-lactose",
@@ -60154,10 +62026,10 @@
       "jpg": "molecules/images/sugar/sac-lactose.jpg"
     },
     {
-      "id": "sugar/maltose",
+      "id": "mol/maltose",
       "name": "Maltose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C12H22O11",
       "molecular_weight": 342.3,
@@ -60198,7 +62070,7 @@
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C5_1 O5_1 C1_1 C2_1 C3_1 C4_1]: max out-of-plane 0.274 A (ref 0.408); conformation sml chair, ref twist/half-chair; max ring-bond diff 2.0%"
         }
       ],
-      "file": "molecules/structures/sugar/maltose.sdf",
+      "file": "molecules/structures/mol/maltose.sdf",
       "structure_atoms": 45,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -60250,13 +62122,13 @@
         "HO4_1"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/maltose.mp4",
+      "video": "molecules/videos/mol/maltose.mp4",
       "aka": [
         "maltose"
       ],
       "phyp": "white crystalline solid; the monohydrate melts near 160-165 \u00b0C; soluble in water",
       "chmp": "reducing disaccharide (glucose-alpha-1,4-glucose); hydrolyzed by maltase; the repeating link of starch",
-      "jpg": "molecules/images/sugar/maltose.jpg"
+      "jpg": "molecules/images/mol/maltose.jpg"
     },
     {
       "id": "sugar/sac-amylose",
@@ -60356,10 +62228,10 @@
       "jpg": "molecules/images/sugar/sac-amylose.jpg"
     },
     {
-      "id": "sugar/sucrose",
+      "id": "mol/sucrose",
       "name": "Sucrose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
       "formula": "C12H22O11",
       "molecular_weight": 342.3,
@@ -60388,7 +62260,7 @@
           "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C5_1 O5_1 C2_1 C3_1 C4_1]: max out-of-plane 0.228 A (ref 0.219); conformation sml twist, ref envelope; max ring-bond diff 2.1%"
         }
       ],
-      "file": "molecules/structures/sugar/sucrose.sdf",
+      "file": "molecules/structures/mol/sucrose.sdf",
       "structure_atoms": 45,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -60440,13 +62312,13 @@
         "HO4_1"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/sucrose.mp4",
+      "video": "molecules/videos/mol/sucrose.mp4",
       "aka": [
         "sucrose"
       ],
       "phyp": "white crystalline solid; mp 186 \u00b0C with decomposition; very soluble in water",
       "chmp": "nonreducing disaccharide (alpha-D-glucopyranosyl-beta-D-fructofuranoside); hydrolyzed by acid or invertase to glucose and fructose",
-      "jpg": "molecules/images/sugar/sucrose.jpg"
+      "jpg": "molecules/images/mol/sucrose.jpg"
     },
     {
       "id": "sugar/sac-sucrose",
@@ -60524,10 +62396,10 @@
       "jpg": "molecules/images/sugar/sac-sucrose.jpg"
     },
     {
-      "id": "sugar/trehalose",
+      "id": "mol/trehalose",
       "name": "Trehalose",
       "category": "Sugars",
-      "directory": "sugar",
+      "directory": "mol",
       "smiles": "OC[C@H]1O[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@@H]1O",
       "formula": "C12H22O11",
       "molecular_weight": 342.3,
@@ -60564,7 +62436,7 @@
           "text": "ring conformation differs from ref: 6-ring (non-aromatic) [C1_2 O5_2 C5_2 C4_2 C3_2 C2_2]: max out-of-plane 0.261 A (ref 0.413); conformation sml chair, ref twist/half-chair; max ring-bond diff 1.6%"
         }
       ],
-      "file": "molecules/structures/sugar/trehalose.sdf",
+      "file": "molecules/structures/mol/trehalose.sdf",
       "structure_atoms": 45,
       "fragment_count": 1,
       "properties": "rdkit",
@@ -60616,13 +62488,13 @@
         "HO4_1"
       ],
       "special_types": [],
-      "video": "molecules/videos/sugar/trehalose.mp4",
+      "video": "molecules/videos/mol/trehalose.mp4",
       "aka": [
         "trehalose"
       ],
       "phyp": "white crystalline solid; the dihydrate melts near 97 \u00b0C; soluble in water",
       "chmp": "nonreducing disaccharide (glucose-alpha,alpha-1,1-glucose); does not mutarotate; a stress protectant",
-      "jpg": "molecules/images/sugar/trehalose.jpg"
+      "jpg": "molecules/images/mol/trehalose.jpg"
     },
     {
       "id": "atp/ADP-cond",
