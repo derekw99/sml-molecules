@@ -123,11 +123,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 2,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 1.8%, max angle diff 5.4%; first issue: angle H23-N10-H24  110.0  104.3  +5.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 1.8%, max angle diff 5.4%; first issue: angle H12-N2-H13  110.0  104.3  +5.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H23-N10-H24  110.0  104.3  +5.4%  [calc]"
+          "text": "angle H12-N2-H13  110.0  104.3  +5.4%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-hyl.sdf",
@@ -136,38 +136,38 @@
       "properties": "rdkit",
       "atom_labels": [
         "N1",
+        "C1",
         "C2",
+        "H5",
+        "O1",
         "C3",
-        "H4",
-        "O5",
+        "C4",
+        "C5",
+        "H11",
+        "N2",
         "C6",
-        "C7",
-        "C8",
+        "O2",
+        "O3",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H6",
+        "H7",
+        "H8",
         "H9",
-        "N10",
-        "C11",
-        "O12",
-        "O13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24",
-        "H25"
+        "H10",
+        "H12",
+        "H13",
+        "H14"
       ],
       "special_types": [
         {
-          "label": "C11",
+          "label": "C6",
           "type": "C1"
         },
         {
-          "label": "O12",
+          "label": "O2",
           "type": "O1"
         }
       ],
@@ -1576,6 +1576,49 @@
       "phyp": "white crystalline solid, chloroform-like odor; mp 62 \u00b0C; bp 115 \u00b0C; soluble in water",
       "chmp": "cyclic trimer of formaldehyde (chair); depolymerizes with acid; monomer for polyoxymethylene",
       "jpg": "molecules/images/mol/Trioxane.jpg"
+    },
+    {
+      "id": "mol/trioxane",
+      "name": "1,3,5-Trioxane",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "O1COCOC1",
+      "formula": "C3H6O3",
+      "molecular_weight": 90.08,
+      "heavy_atoms": 6,
+      "atom_count": 12,
+      "ring_count": 1,
+      "ring_sizes": [
+        6
+      ],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 1.9%, max angle diff 2.2%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/trioxane.sdf",
+      "structure_atoms": 12,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "C2",
+        "O3",
+        "C3",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "special_types": [],
+      "video": "molecules/videos/mol/trioxane.mp4",
+      "phyp": "white crystalline solid, chloroform-like odor; mp 62 \u00b0C; bp 115 \u00b0C; soluble in water",
+      "chmp": "cyclic trimer of formaldehyde (chair); depolymerizes with acid; monomer for polyoxymethylene",
+      "jpg": "molecules/images/mol/trioxane.jpg"
     },
     {
       "id": "mol/1-3-cyclohexadiene",
@@ -3577,25 +3620,25 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
         "C2",
+        "C3",
         "H3",
         "C4",
-        "H5",
-        "O6",
-        "C7",
-        "O8",
-        "C9",
-        "O10",
-        "O11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19"
+        "H4",
+        "O4",
+        "C1",
+        "O1",
+        "C5",
+        "O5",
+        "O3",
+        "H22",
+        "H21",
+        "H1",
+        "HO1",
+        "H52",
+        "H51",
+        "HO5",
+        "HO3"
       ],
       "special_types": [],
       "video": "molecules/videos/mol/deoxyribose-5ring.mp4",
@@ -4621,23 +4664,23 @@
       "aromatic_rings": 2,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.7%, max angle diff 3.3%; first issue: conjugated/sp2 rotor twisted out of plane (ref planar): C3-N24 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C2-C3-N24-O26 sml -107 (skew), ref -4 (syn/eclipsed); min |dihedral| 73",
+      "eval_summary": "MINOR; max bond diff 4.7%, max angle diff 3.3%; first issue: conjugated/sp2 rotor twisted out of plane (ref planar): C3-N2 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C2-C3-N2-O8 sml -107 (skew), ref -4 (syn/eclipsed); min |dihedral| 73",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C3-N24 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C2-C3-N24-O26 sml -107 (skew), ref -4 (syn/eclipsed); min |dihedral| 73"
+          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C3-N2 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C2-C3-N2-O8 sml -107 (skew), ref -4 (syn/eclipsed); min |dihedral| 73"
         },
         {
           "level": "WARN",
-          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C6-S7 (barrier 17.2 kJ/mol, in sml freedom list): dihedral C1-C6-S7-S8 sml -143 (skew), ref -172 (anti); min |dihedral| 37"
+          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C6-S1 (barrier 17.2 kJ/mol, in sml freedom list): dihedral C1-C6-S1-S2 sml -143 (skew), ref -172 (anti); min |dihedral| 37"
         },
         {
           "level": "WARN",
-          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): S8-C9 (barrier 14.6 kJ/mol, in sml freedom list): dihedral S7-S8-C9-C10 sml -144 (skew), ref -169 (anti); min |dihedral| 37"
+          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): S2-C7 (barrier 14.6 kJ/mol, in sml freedom list): dihedral S1-S2-C7-C8 sml -144 (skew), ref -169 (anti); min |dihedral| 37"
         },
         {
           "level": "WARN",
-          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C12-N18 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C13-C12-N18-O19 sml 107 (skew), ref 175 (anti); min |dihedral| 73"
+          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C10-N1 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C11-C10-N1-O3 sml 107 (skew), ref 175 (anti); min |dihedral| 73"
         },
         {
           "level": "WARN",
@@ -4774,6 +4817,178 @@
       "phyp": "pale yellow crystalline powder; slightly soluble in water, soluble in buffer",
       "chmp": "aryl disulfide; reacts with thiols to release yellow TNB2- anion (412 nm); carboxylic acid and nitro groups",
       "jpg": "molecules/images/mol/DTNB.jpg"
+    },
+    {
+      "id": "mol/dtnb",
+      "name": "5,5'-Dithiobis(2-nitrobenzoic acid)",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "c1cc(c(cc1SSc2ccc(c(c2)C(=O)O)[N+](=O)[O-])C(=O)O)[N+](=O)[O-]",
+      "formula": "C14H8N2O8S2",
+      "molecular_weight": 396.36,
+      "heavy_atoms": 26,
+      "atom_count": 34,
+      "ring_count": 2,
+      "ring_sizes": [
+        6,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 4.7%, max angle diff 3.3%; first issue: conjugated/sp2 rotor twisted out of plane (ref planar): C3-N2 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C2-C3-N2-O8 sml -107 (skew), ref -4 (syn/eclipsed); min |dihedral| 73",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C3-N2 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C2-C3-N2-O8 sml -107 (skew), ref -4 (syn/eclipsed); min |dihedral| 73"
+        },
+        {
+          "level": "WARN",
+          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C6-S1 (barrier 17.2 kJ/mol, in sml freedom list): dihedral C1-C6-S1-S2 sml -143 (skew), ref -172 (anti); min |dihedral| 37"
+        },
+        {
+          "level": "WARN",
+          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): S2-C7 (barrier 14.6 kJ/mol, in sml freedom list): dihedral S1-S2-C7-C8 sml -144 (skew), ref -169 (anti); min |dihedral| 37"
+        },
+        {
+          "level": "WARN",
+          "text": "conjugated/sp2 rotor twisted out of plane (ref planar): C10-N1 (barrier 12.6 kJ/mol, in sml freedom list): dihedral C11-C10-N1-O3 sml 107 (skew), ref 175 (anti); min |dihedral| 73"
+        },
+        {
+          "level": "WARN",
+          "text": "large TotalP3 = 56.3 kJ/mol (strain or LJ overlap)"
+        }
+      ],
+      "file": "molecules/structures/mol/dtnb.sdf",
+      "structure_atoms": 34,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "S1",
+        "S2",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "O1",
+        "O2",
+        "N1",
+        "O3",
+        "O4",
+        "C14",
+        "O5",
+        "O6",
+        "N2",
+        "O7",
+        "O8",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "special_types": [
+        {
+          "label": "C1",
+          "type": "C4"
+        },
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "C3",
+          "type": "C4"
+        },
+        {
+          "label": "C4",
+          "type": "C4"
+        },
+        {
+          "label": "C5",
+          "type": "C4"
+        },
+        {
+          "label": "C6",
+          "type": "C4"
+        },
+        {
+          "label": "C7",
+          "type": "C4"
+        },
+        {
+          "label": "C8",
+          "type": "C4"
+        },
+        {
+          "label": "C9",
+          "type": "C4"
+        },
+        {
+          "label": "C10",
+          "type": "C4"
+        },
+        {
+          "label": "C11",
+          "type": "C4"
+        },
+        {
+          "label": "C12",
+          "type": "C4"
+        },
+        {
+          "label": "C13",
+          "type": "C1"
+        },
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "O3",
+          "type": "O1"
+        },
+        {
+          "label": "O4",
+          "type": "O3"
+        },
+        {
+          "label": "C14",
+          "type": "C1"
+        },
+        {
+          "label": "O5",
+          "type": "O1"
+        },
+        {
+          "label": "O7",
+          "type": "O1"
+        },
+        {
+          "label": "O8",
+          "type": "O3"
+        }
+      ],
+      "video": "molecules/videos/mol/dtnb.mp4",
+      "aka": [
+        "DTNB",
+        "Ellman's reagent"
+      ],
+      "phyp": "pale yellow crystalline powder; slightly soluble in water, soluble in buffer",
+      "chmp": "aryl disulfide; reacts with thiols to release yellow TNB2- anion (412 nm); carboxylic acid and nitro groups",
+      "jpg": "molecules/images/mol/dtnb.jpg"
     },
     {
       "id": "mol/5-methylcytosine",
@@ -5995,6 +6210,62 @@
       "jpg": "molecules/images/mol/Acrylonitrile.jpg"
     },
     {
+      "id": "mol/acrylonitrile",
+      "name": "Acrylonitrile",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "N#CC=C",
+      "formula": "C3H3N",
+      "molecular_weight": 53.06,
+      "heavy_atoms": 4,
+      "atom_count": 7,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 1.5%, max angle diff 2.7%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/acrylonitrile.sdf",
+      "structure_atoms": 7,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N1",
+        "C1",
+        "C2",
+        "C3",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "special_types": [
+        {
+          "label": "N1",
+          "type": "N2"
+        },
+        {
+          "label": "C1",
+          "type": "C2"
+        },
+        {
+          "label": "C2",
+          "type": "C1"
+        },
+        {
+          "label": "C3",
+          "type": "C1"
+        }
+      ],
+      "video": "molecules/videos/mol/acrylonitrile.mp4",
+      "aka": [
+        "Vinyl cyanide"
+      ],
+      "phyp": "colorless volatile liquid; mp -84 \u00b0C; bp 77 \u00b0C; moderately soluble in water",
+      "chmp": "alpha,beta-unsaturated nitrile; Michael acceptor; polymerizes (polyacrylonitrile, ABS, SAN)",
+      "jpg": "molecules/images/mol/acrylonitrile.jpg"
+    },
+    {
       "id": "mol/adamantane",
       "name": "Adamantane",
       "category": "CHOPNS",
@@ -6179,23 +6450,19 @@
       "aromatic_rings": 2,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.3%, max angle diff 9.4%; first issue: angle N4-C5-N6  121.2  128.3  -5.5%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.3%, max angle diff 9.4%; first issue: angle C2-N3-C4  119.0  112.7  +5.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle N4-C5-N6  121.2  128.3  -5.5%  [calc]"
+          "text": "angle C2-N3-C4  119.0  112.7  +5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-N6-C7  119.6  112.7  +6.1%  [calc]"
+          "text": "angle C4'-C3'-C2'  108.5  102.1  +6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H31-N23-H32  110.0  121.3  -9.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C10 O12 C13 C15 C18]: max out-of-plane 0.228 A (ref 0.203); conformation sml twist, ref envelope; max ring-bond diff 2.0%"
+          "text": "angle H61-N6-H62  110.0  121.3  -9.4%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/Adenosine.sdf",
@@ -6203,74 +6470,74 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
+        "N7",
+        "C5",
+        "C6",
         "N1",
         "C2",
-        "C3",
-        "N4",
-        "C5",
+        "N3",
+        "C4",
+        "N9",
+        "C8",
+        "C1'",
+        "H1'",
+        "O4'",
+        "C4'",
+        "H4'",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C2'",
+        "H2'",
+        "O2'",
+        "C5'",
+        "O5'",
         "N6",
-        "C7",
-        "N8",
-        "C9",
-        "C10",
-        "H11",
-        "O12",
-        "C13",
-        "H14",
-        "C15",
-        "H16",
-        "O17",
-        "C18",
-        "H19",
-        "O20",
-        "C21",
-        "O22",
-        "N23",
-        "H24",
-        "H25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32"
+        "H2",
+        "H8",
+        "HO3'",
+        "HO2'",
+        "H5''",
+        "H5'",
+        "HO5'",
+        "H61",
+        "H62"
       ],
       "special_types": [
+        {
+          "label": "N7",
+          "type": "N3"
+        },
+        {
+          "label": "C5",
+          "type": "C6"
+        },
+        {
+          "label": "C6",
+          "type": "C4"
+        },
         {
           "label": "N1",
           "type": "N3"
         },
         {
           "label": "C2",
-          "type": "C6"
-        },
-        {
-          "label": "C3",
           "type": "C4"
         },
         {
-          "label": "N4",
+          "label": "N3",
           "type": "N3"
         },
         {
-          "label": "C5",
-          "type": "C4"
-        },
-        {
-          "label": "N6",
-          "type": "N3"
-        },
-        {
-          "label": "C7",
+          "label": "C4",
           "type": "C6"
         },
         {
-          "label": "N8",
+          "label": "N9",
           "type": "N4"
         },
         {
-          "label": "C9",
+          "label": "C8",
           "type": "C4"
         }
       ],
@@ -6302,39 +6569,47 @@
       "aromatic_rings": 2,
       "chiral_centers": 5,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.7%, max angle diff 9.4%; first issue: angle H32-N1-H33  110.0  121.4  -9.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.9%, max angle diff 9.4%; first issue: angle H61-N6-H62  110.0  121.4  -9.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H32-N1-H33  110.0  121.4  -9.4%  [calc]"
+          "text": "angle H61-N6-H62  110.0  121.4  -9.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N3-C4-N5  121.2  128.7  -5.8%  [calc]"
+          "text": "angle N1-C2-N3  121.3  128.7  -5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-N5-C6  121.2  113.0  +7.3%  [calc]"
+          "text": "angle C2-N3-C4  121.1  113.0  +7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C16-O17-P18  118.7  127.3  -6.8%  [calc]"
+          "text": "angle N9-C1'-C2'  108.5  115.0  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O17-P18-O19  113.2  121.6  -6.9%  [calc]"
+          "text": "angle O4'-C1'-C2'  112.4  105.7  +6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O17-P18-O20  105.5  97.8  +7.9%  [calc]"
+          "text": "angle C5'-O5'-PA  118.6  127.3  -6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O21-P22-O25  105.4  100.1  +5.3%  [calc]"
+          "text": "angle O5'-PA-O1A  113.2  121.6  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C11 O13 C14 C26 C29]: max out-of-plane 0.228 A (ref 0.198); conformation sml twist, ref envelope; max ring-bond diff 2.1%"
+          "text": "angle O5'-PA-O2A  105.4  97.8  +7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3A-PB-O2B  105.4  100.1  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C4'-C3'-C2'  108.5  101.5  +6.9%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/ADP.sdf",
@@ -6342,50 +6617,58 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
+        "N6",
+        "C6",
         "N1",
         "C2",
         "N3",
         "C4",
-        "N5",
-        "C6",
-        "C7",
-        "N8",
-        "C9",
-        "N10",
-        "C11",
-        "H12",
-        "O13",
-        "C14",
-        "H15",
-        "C16",
-        "O17",
-        "P18",
-        "O19",
-        "O20",
-        "O21",
-        "P22",
-        "O23",
-        "O24",
-        "O25",
-        "C26",
-        "H27",
-        "O28",
-        "C29",
-        "H30",
-        "O31",
-        "H32",
-        "H33",
-        "H34",
-        "H35",
-        "H36",
-        "H37",
-        "H38",
-        "H39",
-        "H40",
-        "H41",
-        "H42"
+        "C5",
+        "N7",
+        "C8",
+        "N9",
+        "C1'",
+        "H1'",
+        "O4'",
+        "C4'",
+        "H4'",
+        "C5'",
+        "O5'",
+        "PA",
+        "O1A",
+        "O2A",
+        "O3A",
+        "PB",
+        "O1B",
+        "O2B",
+        "O3B",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C2'",
+        "H2'",
+        "O2'",
+        "H61",
+        "H62",
+        "H2",
+        "H8",
+        "H5''",
+        "H5'",
+        "HOA2",
+        "HOB2",
+        "HOB3",
+        "HO3'",
+        "HO2'"
       ],
       "special_types": [
+        {
+          "label": "C6",
+          "type": "C4"
+        },
+        {
+          "label": "N1",
+          "type": "N3"
+        },
         {
           "label": "C2",
           "type": "C4"
@@ -6396,46 +6679,38 @@
         },
         {
           "label": "C4",
-          "type": "C4"
-        },
-        {
-          "label": "N5",
-          "type": "N3"
-        },
-        {
-          "label": "C6",
           "type": "C6"
         },
         {
-          "label": "C7",
+          "label": "C5",
           "type": "C6"
         },
         {
-          "label": "N8",
+          "label": "N7",
           "type": "N3"
         },
         {
-          "label": "C9",
+          "label": "C8",
           "type": "C4"
         },
         {
-          "label": "N10",
+          "label": "N9",
           "type": "N4"
         },
         {
-          "label": "P18",
+          "label": "PA",
           "type": "P2"
         },
         {
-          "label": "O19",
+          "label": "O1A",
           "type": "O1"
         },
         {
-          "label": "P22",
+          "label": "PB",
           "type": "P2"
         },
         {
-          "label": "O23",
+          "label": "O1B",
           "type": "O1"
         }
       ],
@@ -6465,63 +6740,55 @@
       "aromatic_rings": 2,
       "chiral_centers": 5,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 9.3%; first issue: bond P2-O3  1.586  1.499  +5.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 8.2%; first issue: bond P-OP2  1.586  1.499  +5.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond P2-O3  1.586  1.499  +5.8%  [calc]"
+          "text": "bond P-OP2  1.586  1.499  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O1-P2-O3  113.3  123.4  -8.2%  [calc]"
+          "text": "angle OP1-P-OP2  113.3  123.4  -8.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O4-P2-O5  105.4  98.5  +7.1%  [calc]"
+          "text": "angle OP3-P-O5'  105.4  98.5  +7.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle P2-O4-H28  108.9  103.0  +5.8%  [calc]"
+          "text": "angle P-OP3-HOP3  108.9  103.0  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C6-C7-C25  110.2  116.1  -5.1%  [calc]"
+          "text": "angle C5'-C4'-C3'  109.5  116.1  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-N14-C15  111.2  104.7  +6.1%  [calc]"
+          "text": "angle C2-N3-C4  119.0  110.9  +7.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N17-C18-N19  121.2  128.6  -5.8%  [calc]"
+          "text": "angle C5-C4-N3  120.2  127.1  -5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C18-N19-C20  121.2  110.9  +9.3%  [calc]"
+          "text": "angle C6-N6-H61  118.0  111.9  +5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C15-C20-N19  119.7  127.1  -5.8%  [calc]"
+          "text": "angle H61-N6-H62  110.0  118.0  -6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C16-N21-H33  118.0  111.9  +5.5%  [calc]"
+          "text": "angle C2'-O2'-HO2'  108.9  103.5  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H33-N21-H34  110.0  118.0  -6.8%  [calc]"
+          "text": "angle C3'-O3'-HO3'  108.9  103.5  +5.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C22-O24-H35  108.9  103.5  +5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C25-O27-H36  108.9  103.5  +5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C7 O9 C10 C22 C25]: max out-of-plane 0.228 A (ref 0.248); conformation sml twist, ref envelope; max ring-bond diff 1.6%"
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4' O4' C1' C2' C3']: max out-of-plane 0.000 A (ref 0.248); conformation sml planar, ref envelope; max ring-bond diff 1.6%"
         }
       ],
       "file": "molecules/structures/mol/A.sdf",
@@ -6529,86 +6796,86 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "O1",
-        "P2",
-        "O3",
-        "O4",
-        "O5",
+        "OP1",
+        "P",
+        "OP2",
+        "OP3",
+        "O5'",
+        "C5'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C1'",
+        "H1'",
+        "N9",
+        "C8",
+        "N7",
+        "C5",
         "C6",
-        "C7",
+        "N1",
+        "C2",
+        "N3",
+        "C4",
+        "N6",
+        "C2'",
+        "H2'",
+        "O2'",
+        "C3'",
+        "H3'",
+        "O3'",
+        "HOP3",
+        "H5'",
+        "H5''",
         "H8",
-        "O9",
-        "C10",
-        "H11",
-        "N12",
-        "C13",
-        "N14",
-        "C15",
-        "C16",
-        "N17",
-        "C18",
-        "N19",
-        "C20",
-        "N21",
-        "C22",
-        "H23",
-        "O24",
-        "C25",
-        "H26",
-        "O27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33",
-        "H34",
-        "H35",
-        "H36"
+        "H2",
+        "H61",
+        "H62",
+        "HO2'",
+        "HO3'"
       ],
       "special_types": [
         {
-          "label": "O1",
+          "label": "OP1",
           "type": "O1"
         },
         {
-          "label": "P2",
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "N12",
+          "label": "N9",
           "type": "N4"
         },
         {
-          "label": "C13",
+          "label": "C8",
           "type": "C4"
         },
         {
-          "label": "N14",
+          "label": "N7",
           "type": "N3"
         },
         {
-          "label": "C15",
+          "label": "C5",
           "type": "C6"
         },
         {
-          "label": "C16",
+          "label": "C6",
           "type": "C4"
         },
         {
-          "label": "N17",
+          "label": "N1",
           "type": "N3"
         },
         {
-          "label": "C18",
+          "label": "C2",
           "type": "C4"
         },
         {
-          "label": "N19",
+          "label": "N3",
           "type": "N3"
         },
         {
-          "label": "C20",
+          "label": "C4",
           "type": "C6"
         }
       ],
@@ -6640,23 +6907,27 @@
       "aromatic_rings": 2,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.0%, max angle diff 9.2%; first issue: angle H28-N1-H29  110.0  121.1  -9.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.2%, max angle diff 9.2%; first issue: angle H61-N6-H62  110.0  121.1  -9.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H28-N1-H29  110.0  121.1  -9.2%  [calc]"
+          "text": "angle H61-N6-H62  110.0  121.1  -9.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N3-C4-N5  121.2  128.5  -5.7%  [calc]"
+          "text": "angle N1-C2-N3  121.3  128.5  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-N5-C6  121.2  113.0  +7.3%  [calc]"
+          "text": "angle C2-N3-C4  121.1  113.0  +7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C11 O13 C14 C22 C25]: max out-of-plane 0.228 A (ref 0.230); conformation sml twist, ref envelope; max ring-bond diff 2.1%"
+          "text": "angle O4'-C1'-C2'  112.4  104.6  +7.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C4'-C3'-C2'  108.6  102.2  +6.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/AMP-neutral.sdf",
@@ -6664,45 +6935,53 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
+        "N6",
+        "C6",
         "N1",
         "C2",
         "N3",
         "C4",
-        "N5",
-        "C6",
-        "C7",
-        "N8",
-        "C9",
-        "N10",
-        "C11",
-        "H12",
-        "O13",
-        "C14",
-        "H15",
-        "C16",
-        "O17",
-        "P18",
-        "O19",
-        "O20",
-        "O21",
-        "C22",
-        "H23",
-        "O24",
-        "C25",
-        "H26",
-        "O27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33",
-        "H34",
-        "H35",
-        "H36",
-        "H37"
+        "C5",
+        "N7",
+        "C8",
+        "N9",
+        "C1'",
+        "H1'",
+        "O4'",
+        "C4'",
+        "H4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP1",
+        "OP2",
+        "OP3",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C2'",
+        "H2'",
+        "O2'",
+        "H61",
+        "H62",
+        "H2",
+        "H8",
+        "H5''",
+        "H5'",
+        "HOP2",
+        "HOP3",
+        "HO3'",
+        "HO2'"
       ],
       "special_types": [
+        {
+          "label": "C6",
+          "type": "C4"
+        },
+        {
+          "label": "N1",
+          "type": "N3"
+        },
         {
           "label": "C2",
           "type": "C4"
@@ -6713,38 +6992,30 @@
         },
         {
           "label": "C4",
-          "type": "C4"
-        },
-        {
-          "label": "N5",
-          "type": "N3"
-        },
-        {
-          "label": "C6",
           "type": "C6"
         },
         {
-          "label": "C7",
+          "label": "C5",
           "type": "C6"
         },
         {
-          "label": "N8",
+          "label": "N7",
           "type": "N3"
         },
         {
-          "label": "C9",
+          "label": "C8",
           "type": "C4"
         },
         {
-          "label": "N10",
+          "label": "N9",
           "type": "N4"
         },
         {
-          "label": "P18",
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "O19",
+          "label": "OP1",
           "type": "O1"
         }
       ],
@@ -6774,35 +7045,43 @@
       "aromatic_rings": 2,
       "chiral_centers": 6,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.1%, max angle diff 9.4%; first issue: angle H36-N1-H37  110.0  121.4  -9.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 9.4%; first issue: angle H61-N6-H62  110.0  121.4  -9.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H36-N1-H37  110.0  121.4  -9.4%  [calc]"
+          "text": "angle H61-N6-H62  110.0  121.4  -9.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N3-C4-N5  121.2  128.3  -5.5%  [calc]"
+          "text": "angle N1-C2-N3  121.3  128.3  -5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-N5-C6  121.2  112.4  +7.8%  [calc]"
+          "text": "angle C2-N3-C4  121.1  112.4  +7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O17-P18-O20  105.5  98.4  +7.2%  [calc]"
+          "text": "angle N3-C4-C5  119.0  125.4  -5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle P22-O25-P26  126.2  119.5  +5.6%  [calc]"
+          "text": "angle O4'-C1'-C2'  112.4  106.7  +5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O27-P26-O28  113.3  120.2  -5.8%  [calc]"
+          "text": "angle O5'-PA-O2A  105.4  98.4  +7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C11 O13 C14 C30 C33]: max out-of-plane 0.228 A (ref 0.224); conformation sml twist, ref envelope; max ring-bond diff 2.4%"
+          "text": "angle PB-O3B-PG  126.2  119.5  +5.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1G-PG-O3G  113.2  120.2  -5.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C4'-C3'-C2'  108.5  103.3  +5.1%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/ATP.sdf",
@@ -7523,16 +7802,16 @@
         "C12",
         "C13",
         "C14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24"
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "H10"
       ],
       "special_types": [
         {
@@ -12038,6 +12317,143 @@
       "jpg": "molecules/images/mol/Chrysene.jpg"
     },
     {
+      "id": "mol/chrysene",
+      "name": "Chrysene",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "c1ccc2c(c1)ccc3c2ccc4c3cccc4",
+      "formula": "C18H12",
+      "molecular_weight": 228.29,
+      "heavy_atoms": 18,
+      "atom_count": 30,
+      "ring_count": 4,
+      "ring_sizes": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "aromatic_rings": 4,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 3.2%, max angle diff 2.6%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/chrysene.sdf",
+      "structure_atoms": 30,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "H10",
+        "H11",
+        "H12"
+      ],
+      "special_types": [
+        {
+          "label": "C1",
+          "type": "C4"
+        },
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "C3",
+          "type": "C4"
+        },
+        {
+          "label": "C4",
+          "type": "C6"
+        },
+        {
+          "label": "C5",
+          "type": "C6"
+        },
+        {
+          "label": "C6",
+          "type": "C4"
+        },
+        {
+          "label": "C7",
+          "type": "C4"
+        },
+        {
+          "label": "C8",
+          "type": "C4"
+        },
+        {
+          "label": "C9",
+          "type": "C6"
+        },
+        {
+          "label": "C10",
+          "type": "C6"
+        },
+        {
+          "label": "C11",
+          "type": "C4"
+        },
+        {
+          "label": "C12",
+          "type": "C4"
+        },
+        {
+          "label": "C13",
+          "type": "C6"
+        },
+        {
+          "label": "C14",
+          "type": "C6"
+        },
+        {
+          "label": "C15",
+          "type": "C4"
+        },
+        {
+          "label": "C16",
+          "type": "C4"
+        },
+        {
+          "label": "C17",
+          "type": "C4"
+        },
+        {
+          "label": "C18",
+          "type": "C4"
+        }
+      ],
+      "video": "molecules/videos/mol/chrysene.mp4",
+      "phyp": "colorless crystalline solid, fluorescent; mp 254 \u00b0C; bp 448 \u00b0C; insoluble in water",
+      "chmp": "4-ring PAH; electrophilic substitution; metabolized to diol epoxides",
+      "jpg": "molecules/images/mol/chrysene.jpg"
+    },
+    {
       "id": "mol/cinnamaldehyde",
       "name": "Cinnamaldehyde",
       "category": "CHOPNS",
@@ -13428,6 +13844,55 @@
       "jpg": "molecules/images/mol/cycloheptane.jpg"
     },
     {
+      "id": "mol/Cyclohexane",
+      "name": "Cyclohexane",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "C1CCCCC1",
+      "formula": "C6H12",
+      "molecular_weight": 84.16,
+      "heavy_atoms": 6,
+      "atom_count": 18,
+      "ring_count": 1,
+      "ring_sizes": [
+        6
+      ],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 0.5%, max angle diff 1.5%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/Cyclohexane.sdf",
+      "structure_atoms": 18,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "H10",
+        "H11",
+        "H12"
+      ],
+      "special_types": [],
+      "video": "molecules/videos/mol/Cyclohexane.mp4",
+      "phyp": "colorless liquid; mp 6.5 \u00b0C; bp 80.7 \u00b0C; density 0.78 g/cm3; insoluble in water",
+      "chmp": "strain-free chair conformation; chair flip barrier ~10.8 kcal/mol; unreactive alkane; oxidized to cyclohexanol/cyclohexanone (nylon)",
+      "jpg": "molecules/images/mol/Cyclohexane.jpg"
+    },
+    {
       "id": "mol/cyclohexane",
       "name": "Cyclohexane",
       "category": "CHOPNS",
@@ -13858,6 +14323,53 @@
       "jpg": "molecules/images/mol/cyclopentene.jpg"
     },
     {
+      "id": "mol/cyclopropane",
+      "name": "Cyclopropane",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "C1CC1",
+      "formula": "C3H6",
+      "molecular_weight": 42.08,
+      "heavy_atoms": 3,
+      "atom_count": 9,
+      "ring_count": 1,
+      "ring_sizes": [
+        3
+      ],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 1.5%, max angle diff 3.6%; first issue: .info reports: Error? ring#1 num_fixed=1 strains=0.7278",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": ".info reports: Error? ring#1 num_fixed=1 strains=0.7278"
+        }
+      ],
+      "file": "molecules/structures/mol/cyclopropane.sdf",
+      "structure_atoms": 9,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "C3",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "special_types": [],
+      "aka": [
+        "Trimethylene",
+        "Cyclopropane"
+      ],
+      "phyp": "colorless gas; bp -32.8 \u00b0C; mp -127.6 \u00b0C; slightly soluble in water",
+      "chmp": "strained three-membered ring (ring strain about 115 kJ/mol); ring opening by hydrogenolysis or acids; isomerizes to propene on heating"
+    },
+    {
       "id": "mol/Cystamine",
       "name": "Cystamine",
       "category": "CHOPNS",
@@ -13872,11 +14384,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 1.6%, max angle diff 5.3%; first issue: angle S2-C3-H9  109.5  104.0  +5.3%  [calc]",
+      "eval_summary": "MINOR; max bond diff 1.6%, max angle diff 5.3%; first issue: angle S2-C1-H1  109.5  104.0  +5.3%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle S2-C3-H9  109.5  104.0  +5.3%  [calc]"
+          "text": "angle S2-C1-H1  109.5  104.0  +5.3%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/Cystamine.sdf",
@@ -13910,6 +14422,60 @@
       "phyp": "free base is an oily liquid; usually handled as dihydrochloride salt (white solid, water soluble)",
       "chmp": "disulfide diamine; reduced to cysteamine; thiol-disulfide exchange; basic amines",
       "jpg": "molecules/images/mol/Cystamine.jpg"
+    },
+    {
+      "id": "mol/cystamine",
+      "name": "Cystamine",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "S(SCCN)CCN",
+      "formula": "C4H12N2S2",
+      "molecular_weight": 152.29,
+      "heavy_atoms": 8,
+      "atom_count": 20,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 1.6%, max angle diff 5.3%; first issue: angle S2-C1-H1  109.5  104.0  +5.3%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle S2-C1-H1  109.5  104.0  +5.3%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/cystamine.sdf",
+      "structure_atoms": 20,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "S1",
+        "S2",
+        "C1",
+        "C2",
+        "N1",
+        "C3",
+        "C4",
+        "N2",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "H10",
+        "H11",
+        "H12"
+      ],
+      "special_types": [],
+      "video": "molecules/videos/mol/cystamine.mp4",
+      "phyp": "free base is an oily liquid; usually handled as dihydrochloride salt (white solid, water soluble)",
+      "chmp": "disulfide diamine; reduced to cysteamine; thiol-disulfide exchange; basic amines",
+      "jpg": "molecules/images/mol/cystamine.jpg"
     },
     {
       "id": "mol/cystine",
@@ -14014,15 +14580,15 @@
       "aromatic_rings": 1,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 8.5%; first issue: angle H24-N8-H25  110.0  120.2  -8.5%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 8.5%; first issue: angle H41-N4-H42  110.0  120.2  -8.5%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H24-N8-H25  110.0  120.2  -8.5%  [calc]"
+          "text": "angle H41-N4-H42  110.0  120.2  -8.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C9 C11 C13 C15 O17]: max out-of-plane 0.228 A (ref 0.193); conformation sml twist, ref envelope; max ring-bond diff 2.2%"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C1' C2' C3' C4' O4']: max out-of-plane 0.228 A (ref 0.193); conformation sml twist, ref envelope; max ring-bond diff 2.2%"
         }
       ],
       "file": "molecules/structures/mol/cytidine.sdf",
@@ -14030,64 +14596,64 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
+        "C5",
+        "C6",
+        "N1",
         "C2",
+        "O2",
         "N3",
         "C4",
-        "O5",
-        "N6",
-        "C7",
-        "N8",
-        "C9",
-        "H10",
-        "C11",
-        "H12",
-        "C13",
-        "H14",
-        "C15",
-        "H16",
-        "O17",
-        "C18",
-        "O19",
-        "O20",
-        "O21",
-        "H22",
-        "H23",
-        "H24",
-        "H25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30"
+        "N4",
+        "C1'",
+        "H1'",
+        "C2'",
+        "H2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "O3'",
+        "O2'",
+        "H5",
+        "H6",
+        "H41",
+        "H42",
+        "H5''",
+        "H5'",
+        "HO5'",
+        "HO3'",
+        "HO2'"
       ],
       "special_types": [
         {
-          "label": "C1",
+          "label": "C5",
           "type": "C4"
         },
         {
-          "label": "C2",
+          "label": "C6",
           "type": "C4"
         },
         {
-          "label": "N3",
+          "label": "N1",
           "type": "N4"
         },
         {
-          "label": "C4",
+          "label": "C2",
           "type": "C5"
         },
         {
-          "label": "O5",
+          "label": "O2",
           "type": "O1"
         },
         {
-          "label": "N6",
+          "label": "N3",
           "type": "N3"
         },
         {
-          "label": "C7",
+          "label": "C4",
           "type": "C4"
         }
       ],
@@ -14118,47 +14684,51 @@
       "aromatic_rings": 1,
       "chiral_centers": 5,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.9%, max angle diff 8.8%; first issue: bond C1-C2  1.400  1.331  +5.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.9%, max angle diff 8.8%; first issue: bond C5-C6  1.400  1.331  +5.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C1-C2  1.400  1.331  +5.2%  [calc]"
+          "text": "bond C5-C6  1.400  1.331  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "bond P20-O22  1.586  1.498  +5.9%  [calc]"
+          "text": "bond P-OP2  1.586  1.498  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-N8-H29  118.0  110.7  +6.6%  [calc]"
+          "text": "angle C4-N4-H41  118.0  110.7  +6.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O19-P20-O21  113.3  107.0  +5.8%  [calc]"
+          "text": "angle H1'-C1'-O4'  112.3  106.9  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O19-P20-O23  105.4  99.4  +6.1%  [calc]"
+          "text": "angle O5'-P-OP1  113.2  107.0  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O21-P20-O22  113.3  122.6  -7.7%  [calc]"
+          "text": "angle O5'-P-OP3  105.4  99.4  +6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O21-P20-O23  113.3  104.1  +8.8%  [calc]"
+          "text": "angle OP1-P-OP2  113.2  122.6  -7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle P20-O23-H32  108.9  103.0  +5.7%  [calc]"
+          "text": "angle OP1-P-OP3  113.2  104.1  +8.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-O24-H33  108.9  103.4  +5.4%  [calc]"
+          "text": "angle P-OP3-HOP3  108.9  103.0  +5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C9 C11 C13 C15 O17]: max out-of-plane 0.228 A (ref 0.223); conformation sml twist, ref envelope; max ring-bond diff 1.8%"
+          "text": "angle C3'-O3'-HO3'  108.9  103.4  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C1' C2' C3' C4' O4']: max out-of-plane 0.228 A (ref 0.223); conformation sml twist, ref envelope; max ring-bond diff 1.8%"
         }
       ],
       "file": "molecules/structures/mol/C.sdf",
@@ -14166,76 +14736,76 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
+        "C5",
+        "C6",
+        "N1",
         "C2",
+        "O2",
         "N3",
         "C4",
-        "O5",
-        "N6",
-        "C7",
-        "N8",
-        "C9",
-        "H10",
-        "C11",
-        "H12",
-        "C13",
-        "H14",
-        "C15",
-        "H16",
-        "O17",
-        "C18",
-        "O19",
-        "P20",
-        "O21",
-        "O22",
-        "O23",
-        "O24",
-        "O25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33",
-        "H34"
+        "N4",
+        "C1'",
+        "H1'",
+        "C2'",
+        "H2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP1",
+        "OP2",
+        "OP3",
+        "O3'",
+        "O2'",
+        "H5",
+        "H6",
+        "H41",
+        "H42",
+        "H5''",
+        "H5'",
+        "HOP3",
+        "HO3'",
+        "HO2'"
       ],
       "special_types": [
         {
-          "label": "C1",
+          "label": "C5",
           "type": "C4"
         },
         {
-          "label": "C2",
+          "label": "C6",
           "type": "C4"
         },
         {
-          "label": "N3",
+          "label": "N1",
           "type": "N4"
         },
         {
-          "label": "C4",
+          "label": "C2",
           "type": "C5"
         },
         {
-          "label": "O5",
+          "label": "O2",
           "type": "O1"
         },
         {
-          "label": "N6",
+          "label": "N3",
           "type": "N3"
         },
         {
-          "label": "C7",
+          "label": "C4",
           "type": "C4"
         },
         {
-          "label": "P20",
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "O21",
+          "label": "OP1",
           "type": "O1"
         }
       ],
@@ -14569,11 +15139,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 4.2%; first issue: ring conformation differs from ref: 5-ring (non-aromatic) [C3 O5 C6 C8 C11]: max out-of-plane 0.228 A (ref 0.247); conformation sml twist, ref envelope; max ring-bond diff 1.7%",
+      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 4.2%; first issue: ring conformation differs from ref: 5-ring (non-aromatic) [C4 O4 C1 C2 C3]: max out-of-plane 0.228 A (ref 0.247); conformation sml twist, ref envelope; max ring-bond diff 1.7%",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C3 O5 C6 C8 C11]: max out-of-plane 0.228 A (ref 0.247); conformation sml twist, ref envelope; max ring-bond diff 1.7%"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4 O4 C1 C2 C3]: max out-of-plane 0.228 A (ref 0.247); conformation sml twist, ref envelope; max ring-bond diff 1.7%"
         }
       ],
       "file": "molecules/structures/mol/ribofuranose.sdf",
@@ -14581,26 +15151,26 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
+        "O5",
+        "C5",
+        "C4",
+        "H4",
+        "O4",
+        "C1",
         "O1",
         "C2",
+        "H2",
+        "O2",
         "C3",
-        "H4",
-        "O5",
-        "C6",
-        "O7",
-        "C8",
-        "H9",
-        "O10",
-        "C11",
-        "H12",
-        "O13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20"
+        "H3",
+        "O3",
+        "HO5",
+        "H51",
+        "H52",
+        "H1",
+        "HO1",
+        "HO2",
+        "HO3"
       ],
       "special_types": [],
       "video": "molecules/videos/mol/ribofuranose.mp4",
@@ -14822,19 +15392,15 @@
       "aromatic_rings": 2,
       "chiral_centers": 3,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.5%, max angle diff 9.4%; first issue: angle N4-C5-N6  121.2  128.3  -5.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.5%, max angle diff 9.4%; first issue: angle C2-N3-C4  119.0  113.1  +5.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle N4-C5-N6  121.2  128.3  -5.6%  [calc]"
+          "text": "angle C2-N3-C4  119.0  113.1  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-N6-C7  119.6  113.1  +5.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H30-N21-H31  110.0  121.4  -9.4%  [calc]"
+          "text": "angle H62-N6-H61  110.0  121.4  -9.4%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/deoxyadenosine.sdf",
@@ -14842,73 +15408,73 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
+        "N7",
+        "C5",
+        "C6",
         "N1",
         "C2",
-        "C3",
-        "N4",
-        "C5",
+        "N3",
+        "C4",
+        "N9",
+        "C8",
+        "C1'",
+        "H1'",
+        "O4'",
+        "C4'",
+        "H4'",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C2'",
+        "C5'",
+        "O5'",
         "N6",
-        "C7",
-        "N8",
-        "C9",
-        "C10",
-        "H11",
-        "O12",
-        "C13",
-        "H14",
-        "C15",
-        "H16",
-        "O17",
-        "C18",
-        "C19",
-        "O20",
-        "N21",
-        "H22",
-        "H23",
-        "H24",
-        "H25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31"
+        "H2",
+        "H8",
+        "HO3'",
+        "H2'",
+        "H2''",
+        "H5''",
+        "H5'",
+        "HO5'",
+        "H62",
+        "H61"
       ],
       "special_types": [
+        {
+          "label": "N7",
+          "type": "N3"
+        },
+        {
+          "label": "C5",
+          "type": "C6"
+        },
+        {
+          "label": "C6",
+          "type": "C4"
+        },
         {
           "label": "N1",
           "type": "N3"
         },
         {
           "label": "C2",
-          "type": "C6"
-        },
-        {
-          "label": "C3",
           "type": "C4"
         },
         {
-          "label": "N4",
+          "label": "N3",
           "type": "N3"
         },
         {
-          "label": "C5",
-          "type": "C4"
-        },
-        {
-          "label": "N6",
-          "type": "N3"
-        },
-        {
-          "label": "C7",
+          "label": "C4",
           "type": "C6"
         },
         {
-          "label": "N8",
+          "label": "N9",
           "type": "N4"
         },
         {
-          "label": "C9",
+          "label": "C8",
           "type": "C4"
         }
       ],
@@ -14940,51 +15506,51 @@
       "aromatic_rings": 2,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.7%, max angle diff 9.7%; first issue: bond P20-O22  1.586  1.500  +5.7%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.7%, max angle diff 7.7%; first issue: bond P-OP2  1.586  1.500  +5.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond P20-O22  1.586  1.500  +5.7%  [calc]"
+          "text": "bond P-OP2  1.586  1.500  +5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N2-C1-N6  121.3  128.5  -5.6%  [calc]"
+          "text": "angle C5-C4-N3  120.2  127.1  -5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-C5-N6  119.8  127.1  -5.7%  [calc]"
+          "text": "angle C2-N3-C4  119.0  110.9  +7.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-N6-C5  121.7  110.9  +9.7%  [calc]"
+          "text": "angle C4-N9-C1'  132.3  125.3  +5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O19-P20-O23  105.4  99.5  +6.0%  [calc]"
+          "text": "angle O5'-P-OP3  105.4  99.5  +6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O21-P20-O22  113.2  122.7  -7.7%  [calc]"
+          "text": "angle OP1-P-OP2  113.2  122.7  -7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle P20-O23-H32  108.9  101.6  +7.2%  [calc]"
+          "text": "angle P-OP3-HOP3  108.9  101.6  +7.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C13-O24-H33  108.9  102.8  +6.0%  [calc]"
+          "text": "angle C3'-O3'-HO3'  108.9  102.8  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-N25-H34  118.0  111.4  +5.9%  [calc]"
+          "text": "angle C6-N6-H62  118.0  111.4  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-N25-H35  118.0  112.3  +5.1%  [calc]"
+          "text": "angle C6-N6-H61  118.0  112.3  +5.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H34-N25-H35  110.0  117.8  -6.6%  [calc]"
+          "text": "angle H62-N6-H61  110.0  117.8  -6.6%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/dA.sdf",
@@ -14992,69 +15558,69 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "N2",
-        "C3",
-        "C4",
+        "C2",
+        "N1",
+        "C6",
         "C5",
-        "N6",
-        "N7",
-        "C8",
+        "C4",
+        "N3",
         "N9",
-        "C10",
-        "H11",
-        "C12",
-        "C13",
-        "H14",
-        "C15",
-        "H16",
-        "O17",
-        "C18",
-        "O19",
-        "P20",
-        "O21",
-        "O22",
-        "O23",
-        "O24",
-        "N25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33",
-        "H34",
-        "H35"
+        "C8",
+        "N7",
+        "C1'",
+        "H1'",
+        "C2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP1",
+        "OP2",
+        "OP3",
+        "O3'",
+        "N6",
+        "H2",
+        "H8",
+        "H2'",
+        "H2''",
+        "H5''",
+        "H5'",
+        "HOP3",
+        "HO3'",
+        "H62",
+        "H61"
       ],
       "special_types": [
         {
-          "label": "C1",
+          "label": "C2",
           "type": "C4"
         },
         {
-          "label": "N2",
+          "label": "N1",
           "type": "N3"
         },
         {
-          "label": "C3",
+          "label": "C6",
           "type": "C4"
-        },
-        {
-          "label": "C4",
-          "type": "C6"
         },
         {
           "label": "C5",
           "type": "C6"
         },
         {
-          "label": "N6",
+          "label": "C4",
+          "type": "C6"
+        },
+        {
+          "label": "N3",
           "type": "N3"
         },
         {
-          "label": "N7",
+          "label": "N9",
           "type": "N4"
         },
         {
@@ -15062,15 +15628,15 @@
           "type": "C4"
         },
         {
-          "label": "N9",
+          "label": "N7",
           "type": "N3"
         },
         {
-          "label": "P20",
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "O21",
+          "label": "OP1",
           "type": "O1"
         }
       ],
@@ -15100,11 +15666,11 @@
       "aromatic_rings": 1,
       "chiral_centers": 3,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.2%, max angle diff 8.6%; first issue: angle H22-N8-H23  110.0  120.3  -8.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.2%, max angle diff 8.6%; first issue: angle H41-N4-H42  110.0  120.3  -8.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H22-N8-H23  110.0  120.3  -8.6%  [calc]"
+          "text": "angle H41-N4-H42  110.0  120.3  -8.6%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/deoxycytidine.sdf",
@@ -15112,63 +15678,63 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
+        "C5",
+        "C6",
+        "N1",
         "C2",
+        "O2",
         "N3",
         "C4",
-        "O5",
-        "N6",
-        "C7",
-        "N8",
-        "C9",
-        "H10",
-        "C11",
-        "C12",
-        "H13",
-        "C14",
-        "H15",
-        "O16",
-        "C17",
-        "O18",
-        "O19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24",
-        "H25",
-        "H26",
-        "H27",
-        "H28",
-        "H29"
+        "N4",
+        "C1'",
+        "H1'",
+        "C2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "O3'",
+        "H5",
+        "H6",
+        "H41",
+        "H42",
+        "H2'",
+        "H2''",
+        "H5''",
+        "H5'",
+        "HO5'",
+        "HO3'"
       ],
       "special_types": [
         {
-          "label": "C1",
+          "label": "C5",
           "type": "C4"
         },
         {
-          "label": "C2",
+          "label": "C6",
           "type": "C4"
         },
         {
-          "label": "N3",
+          "label": "N1",
           "type": "N4"
         },
         {
-          "label": "C4",
+          "label": "C2",
           "type": "C5"
         },
         {
-          "label": "O5",
+          "label": "O2",
           "type": "O1"
         },
         {
-          "label": "N6",
+          "label": "N3",
           "type": "N3"
         },
         {
-          "label": "C7",
+          "label": "C4",
           "type": "C4"
         }
       ],
@@ -15199,43 +15765,47 @@
       "aromatic_rings": 1,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.5%, max angle diff 9.3%; first issue: bond C1-C2  1.400  1.330  +5.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.5%, max angle diff 9.3%; first issue: bond C5-C6  1.400  1.330  +5.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C1-C2  1.400  1.330  +5.2%  [calc]"
+          "text": "bond C5-C6  1.400  1.330  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "bond P19-O21  1.586  1.503  +5.5%  [calc]"
+          "text": "bond P-OP2  1.586  1.503  +5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C7-N8-H27  118.0  110.9  +6.4%  [calc]"
+          "text": "angle C4-N4-H41  118.0  110.9  +6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C12-C14-C17  109.9  116.2  -5.4%  [calc]"
+          "text": "angle H1'-C1'-O4'  112.8  107.2  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O18-P19-O22  105.4  98.5  +7.0%  [calc]"
+          "text": "angle C3'-C4'-C5'  110.0  116.2  -5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O20-P19-O21  113.2  123.3  -8.2%  [calc]"
+          "text": "angle O5'-P-OP3  105.4  98.5  +7.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O20-P19-O22  113.2  103.6  +9.3%  [calc]"
+          "text": "angle OP1-P-OP2  113.2  123.3  -8.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle P19-O22-H32  108.9  101.9  +6.8%  [calc]"
+          "text": "angle OP1-P-OP3  113.2  103.6  +9.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C12-O23-H33  108.9  103.6  +5.2%  [calc]"
+          "text": "angle P-OP3-HOP3  108.9  101.9  +6.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C3'-O3'-HO3'  108.9  103.6  +5.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/dC.sdf",
@@ -15243,75 +15813,75 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
+        "C5",
+        "C6",
+        "N1",
         "C2",
+        "O2",
         "N3",
         "C4",
-        "O5",
-        "N6",
-        "C7",
-        "N8",
-        "C9",
-        "H10",
-        "C11",
-        "C12",
-        "H13",
-        "C14",
-        "H15",
-        "O16",
-        "C17",
-        "O18",
-        "P19",
-        "O20",
-        "O21",
-        "O22",
-        "O23",
-        "H24",
-        "H25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33"
+        "N4",
+        "C1'",
+        "H1'",
+        "C2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP1",
+        "OP2",
+        "OP3",
+        "O3'",
+        "H5",
+        "H6",
+        "H41",
+        "H42",
+        "H2'",
+        "H2''",
+        "H5''",
+        "H5'",
+        "HOP3",
+        "HO3'"
       ],
       "special_types": [
         {
-          "label": "C1",
+          "label": "C5",
           "type": "C4"
         },
         {
-          "label": "C2",
+          "label": "C6",
           "type": "C4"
         },
         {
-          "label": "N3",
+          "label": "N1",
           "type": "N4"
         },
         {
-          "label": "C4",
+          "label": "C2",
           "type": "C5"
         },
         {
-          "label": "O5",
+          "label": "O2",
           "type": "O1"
         },
         {
-          "label": "N6",
+          "label": "N3",
           "type": "N3"
         },
         {
-          "label": "C7",
+          "label": "C4",
           "type": "C4"
         },
         {
-          "label": "P19",
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "O20",
+          "label": "OP1",
           "type": "O1"
         }
       ],
@@ -15342,31 +15912,11 @@
       "aromatic_rings": 2,
       "chiral_centers": 3,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.6%, max angle diff 7.2%; first issue: angle C3-C4-N17  116.1  123.4  -5.9%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.6%, max angle diff 5.9%; first issue: angle H22-N2-H21  110.0  116.8  -5.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C4-N17  116.1  123.4  -5.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle N5-C4-N17  136.0  129.2  +5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C4-N17-C19  122.9  114.6  +7.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C21-N20  120.5  112.7  +6.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C3-C21-O22  119.7  126.4  -5.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H31-N23-H32  110.0  116.8  -5.9%  [calc]"
+          "text": "angle H22-N2-H21  110.0  116.8  -5.9%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/deoxyguanosine.sdf",
@@ -15374,50 +15924,50 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "N2",
-        "C3",
-        "C4",
-        "N5",
-        "C6",
-        "H7",
         "C8",
-        "C9",
-        "H10",
-        "C11",
-        "H12",
-        "O13",
-        "C14",
-        "O15",
-        "O16",
-        "N17",
-        "H18",
-        "C19",
-        "N20",
-        "C21",
-        "O22",
-        "N23",
-        "H24",
-        "H25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32"
+        "N7",
+        "C5",
+        "C4",
+        "N9",
+        "C1'",
+        "H1'",
+        "C2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "O3'",
+        "N3",
+        "H3",
+        "C2",
+        "N1",
+        "C6",
+        "O6",
+        "N2",
+        "H8",
+        "H2'",
+        "H2''",
+        "H5''",
+        "H5'",
+        "HO5'",
+        "HO3'",
+        "H22",
+        "H21"
       ],
       "special_types": [
         {
-          "label": "C1",
+          "label": "C8",
           "type": "C4"
         },
         {
-          "label": "N2",
+          "label": "N7",
           "type": "N3"
         },
         {
-          "label": "C3",
+          "label": "C5",
           "type": "C6"
         },
         {
@@ -15425,27 +15975,27 @@
           "type": "C6"
         },
         {
-          "label": "N5",
+          "label": "N9",
           "type": "N4"
         },
         {
-          "label": "N17",
+          "label": "N3",
           "type": "N4"
         },
         {
-          "label": "C19",
+          "label": "C2",
           "type": "C4"
         },
         {
-          "label": "N20",
+          "label": "N1",
           "type": "N3"
         },
         {
-          "label": "C21",
+          "label": "C6",
           "type": "C5"
         },
         {
-          "label": "O22",
+          "label": "O6",
           "type": "O1"
         }
       ],
@@ -15477,43 +16027,39 @@
       "aromatic_rings": 2,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.2%, max angle diff 8.3%; first issue: bond P23-O24  1.586  1.507  +5.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.2%, max angle diff 7.5%; first issue: bond P-OP2  1.586  1.507  +5.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond P23-O24  1.586  1.507  +5.2%  [calc]"
+          "text": "bond P-OP2  1.586  1.507  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N1-H28  118.0  111.4  +5.9%  [calc]"
+          "text": "angle C2-N2-H22  118.0  111.4  +6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N3-C4  124.2  114.7  +8.3%  [calc]"
+          "text": "angle N3-C4-C5  120.2  127.8  -6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N3-C4-N5  134.7  126.5  +6.4%  [calc]"
+          "text": "angle C5-C6-N1  118.3  112.4  +5.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N3-C4-C8  117.2  127.8  -8.3%  [calc]"
+          "text": "angle N9-C1'-C2'  109.1  116.9  -6.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C9-N11  119.4  112.4  +6.2%  [calc]"
+          "text": "angle H1'-C1'-O4'  112.8  107.1  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N5-C13-C15  110.7  116.9  -5.3%  [calc]"
+          "text": "angle O5'-P-OP3  105.4  98.9  +6.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O22-P23-O25  105.4  98.9  +6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O24-P23-O26  113.2  122.4  -7.5%  [calc]"
+          "text": "angle OP2-P-OP1  113.2  122.4  -7.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/dG.sdf",
@@ -15521,42 +16067,42 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
+        "N2",
         "C2",
         "N3",
         "C4",
-        "N5",
-        "C6",
-        "N7",
+        "N9",
         "C8",
-        "C9",
-        "O10",
-        "N11",
-        "H12",
-        "C13",
-        "H14",
-        "C15",
-        "C16",
-        "H17",
-        "O18",
-        "C19",
-        "H20",
-        "C21",
-        "O22",
-        "P23",
-        "O24",
-        "O25",
-        "O26",
-        "O27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33",
-        "H34",
-        "H35",
-        "H36"
+        "N7",
+        "C5",
+        "C6",
+        "O6",
+        "N1",
+        "H1",
+        "C1'",
+        "H1'",
+        "C2'",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C4'",
+        "H4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP2",
+        "OP3",
+        "OP1",
+        "O4'",
+        "H22",
+        "H21",
+        "H8",
+        "H2'",
+        "H2''",
+        "HO3'",
+        "H5''",
+        "H5'",
+        "HOP3"
       ],
       "special_types": [
         {
@@ -15572,11 +16118,11 @@
           "type": "C6"
         },
         {
-          "label": "N5",
+          "label": "N9",
           "type": "N4"
         },
         {
-          "label": "C6",
+          "label": "C8",
           "type": "C4"
         },
         {
@@ -15584,27 +16130,27 @@
           "type": "N3"
         },
         {
-          "label": "C8",
+          "label": "C5",
           "type": "C6"
         },
         {
-          "label": "C9",
+          "label": "C6",
           "type": "C5"
         },
         {
-          "label": "O10",
+          "label": "O6",
           "type": "O1"
         },
         {
-          "label": "N11",
+          "label": "N1",
           "type": "N4"
         },
         {
-          "label": "P23",
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "O26",
+          "label": "OP1",
           "type": "O1"
         }
       ],
@@ -15634,23 +16180,23 @@
       "aromatic_rings": 1,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.7%, max angle diff 8.0%; first issue: bond P21-O23  1.586  1.487  +6.7%  [calc]",
+      "eval_summary": "MINOR; max bond diff 6.7%, max angle diff 8.0%; first issue: bond P-OP2  1.586  1.487  +6.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond P21-O23  1.586  1.487  +6.7%  [calc]"
+          "text": "bond P-OP2  1.586  1.487  +6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-N7-C9  120.1  127.5  -5.8%  [calc]"
+          "text": "angle C2-N3-C4  120.1  127.5  -5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C19-O20-P21  118.6  111.8  +6.1%  [calc]"
+          "text": "angle C5'-O5'-P  118.6  111.8  +6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O20-P21-O24  105.4  97.7  +8.0%  [calc]"
+          "text": "angle O5'-P-OP3  105.4  97.7  +8.0%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/dT.sdf",
@@ -15658,81 +16204,81 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "N4",
+        "C7",
         "C5",
-        "O6",
-        "N7",
-        "H8",
-        "C9",
-        "O10",
-        "C11",
-        "H12",
-        "C13",
-        "C14",
-        "H15",
-        "C16",
-        "H17",
-        "O18",
-        "C19",
-        "O20",
-        "P21",
-        "O22",
-        "O23",
-        "O24",
-        "O25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33",
-        "H34",
-        "H35"
+        "C6",
+        "N1",
+        "C2",
+        "O2",
+        "N3",
+        "H3",
+        "C4",
+        "O4",
+        "C1'",
+        "H1'",
+        "C2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP1",
+        "OP2",
+        "OP3",
+        "O3'",
+        "H71",
+        "H72",
+        "H73",
+        "H6",
+        "H2'",
+        "H2''",
+        "H5''",
+        "H5'",
+        "HOP3",
+        "HO3'"
       ],
       "special_types": [
         {
-          "label": "C2",
-          "type": "C4"
-        },
-        {
-          "label": "C3",
-          "type": "C4"
-        },
-        {
-          "label": "N4",
-          "type": "N4"
-        },
-        {
           "label": "C5",
-          "type": "C5"
+          "type": "C4"
         },
         {
-          "label": "O6",
-          "type": "O1"
+          "label": "C6",
+          "type": "C4"
         },
         {
-          "label": "N7",
+          "label": "N1",
           "type": "N4"
         },
         {
-          "label": "C9",
+          "label": "C2",
           "type": "C5"
         },
         {
-          "label": "O10",
+          "label": "O2",
           "type": "O1"
         },
         {
-          "label": "P21",
+          "label": "N3",
+          "type": "N4"
+        },
+        {
+          "label": "C4",
+          "type": "C5"
+        },
+        {
+          "label": "O4",
+          "type": "O1"
+        },
+        {
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "O22",
+          "label": "OP1",
           "type": "O1"
         }
       ],
@@ -16082,6 +16628,113 @@
       "jpg": "molecules/images/mol/Dibenzothiophene.jpg"
     },
     {
+      "id": "mol/dibenzothiophene",
+      "name": "Dibenzothiophene",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "c1ccc2c(c1)c3ccccc3s2",
+      "formula": "C12H8S",
+      "molecular_weight": 184.26,
+      "heavy_atoms": 13,
+      "atom_count": 21,
+      "ring_count": 3,
+      "ring_sizes": [
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 3,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 3.0%, max angle diff 2.4%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/dibenzothiophene.sdf",
+      "structure_atoms": 21,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "S1",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "special_types": [
+        {
+          "label": "C1",
+          "type": "C4"
+        },
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "C3",
+          "type": "C4"
+        },
+        {
+          "label": "C4",
+          "type": "C6"
+        },
+        {
+          "label": "C5",
+          "type": "C6"
+        },
+        {
+          "label": "C6",
+          "type": "C4"
+        },
+        {
+          "label": "C7",
+          "type": "C6"
+        },
+        {
+          "label": "C8",
+          "type": "C4"
+        },
+        {
+          "label": "C9",
+          "type": "C4"
+        },
+        {
+          "label": "C10",
+          "type": "C4"
+        },
+        {
+          "label": "C11",
+          "type": "C4"
+        },
+        {
+          "label": "C12",
+          "type": "C6"
+        },
+        {
+          "label": "S1",
+          "type": "S2"
+        }
+      ],
+      "video": "molecules/videos/mol/dibenzothiophene.mp4",
+      "phyp": "colorless crystalline solid; mp 99 \u00b0C; bp 332 \u00b0C; insoluble in water",
+      "chmp": "aromatic S-heterocycle; resistant to hydrodesulfurization; oxidized to sulfoxide/sulfone",
+      "jpg": "molecules/images/mol/dibenzothiophene.jpg"
+    },
+    {
       "id": "mol/Dichloromethane",
       "name": "Dichloromethane",
       "category": "CHOPNS",
@@ -16118,6 +16771,44 @@
       "phyp": "colorless volatile liquid, sweet odor; bp 39.6 \u00b0C; mp -96.7 \u00b0C; density 1.33 g/cm3",
       "chmp": "non-flammable polar solvent; slow SN2; stable but decomposes to phosgene/HCl when strongly heated",
       "jpg": "molecules/images/mol/Dichloromethane.jpg"
+    },
+    {
+      "id": "mol/dichloromethane",
+      "name": "Dichloromethane",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "ClCCl",
+      "formula": "CH2Cl2",
+      "molecular_weight": 84.93,
+      "heavy_atoms": 3,
+      "atom_count": 5,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 0.4%, max angle diff 2.3%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/dichloromethane.sdf",
+      "structure_atoms": 5,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "Cl1",
+        "C1",
+        "Cl2",
+        "H1",
+        "H2"
+      ],
+      "special_types": [],
+      "video": "molecules/videos/mol/dichloromethane.mp4",
+      "aka": [
+        "Methylene chloride",
+        "DCM"
+      ],
+      "phyp": "colorless volatile liquid, sweet odor; bp 39.6 \u00b0C; mp -96.7 \u00b0C; density 1.33 g/cm3",
+      "chmp": "non-flammable polar solvent; slow SN2; stable but decomposes to phosgene/HCl when strongly heated",
+      "jpg": "molecules/images/mol/dichloromethane.jpg"
     },
     {
       "id": "mol/diethyl_ether",
@@ -17379,6 +18070,44 @@
       "jpg": "molecules/images/mol/Diphosphane.jpg"
     },
     {
+      "id": "mol/diphosphane",
+      "name": "Diphosphane",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "PP",
+      "formula": "H4P2",
+      "molecular_weight": 65.98,
+      "heavy_atoms": 2,
+      "atom_count": 6,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.9%, max angle diff 0.5%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/diphosphane.sdf",
+      "structure_atoms": 6,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "P1",
+        "P2",
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "special_types": [],
+      "video": "molecules/videos/mol/diphosphane.mp4",
+      "aka": [
+        "Diphosphine"
+      ],
+      "phyp": "colorless liquid; mp -99 \u00b0C; bp 63.5 \u00b0C; spontaneously flammable in air",
+      "chmp": "P-P single bond, gauche structure; decomposes to PH3 and higher phosphanes; strong reducing agent",
+      "jpg": "molecules/images/mol/diphosphane.jpg"
+    },
+    {
       "id": "mol/S2",
       "name": "Disulfur",
       "category": "CHOPNS",
@@ -18234,6 +18963,60 @@
       "phyp": "colorless viscous sweet liquid; mp -12.9 \u00b0C; bp 197 \u00b0C; miscible with water",
       "chmp": "vicinal diol; gauche O-C-C-O preferred (intramolecular H-bond); monomer of PET polyester",
       "jpg": "molecules/images/mol/ethylene_glycol.jpg"
+    },
+    {
+      "id": "mol/ethylene_oxide",
+      "name": "Ethylene oxide",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "C1CO1",
+      "formula": "C2H4O",
+      "molecular_weight": 44.05,
+      "heavy_atoms": 3,
+      "atom_count": 7,
+      "ring_count": 1,
+      "ring_sizes": [
+        3
+      ],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.9%, max angle diff 5.2%; first issue: angle H1-C1-H2  109.5  115.4  -5.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle H1-C1-H2  109.5  115.4  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H3-C2-H4  109.5  115.4  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": ".info reports: Error? ring#1 num_fixed=1 strains=0.7494"
+        }
+      ],
+      "file": "molecules/structures/mol/ethylene_oxide.sdf",
+      "structure_atoms": 7,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "O1",
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "special_types": [],
+      "aka": [
+        "Oxirane",
+        "Epoxyethane",
+        "EO"
+      ],
+      "phyp": "colorless gas; bp 10.4 \u00b0C; mp -112 \u00b0C; miscible with water",
+      "chmp": "strained three-membered cyclic ether; ring opening by water, alcohols, amines and acids; isomerizes to acetaldehyde"
     },
     {
       "id": "mol/c2h2",
@@ -19726,24 +20509,24 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "C3",
-        "O4",
-        "O5",
-        "H6",
-        "H7",
-        "H8",
-        "H9",
-        "H10"
+        "N",
+        "CA",
+        "C",
+        "O",
+        "OXT",
+        "H",
+        "H2",
+        "HA3",
+        "HA2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C3",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O4",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -20393,27 +21176,35 @@
       "aromatic_rings": 2,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 9.5%; first issue: angle C3-C4-O5  120.1  131.9  -9.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 8.4%; first issue: angle C5-C6-O6  120.8  131.9  -8.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C3-C4-O5  120.1  131.9  -9.0%  [calc]"
+          "text": "angle C5-C6-O6  120.8  131.9  -8.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-C4-N6  119.9  109.5  +9.5%  [calc]"
+          "text": "angle C5-C6-N1  118.3  109.5  +8.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-N9-C10  119.8  113.6  +5.5%  [calc]"
+          "text": "angle C6-N1-H1  120.8  114.1  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H32-N25-H33  110.0  117.3  -6.3%  [calc]"
+          "text": "angle C6-N1-C2  118.4  126.7  -6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C12 C14 C16 C18 O20]: max out-of-plane 0.228 A (ref 0.195); conformation sml twist, ref envelope; max ring-bond diff 2.4%"
+          "text": "angle C5-C4-N3  120.2  127.3  -5.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H22-N2-H21  110.0  117.3  -6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C1' C2' C3' C4' O4']: max out-of-plane 0.228 A (ref 0.195); conformation sml twist, ref envelope; max ring-bond diff 2.4%"
         }
       ],
       "file": "molecules/structures/mol/guanosine.sdf",
@@ -20421,79 +21212,79 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "N2",
-        "C3",
-        "C4",
-        "O5",
-        "N6",
-        "H7",
         "C8",
+        "N7",
+        "C5",
+        "C6",
+        "O6",
+        "N1",
+        "H1",
+        "C2",
+        "N3",
+        "C4",
         "N9",
-        "C10",
-        "N11",
-        "C12",
-        "H13",
-        "C14",
-        "H15",
-        "C16",
-        "H17",
-        "C18",
-        "H19",
-        "O20",
-        "C21",
-        "O22",
-        "O23",
-        "O24",
-        "N25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33"
+        "C1'",
+        "H1'",
+        "C2'",
+        "H2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "O3'",
+        "O2'",
+        "N2",
+        "H8",
+        "H5''",
+        "H5'",
+        "HO5'",
+        "HO3'",
+        "HO2'",
+        "H22",
+        "H21"
       ],
       "special_types": [
-        {
-          "label": "C1",
-          "type": "C4"
-        },
-        {
-          "label": "N2",
-          "type": "N3"
-        },
-        {
-          "label": "C3",
-          "type": "C6"
-        },
-        {
-          "label": "C4",
-          "type": "C5"
-        },
-        {
-          "label": "O5",
-          "type": "O1"
-        },
-        {
-          "label": "N6",
-          "type": "N4"
-        },
         {
           "label": "C8",
           "type": "C4"
         },
         {
-          "label": "N9",
+          "label": "N7",
           "type": "N3"
         },
         {
-          "label": "C10",
+          "label": "C5",
           "type": "C6"
         },
         {
-          "label": "N11",
+          "label": "C6",
+          "type": "C5"
+        },
+        {
+          "label": "O6",
+          "type": "O1"
+        },
+        {
+          "label": "N1",
+          "type": "N4"
+        },
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "N3",
+          "type": "N3"
+        },
+        {
+          "label": "C4",
+          "type": "C6"
+        },
+        {
+          "label": "N9",
           "type": "N4"
         }
       ],
@@ -20525,51 +21316,43 @@
       "aromatic_rings": 2,
       "chiral_centers": 5,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 9.6%; first issue: bond P20-O21  1.586  1.499  +5.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 8.1%; first issue: bond P-OP2  1.586  1.499  +5.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond P20-O21  1.586  1.499  +5.8%  [calc]"
+          "text": "bond P-OP2  1.586  1.499  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N1-H31  118.0  110.5  +6.8%  [calc]"
+          "text": "angle C2-N2-H22  118.0  110.5  +6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N3-C4  124.2  113.3  +9.6%  [calc]"
+          "text": "angle C2-N3-C4  120.5  113.3  +6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N3-C4-N5  134.7  126.5  +6.5%  [calc]"
+          "text": "angle N3-C4-C5  120.3  128.3  -6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N3-C4-C8  117.2  128.3  -8.7%  [calc]"
+          "text": "angle O5'-P-OP3  105.4  99.0  +6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C8-C9-N11  119.4  112.2  +6.4%  [calc]"
+          "text": "angle OP2-P-OP1  113.2  123.2  -8.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O19-P20-O22  105.4  99.0  +6.5%  [calc]"
+          "text": "angle P-OP3-HOP3  108.9  102.9  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O21-P20-O23  113.2  123.2  -8.1%  [calc]"
+          "text": "angle C4'-C3'-C2'  108.5  101.7  +6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle P20-O22-H35  108.9  102.9  +5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle C27-O29-H37  108.9  103.3  +5.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C13 O15 C16 C24 C27]: max out-of-plane 0.228 A (ref 0.232); conformation sml twist, ref envelope; max ring-bond diff 1.6%"
+          "text": "angle C2'-O2'-HO2'  108.9  103.3  +5.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/G.sdf",
@@ -20577,43 +21360,43 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
+        "N2",
         "C2",
         "N3",
         "C4",
-        "N5",
-        "C6",
-        "N7",
+        "N9",
         "C8",
-        "C9",
-        "O10",
-        "N11",
-        "H12",
-        "C13",
-        "H14",
-        "O15",
-        "C16",
-        "H17",
-        "C18",
-        "O19",
-        "P20",
-        "O21",
-        "O22",
-        "O23",
-        "C24",
-        "H25",
-        "O26",
-        "C27",
-        "H28",
-        "O29",
-        "H30",
-        "H31",
-        "H32",
-        "H33",
-        "H34",
-        "H35",
-        "H36",
-        "H37"
+        "N7",
+        "C5",
+        "C6",
+        "O6",
+        "N1",
+        "H1",
+        "C1'",
+        "H1'",
+        "O4'",
+        "C4'",
+        "H4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP2",
+        "OP3",
+        "OP1",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C2'",
+        "H2'",
+        "O2'",
+        "H22",
+        "H21",
+        "H8",
+        "H5''",
+        "H5'",
+        "HOP3",
+        "HO3'",
+        "HO2'"
       ],
       "special_types": [
         {
@@ -20629,11 +21412,11 @@
           "type": "C6"
         },
         {
-          "label": "N5",
+          "label": "N9",
           "type": "N4"
         },
         {
-          "label": "C6",
+          "label": "C8",
           "type": "C4"
         },
         {
@@ -20641,27 +21424,27 @@
           "type": "N3"
         },
         {
-          "label": "C8",
+          "label": "C5",
           "type": "C6"
         },
         {
-          "label": "C9",
+          "label": "C6",
           "type": "C5"
         },
         {
-          "label": "O10",
+          "label": "O6",
           "type": "O1"
         },
         {
-          "label": "N11",
+          "label": "N1",
           "type": "N4"
         },
         {
-          "label": "P20",
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "O23",
+          "label": "OP1",
           "type": "O1"
         }
       ],
@@ -22740,11 +23523,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 0.9%, max angle diff 5.0%; first issue: angle C4-C2-N7  109.5  115.2  -5.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 0.9%, max angle diff 5.0%; first issue: angle C-CA-N  109.5  115.2  -5.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C4-C2-N7  109.5  115.2  -5.0%  [calc]"
+          "text": "angle C-CA-N  109.5  115.2  -5.0%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-ala.sdf",
@@ -22752,27 +23535,27 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "H3",
-        "C4",
-        "O5",
-        "O6",
-        "N7",
-        "H8",
-        "H9",
-        "H10",
-        "H11",
-        "H12",
-        "H13"
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "HB1",
+        "HB2",
+        "HB3",
+        "HXT",
+        "H",
+        "H2"
       ],
       "special_types": [
         {
-          "label": "C4",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O5",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -22800,23 +23583,23 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 9.3%, max angle diff 9.2%; first issue: bond C4-O6  1.347  1.232  +9.3%  [calc]",
+      "eval_summary": "MINOR; max bond diff 9.3%, max angle diff 9.2%; first issue: bond C-OXT  1.347  1.232  +9.3%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C4-O6  1.347  1.232  +9.3%  [calc]"
+          "text": "bond C-OXT  1.347  1.232  +9.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "bond N7-H10  1.007  1.072  -6.1%  [calc]"
+          "text": "bond N-H3  1.007  1.072  -6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C4-O5  123.6  113.3  +9.1%  [calc]"
+          "text": "angle CA-C-O  123.6  113.3  +9.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N7-H10  109.0  99.8  +9.2%  [calc]"
+          "text": "angle CA-N-H3  109.0  99.8  +9.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-ala-zw.sdf",
@@ -22824,27 +23607,27 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "H1",
+        "H2",
         "H3",
-        "C4",
-        "O5",
-        "O6",
-        "N7",
-        "H8",
-        "H9",
-        "H10",
-        "H11",
-        "H12",
-        "H13"
+        "HB1",
+        "HB2",
+        "HB3"
       ],
       "special_types": [
         {
-          "label": "C4",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O5",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -22872,27 +23655,27 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 7.0%; first issue: angle C1-C2-C3  109.5  115.3  -5.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 7.0%; first issue: angle CG-CB-CA  109.5  115.3  -5.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C1-C2-C3  109.5  115.3  -5.0%  [calc]"
+          "text": "angle CG-CB-CA  109.5  115.3  -5.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C9-N10-H23  120.0  114.1  +5.2%  [calc]"
+          "text": "angle CD-NE-HE  120.0  114.1  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N10-C11-N12  120.9  128.4  -5.8%  [calc]"
+          "text": "angle NE-CZ-NH1  120.9  128.4  -5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C11-N13-H25  120.0  112.1  +7.0%  [calc]"
+          "text": "angle CZ-NH2-HH22  120.0  112.1  +7.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H25-N13-H26  120.0  114.1  +5.2%  [calc]"
+          "text": "angle HH22-NH2-HH21  120.0  114.1  +5.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-arg.sdf",
@@ -22900,56 +23683,56 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "H4",
-        "C5",
-        "O6",
-        "O7",
-        "N8",
-        "C9",
-        "N10",
-        "C11",
-        "N12",
-        "N13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24",
-        "H25",
-        "H26"
+        "CG",
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "CD",
+        "NE",
+        "CZ",
+        "NH1",
+        "NH2",
+        "HG3",
+        "HG2",
+        "HB2",
+        "HB3",
+        "HXT",
+        "H",
+        "H2",
+        "HD3",
+        "HD2",
+        "HE",
+        "HH1",
+        "HH22",
+        "HH21"
       ],
       "special_types": [
         {
-          "label": "C5",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O6",
+          "label": "O",
           "type": "O1"
         },
         {
-          "label": "N10",
+          "label": "NE",
           "type": "N6"
         },
         {
-          "label": "C11",
+          "label": "CZ",
           "type": "C1"
         },
         {
-          "label": "N12",
+          "label": "NH1",
           "type": "N1"
         },
         {
-          "label": "N13",
+          "label": "NH2",
           "type": "N6"
         }
       ],
@@ -23089,57 +23872,57 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "H4",
-        "C5",
-        "O6",
-        "O7",
-        "N8",
-        "C9",
-        "N10",
-        "C11",
-        "N12",
-        "H13",
-        "H14",
-        "N15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24",
-        "H25",
-        "H26",
-        "H27"
+        "CG",
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "CD",
+        "NE",
+        "CZ",
+        "NH1",
+        "HH12",
+        "HH11",
+        "NH2",
+        "HG3",
+        "HG2",
+        "HB2",
+        "HB3",
+        "HXT",
+        "H",
+        "H2",
+        "HD3",
+        "HD2",
+        "HE",
+        "HH22",
+        "HH21"
       ],
       "special_types": [
         {
-          "label": "C5",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O6",
+          "label": "O",
           "type": "O1"
         },
         {
-          "label": "N10",
+          "label": "NE",
           "type": "N6"
         },
         {
-          "label": "C11",
+          "label": "CZ",
           "type": "C1"
         },
         {
-          "label": "N12",
+          "label": "NH1",
           "type": "N6"
         },
         {
-          "label": "N15",
+          "label": "NH2",
           "type": "N6"
         }
       ],
@@ -23175,43 +23958,43 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "O1",
-        "C2",
-        "N3",
-        "C4",
-        "C5",
-        "H6",
-        "N7",
-        "C8",
-        "O9",
-        "O10",
-        "H11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17"
+        "OD1",
+        "CG",
+        "ND2",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HD22",
+        "HD21",
+        "HB2",
+        "HB3",
+        "H",
+        "H2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "O1",
+          "label": "OD1",
           "type": "O1"
         },
         {
-          "label": "C2",
+          "label": "CG",
           "type": "C1"
         },
         {
-          "label": "N3",
+          "label": "ND2",
           "type": "N6"
         },
         {
-          "label": "C8",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O9",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -23239,23 +24022,23 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.9%, max angle diff 7.0%; first issue: bond C11-O13  1.347  1.272  +5.9%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.9%, max angle diff 7.0%; first issue: bond C-OXT  1.347  1.272  +5.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C11-O13  1.347  1.272  +5.9%  [calc]"
+          "text": "bond C-OXT  1.347  1.272  +5.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-N7-H9  110.0  103.3  +6.5%  [calc]"
+          "text": "angle CA-N-H2  110.0  103.3  +6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C11-O12  123.6  117.0  +5.6%  [calc]"
+          "text": "angle CA-C-O  123.6  117.0  +5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O12-C11-O13  123.6  132.8  -7.0%  [calc]"
+          "text": "angle O-C-OXT  123.6  132.8  -7.0%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-asn-zw.sdf",
@@ -23263,43 +24046,43 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "O1",
-        "C2",
-        "N3",
-        "C4",
-        "C5",
-        "H6",
-        "N7",
-        "H8",
-        "H9",
-        "H10",
-        "C11",
-        "O12",
-        "O13",
-        "H14",
-        "H15",
-        "H16",
-        "H17"
+        "OD1",
+        "CG",
+        "ND2",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "H1",
+        "H2",
+        "H3",
+        "C",
+        "O",
+        "OXT",
+        "HD22",
+        "HD21",
+        "HB2",
+        "HB3"
       ],
       "special_types": [
         {
-          "label": "O1",
+          "label": "OD1",
           "type": "O1"
         },
         {
-          "label": "C2",
+          "label": "CG",
           "type": "C1"
         },
         {
-          "label": "N3",
+          "label": "ND2",
           "type": "N6"
         },
         {
-          "label": "C11",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O12",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -23327,19 +24110,19 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.1%, max angle diff 7.3%; first issue: bond C8-O10  1.347  1.258  +7.1%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.1%, max angle diff 7.3%; first issue: bond CG-OD2  1.347  1.258  +7.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C8-O10  1.347  1.258  +7.1%  [calc]"
+          "text": "bond CG-OD2  1.347  1.258  +7.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H14-N7-H15  110.0  103.4  +6.3%  [calc]"
+          "text": "angle H-N-H2  110.0  103.4  +6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C8-O9  123.6  115.2  +7.3%  [calc]"
+          "text": "angle CB-CG-OD1  123.6  115.2  +7.3%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-asp-1.sdf",
@@ -23347,37 +24130,37 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "H3",
-        "C4",
-        "O5",
-        "O6",
-        "N7",
-        "C8",
-        "O9",
-        "O10",
-        "H11",
-        "H12",
-        "H13",
-        "H14",
-        "H15"
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "CG",
+        "OD1",
+        "OD2",
+        "HB3",
+        "HB2",
+        "HXT",
+        "H",
+        "H2"
       ],
       "special_types": [
         {
-          "label": "C4",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O5",
+          "label": "O",
           "type": "O1"
         },
         {
-          "label": "C8",
+          "label": "CG",
           "type": "C1"
         },
         {
-          "label": "O9",
+          "label": "OD1",
           "type": "O1"
         }
       ],
@@ -23413,38 +24196,38 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "H3",
-        "C4",
-        "O5",
-        "O6",
-        "N7",
-        "C8",
-        "O9",
-        "O10",
-        "H11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16"
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "CG",
+        "OD1",
+        "OD2",
+        "HB3",
+        "HB2",
+        "HXT",
+        "H",
+        "H2",
+        "HD2"
       ],
       "special_types": [
         {
-          "label": "C4",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O5",
+          "label": "O",
           "type": "O1"
         },
         {
-          "label": "C8",
+          "label": "CG",
           "type": "C1"
         },
         {
-          "label": "O9",
+          "label": "OD1",
           "type": "O1"
         }
       ],
@@ -23472,31 +24255,31 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 9.2%; first issue: bond C4-O6  1.347  1.274  +5.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 9.2%; first issue: bond C-OXT  1.347  1.274  +5.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C4-O6  1.347  1.274  +5.8%  [calc]"
+          "text": "bond C-OXT  1.347  1.274  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C4-O5  123.6  117.6  +5.1%  [calc]"
+          "text": "angle CA-C-O  123.6  117.6  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O5-C4-O6  123.6  133.0  -7.1%  [calc]"
+          "text": "angle O-C-OXT  123.6  133.0  -7.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N7-H9  110.0  100.7  +9.2%  [calc]"
+          "text": "angle CA-N-H2  110.0  100.7  +9.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N7-H10  109.0  117.0  -6.9%  [calc]"
+          "text": "angle CA-N-H3  109.0  117.0  -6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H8-N7-H9  110.0  102.8  +7.0%  [calc]"
+          "text": "angle H1-N-H2  110.0  102.8  +7.0%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-asp-zw.sdf",
@@ -23504,38 +24287,38 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "H1",
+        "H2",
         "H3",
-        "C4",
-        "O5",
-        "O6",
-        "N7",
-        "H8",
-        "H9",
-        "H10",
-        "C11",
-        "O12",
-        "O13",
-        "H14",
-        "H15",
-        "H16"
+        "CG",
+        "OD1",
+        "OD2",
+        "HB3",
+        "HB2",
+        "HD2"
       ],
       "special_types": [
         {
-          "label": "C4",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O5",
+          "label": "O",
           "type": "O1"
         },
         {
-          "label": "C11",
+          "label": "CG",
           "type": "C1"
         },
         {
-          "label": "O12",
+          "label": "OD1",
           "type": "O1"
         }
       ],
@@ -23563,11 +24346,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 0.9%, max angle diff 5.2%; first issue: angle C4-C2-N7  109.5  115.5  -5.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 0.9%, max angle diff 5.2%; first issue: angle C-CA-N  109.5  115.5  -5.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C4-C2-N7  109.5  115.5  -5.2%  [calc]"
+          "text": "angle C-CA-N  109.5  115.5  -5.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-cys.sdf",
@@ -23575,28 +24358,28 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "H3",
-        "C4",
-        "O5",
-        "O6",
-        "N7",
-        "S8",
-        "H9",
-        "H10",
-        "H11",
-        "H12",
-        "H13",
-        "H14"
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "SG",
+        "HB3",
+        "HB2",
+        "HXT",
+        "H",
+        "H2",
+        "HG"
       ],
       "special_types": [
         {
-          "label": "C4",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O5",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -23624,19 +24407,19 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.9%, max angle diff 8.8%; first issue: angle C4-O6-H11  108.9  102.2  +6.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.9%, max angle diff 8.8%; first issue: angle C-OXT-HXT  108.9  102.2  +6.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C4-O6-H11  108.9  102.2  +6.6%  [calc]"
+          "text": "angle C-OXT-HXT  108.9  102.2  +6.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N7-H13  110.0  101.1  +8.8%  [calc]"
+          "text": "angle CA-N-H2  110.0  101.1  +8.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H12-N7-H13  110.0  101.3  +8.6%  [calc]"
+          "text": "angle H-N-H2  110.0  101.3  +8.6%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-cys-1.sdf",
@@ -23644,27 +24427,27 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "H3",
-        "C4",
-        "O5",
-        "O6",
-        "N7",
-        "S8",
-        "H9",
-        "H10",
-        "H11",
-        "H12",
-        "H13"
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "SG",
+        "HB3",
+        "HB2",
+        "HXT",
+        "H",
+        "H2"
       ],
       "special_types": [
         {
-          "label": "C4",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O5",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -23693,23 +24476,23 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.7%, max angle diff 8.6%; first issue: bond C4-O6  1.347  1.275  +5.7%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.7%, max angle diff 8.6%; first issue: bond C-OXT  1.347  1.275  +5.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C4-O6  1.347  1.275  +5.7%  [calc]"
+          "text": "bond C-OXT  1.347  1.275  +5.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C4-O5  123.6  117.5  +5.2%  [calc]"
+          "text": "angle CA-C-O  123.6  117.5  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O5-C4-O6  123.6  133.0  -7.1%  [calc]"
+          "text": "angle O-C-OXT  123.6  133.0  -7.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N7-H9  110.0  101.2  +8.6%  [calc]"
+          "text": "angle CA-N-H2  110.0  101.2  +8.6%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-cys-zw.sdf",
@@ -23717,28 +24500,28 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
+        "CB",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "H1",
+        "H2",
         "H3",
-        "C4",
-        "O5",
-        "O6",
-        "N7",
-        "H8",
-        "H9",
-        "H10",
-        "S11",
-        "H12",
-        "H13",
-        "H14"
+        "SG",
+        "HB3",
+        "HB2",
+        "HG"
       ],
       "special_types": [
         {
-          "label": "C4",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O5",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -23766,27 +24549,27 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.7%, max angle diff 9.9%; first issue: bond C3-O5  1.347  1.263  +6.7%  [calc]",
+      "eval_summary": "MINOR; max bond diff 6.7%, max angle diff 9.9%; first issue: bond CD-OE2  1.347  1.263  +6.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C3-O5  1.347  1.263  +6.7%  [calc]"
+          "text": "bond CD-OE2  1.347  1.263  +6.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C1-C6  109.5  115.9  -5.5%  [calc]"
+          "text": "angle CG-CB-CA  109.5  115.9  -5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C2-C3  109.5  117.1  -6.5%  [calc]"
+          "text": "angle CB-CG-CD  109.5  117.1  -6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C3-O4  123.6  114.4  +8.0%  [calc]"
+          "text": "angle CG-CD-OE1  123.6  114.4  +8.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle H17-N11-H18  110.0  100.0  +9.9%  [calc]"
+          "text": "angle H-N-H2  110.0  100.0  +9.9%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-glu-1.sdf",
@@ -23794,40 +24577,40 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "O4",
-        "O5",
-        "C6",
-        "H7",
-        "C8",
-        "O9",
-        "O10",
-        "N11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18"
+        "CB",
+        "CG",
+        "CD",
+        "OE1",
+        "OE2",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "HB2",
+        "HB3",
+        "HG3",
+        "HG2",
+        "HXT",
+        "H",
+        "H2"
       ],
       "special_types": [
         {
-          "label": "C3",
+          "label": "CD",
           "type": "C1"
         },
         {
-          "label": "O4",
+          "label": "OE1",
           "type": "O1"
         },
         {
-          "label": "C8",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O9",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -23863,41 +24646,41 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "O4",
-        "O5",
-        "C6",
-        "H7",
-        "C8",
-        "O9",
-        "O10",
-        "N11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19"
+        "CB",
+        "CG",
+        "CD",
+        "OE1",
+        "OE2",
+        "CA",
+        "HA",
+        "C",
+        "O",
+        "OXT",
+        "N",
+        "HB2",
+        "HB3",
+        "HG3",
+        "HG2",
+        "HE2",
+        "HXT",
+        "H",
+        "H2"
       ],
       "special_types": [
         {
-          "label": "C3",
+          "label": "CD",
           "type": "C1"
         },
         {
-          "label": "O4",
+          "label": "OE1",
           "type": "O1"
         },
         {
-          "label": "C8",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O9",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -23932,46 +24715,46 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "O1",
-        "C2",
-        "N3",
-        "C4",
-        "C5",
-        "C6",
-        "H7",
-        "N8",
-        "C9",
-        "O10",
-        "O11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20"
+        "OE1",
+        "CD",
+        "NE2",
+        "CG",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HE22",
+        "HE21",
+        "HG2",
+        "HG3",
+        "HB2",
+        "HB3",
+        "H",
+        "H2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "O1",
+          "label": "OE1",
           "type": "O1"
         },
         {
-          "label": "C2",
+          "label": "CD",
           "type": "C1"
         },
         {
-          "label": "N3",
+          "label": "NE2",
           "type": "N6"
         },
         {
-          "label": "C9",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O10",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -23999,19 +24782,19 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 9.1%, max angle diff 8.5%; first issue: bond C12-O14  1.347  1.235  +9.1%  [calc]",
+      "eval_summary": "MINOR; max bond diff 9.1%, max angle diff 8.5%; first issue: bond C-OXT  1.347  1.235  +9.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C12-O14  1.347  1.235  +9.1%  [calc]"
+          "text": "bond C-OXT  1.347  1.235  +9.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C6-N8-H11  109.0  102.1  +6.8%  [calc]"
+          "text": "angle CA-N-H3  109.0  102.1  +6.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C6-C12-O13  123.6  114.0  +8.5%  [calc]"
+          "text": "angle CA-C-O  123.6  114.0  +8.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-gln-zw.sdf",
@@ -24019,46 +24802,46 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "O1",
-        "C2",
-        "N3",
-        "C4",
-        "C5",
-        "C6",
-        "H7",
-        "N8",
-        "H9",
-        "H10",
-        "H11",
-        "C12",
-        "O13",
-        "O14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20"
+        "OE1",
+        "CD",
+        "NE2",
+        "CG",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "H1",
+        "H2",
+        "H3",
+        "C",
+        "O",
+        "OXT",
+        "HE22",
+        "HE21",
+        "HG2",
+        "HG3",
+        "HB2",
+        "HB3"
       ],
       "special_types": [
         {
-          "label": "O1",
+          "label": "OE1",
           "type": "O1"
         },
         {
-          "label": "C2",
+          "label": "CD",
           "type": "C1"
         },
         {
-          "label": "N3",
+          "label": "NE2",
           "type": "N6"
         },
         {
-          "label": "C12",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O13",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24088,11 +24871,11 @@
       "aromatic_rings": 1,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.9%, max angle diff 5.2%; first issue: angle N1-C2-C11  109.5  115.4  -5.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.9%, max angle diff 5.2%; first issue: angle N-CA-C  109.5  115.4  -5.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle N1-C2-C11  109.5  115.4  -5.2%  [calc]"
+          "text": "angle N-CA-C  109.5  115.4  -5.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-his.sdf",
@@ -24100,54 +24883,54 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "H3",
-        "C4",
-        "C5",
-        "C6",
-        "N7",
-        "H8",
-        "C9",
-        "N10",
-        "C11",
-        "O12",
-        "O13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20"
+        "N",
+        "CA",
+        "HA",
+        "CB",
+        "CG",
+        "CD2",
+        "NE2",
+        "HE2",
+        "CE1",
+        "ND1",
+        "C",
+        "O",
+        "OXT",
+        "H",
+        "H2",
+        "HB3",
+        "HB2",
+        "HD2",
+        "HE1",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C5",
+          "label": "CG",
           "type": "C4"
         },
         {
-          "label": "C6",
+          "label": "CD2",
           "type": "C4"
         },
         {
-          "label": "N7",
+          "label": "NE2",
           "type": "N4"
         },
         {
-          "label": "C9",
+          "label": "CE1",
           "type": "C4"
         },
         {
-          "label": "N10",
+          "label": "ND1",
           "type": "N3"
         },
         {
-          "label": "C11",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O12",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24177,15 +24960,15 @@
       "aromatic_rings": 1,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 6.5%; first issue: angle C5-C6-H19  126.3  134.3  -6.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.5%, max angle diff 6.5%; first issue: angle CG-CD2-HD2  126.3  134.3  -6.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C5-C6-H19  126.3  134.3  -6.0%  [calc]"
+          "text": "angle CG-CD2-HD2  126.3  134.3  -6.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N7-C6-H19  126.3  118.6  +6.5%  [calc]"
+          "text": "angle NE2-CD2-HD2  126.3  118.6  +6.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-his+1.sdf",
@@ -24193,55 +24976,55 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "H3",
-        "C4",
-        "C5",
-        "C6",
-        "N7",
-        "H8",
-        "C9",
-        "N10",
-        "H11",
-        "C12",
-        "O13",
-        "O14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21"
+        "N",
+        "CA",
+        "HA",
+        "CB",
+        "CG",
+        "CD2",
+        "NE2",
+        "HE2",
+        "CE1",
+        "ND1",
+        "HD1",
+        "C",
+        "O",
+        "OXT",
+        "H",
+        "H2",
+        "HB3",
+        "HB2",
+        "HD2",
+        "HE1",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C5",
+          "label": "CG",
           "type": "C4"
         },
         {
-          "label": "C6",
+          "label": "CD2",
           "type": "C4"
         },
         {
-          "label": "N7",
+          "label": "NE2",
           "type": "N4"
         },
         {
-          "label": "C9",
+          "label": "CE1",
           "type": "C4"
         },
         {
-          "label": "N10",
+          "label": "ND1",
           "type": "N4"
         },
         {
-          "label": "C12",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O13",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24277,36 +25060,36 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "H4",
-        "C5",
-        "C6",
-        "H7",
-        "N8",
-        "C9",
-        "O10",
-        "O11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22"
+        "CD1",
+        "CG1",
+        "CB",
+        "HB",
+        "CG2",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HD11",
+        "HD12",
+        "HD13",
+        "HG12",
+        "HG13",
+        "HG21",
+        "HG22",
+        "HG23",
+        "H",
+        "H2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C9",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O10",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24341,36 +25124,36 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "C4",
-        "C5",
-        "H6",
-        "N7",
-        "C8",
-        "O9",
-        "O10",
-        "H11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22"
+        "CD1",
+        "CG",
+        "CD2",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HD11",
+        "HD12",
+        "HD13",
+        "HG",
+        "HD21",
+        "HD22",
+        "HD23",
+        "HB2",
+        "HB3",
+        "H",
+        "H2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C8",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O9",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24405,38 +25188,38 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "C3",
-        "C4",
-        "C5",
-        "C6",
-        "H7",
-        "N8",
-        "C9",
-        "O10",
-        "O11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24"
+        "NZ",
+        "CE",
+        "CD",
+        "CG",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HZ1",
+        "HZ2",
+        "HE2",
+        "HE3",
+        "HD2",
+        "HD3",
+        "HG2",
+        "HG3",
+        "HB2",
+        "HB3",
+        "H",
+        "H2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C9",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O10",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24464,11 +25247,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.2%, max angle diff 7.6%; first issue: angle H23-N11-H24  110.0  102.2  +7.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.2%, max angle diff 7.6%; first issue: angle H-N-H2  110.0  102.2  +7.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H23-N11-H24  110.0  102.2  +7.6%  [calc]"
+          "text": "angle H-N-H2  110.0  102.2  +7.6%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-lys+1.sdf",
@@ -24476,39 +25259,39 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
+        "NZ",
+        "HZ1",
+        "HZ2",
+        "HZ3",
+        "CE",
+        "CD",
+        "CG",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HE2",
+        "HE3",
+        "HD2",
+        "HD3",
+        "HG2",
+        "HG3",
+        "HB2",
+        "HB3",
+        "H",
         "H2",
-        "H3",
-        "H4",
-        "C5",
-        "C6",
-        "C7",
-        "C8",
-        "C9",
-        "H10",
-        "N11",
-        "C12",
-        "O13",
-        "O14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24",
-        "H25"
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C12",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O13",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24543,34 +25326,34 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "S2",
-        "C3",
-        "C4",
-        "C5",
-        "H6",
-        "N7",
-        "C8",
-        "O9",
-        "O10",
-        "H11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20"
+        "CE",
+        "SD",
+        "CG",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HE1",
+        "HE2",
+        "HE3",
+        "HG2",
+        "HG3",
+        "HB2",
+        "HB3",
+        "H",
+        "H2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C8",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O9",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24607,61 +25390,61 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "H3",
-        "C4",
-        "C5",
-        "C6",
-        "C7",
-        "C8",
-        "C9",
-        "C10",
-        "C11",
-        "O12",
-        "O13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23"
+        "N",
+        "CA",
+        "HA",
+        "CB",
+        "CG",
+        "CD1",
+        "CE1",
+        "CZ",
+        "CE2",
+        "CD2",
+        "C",
+        "O",
+        "OXT",
+        "H",
+        "H2",
+        "HB3",
+        "HB2",
+        "HD1",
+        "HE1",
+        "HZ",
+        "HE2",
+        "HD2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C5",
+          "label": "CG",
           "type": "C4"
         },
         {
-          "label": "C6",
+          "label": "CD1",
           "type": "C4"
         },
         {
-          "label": "C7",
+          "label": "CE1",
           "type": "C4"
         },
         {
-          "label": "C8",
+          "label": "CZ",
           "type": "C4"
         },
         {
-          "label": "C9",
+          "label": "CE2",
           "type": "C4"
         },
         {
-          "label": "C10",
+          "label": "CD2",
           "type": "C4"
         },
         {
-          "label": "C11",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O12",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24691,15 +25474,15 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 1.4%, max angle diff 6.1%; first issue: angle C7-C8-N9  108.3  102.1  +6.1%  [calc]",
+      "eval_summary": "MINOR; max bond diff 1.4%, max angle diff 6.1%; first issue: angle CG-CD-N  108.3  102.1  +6.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C7-C8-N9  108.3  102.1  +6.1%  [calc]"
+          "text": "angle CG-CD-N  108.3  102.1  +6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4 C6 C7 C8 N9]: max out-of-plane 0.000 A (ref 0.251); conformation sml planar, ref envelope; max ring-bond diff 1.4%"
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [CA CB CG CD N]: max out-of-plane 0.000 A (ref 0.251); conformation sml planar, ref envelope; max ring-bond diff 1.4%"
         }
       ],
       "file": "molecules/structures/mol/aa-pro.sdf",
@@ -24707,31 +25490,31 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "O1",
-        "C2",
-        "O3",
-        "C4",
-        "H5",
-        "C6",
-        "C7",
-        "C8",
-        "N9",
-        "H10",
-        "H11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17"
+        "OXT",
+        "C",
+        "O",
+        "CA",
+        "HA",
+        "CB",
+        "CG",
+        "CD",
+        "N",
+        "HXT",
+        "HB3",
+        "HB2",
+        "HG3",
+        "HG2",
+        "HD3",
+        "HD2",
+        "H"
       ],
       "special_types": [
         {
-          "label": "C2",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O3",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24759,11 +25542,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.2%, max angle diff 5.5%; first issue: angle N1-C2-C6  109.5  115.9  -5.5%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.2%, max angle diff 5.5%; first issue: angle N-CA-C  109.5  115.9  -5.5%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle N1-C2-C6  109.5  115.9  -5.5%  [calc]"
+          "text": "angle N-CA-C  109.5  115.9  -5.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-ser.sdf",
@@ -24771,28 +25554,28 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "H3",
-        "C4",
-        "O5",
-        "C6",
-        "O7",
-        "O8",
-        "H9",
-        "H10",
-        "H11",
-        "H12",
-        "H13",
-        "H14"
+        "N",
+        "CA",
+        "HA",
+        "CB",
+        "OG",
+        "C",
+        "O",
+        "OXT",
+        "H",
+        "H2",
+        "HB3",
+        "HB2",
+        "HG",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C6",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O7",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24827,31 +25610,31 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "H3",
-        "O4",
-        "C5",
-        "H6",
-        "N7",
-        "C8",
-        "O9",
-        "O10",
-        "H11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17"
+        "CG2",
+        "CB",
+        "HB",
+        "OG1",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HG21",
+        "HG22",
+        "HG23",
+        "HG1",
+        "H",
+        "H2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C8",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O9",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24889,77 +25672,77 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "H3",
-        "C4",
-        "C5",
-        "C6",
-        "N7",
-        "H8",
-        "C9",
-        "C10",
-        "C11",
-        "C12",
-        "C13",
-        "C14",
-        "C15",
-        "O16",
-        "O17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24",
-        "H25",
-        "H26",
-        "H27"
+        "N",
+        "CA",
+        "HA",
+        "CB",
+        "CG",
+        "CD1",
+        "NE1",
+        "HE1",
+        "CE2",
+        "CZ2",
+        "CH2",
+        "CZ3",
+        "CE3",
+        "CD2",
+        "C",
+        "O",
+        "OXT",
+        "H",
+        "H2",
+        "HB3",
+        "HB2",
+        "HD1",
+        "HZ2",
+        "HH2",
+        "HZ3",
+        "HE3",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C5",
+          "label": "CG",
           "type": "C4"
         },
         {
-          "label": "C6",
+          "label": "CD1",
           "type": "C4"
         },
         {
-          "label": "N7",
+          "label": "NE1",
           "type": "N4"
         },
         {
-          "label": "C9",
+          "label": "CE2",
           "type": "C6"
         },
         {
-          "label": "C10",
+          "label": "CZ2",
           "type": "C4"
         },
         {
-          "label": "C11",
+          "label": "CH2",
           "type": "C4"
         },
         {
-          "label": "C12",
+          "label": "CZ3",
           "type": "C4"
         },
         {
-          "label": "C13",
+          "label": "CE3",
           "type": "C4"
         },
         {
-          "label": "C14",
+          "label": "CD2",
           "type": "C6"
         },
         {
-          "label": "C15",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O16",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -24996,62 +25779,62 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "H3",
-        "C4",
-        "C5",
-        "C6",
-        "C7",
-        "C8",
-        "O9",
-        "C10",
-        "C11",
-        "C12",
-        "O13",
-        "O14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23",
-        "H24"
+        "N",
+        "CA",
+        "HA",
+        "CB",
+        "CG",
+        "CD1",
+        "CE1",
+        "CZ",
+        "OH",
+        "CE2",
+        "CD2",
+        "C",
+        "O",
+        "OXT",
+        "H",
+        "H2",
+        "HB3",
+        "HB2",
+        "HD1",
+        "HE1",
+        "HH",
+        "HE2",
+        "HD2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C5",
+          "label": "CG",
           "type": "C4"
         },
         {
-          "label": "C6",
+          "label": "CD1",
           "type": "C4"
         },
         {
-          "label": "C7",
+          "label": "CE1",
           "type": "C4"
         },
         {
-          "label": "C8",
+          "label": "CZ",
           "type": "C4"
         },
         {
-          "label": "C10",
+          "label": "CE2",
           "type": "C4"
         },
         {
-          "label": "C11",
+          "label": "CD2",
           "type": "C4"
         },
         {
-          "label": "C12",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O13",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -25081,15 +25864,15 @@
       "aromatic_rings": 1,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.9%, max angle diff 5.5%; first issue: bond C8-O9  1.363  1.275  +6.9%  [calc]",
+      "eval_summary": "MINOR; max bond diff 6.9%, max angle diff 5.5%; first issue: bond CZ-OH  1.363  1.275  +6.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond C8-O9  1.363  1.275  +6.9%  [calc]"
+          "text": "bond CZ-OH  1.363  1.275  +6.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C12-O14-H23  108.9  103.2  +5.5%  [calc]"
+          "text": "angle C-OXT-HXT  108.9  103.2  +5.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/aa-tyr-1.sdf",
@@ -25097,61 +25880,61 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "N1",
-        "C2",
-        "H3",
-        "C4",
-        "C5",
-        "C6",
-        "C7",
-        "C8",
-        "O9",
-        "C10",
-        "C11",
-        "C12",
-        "O13",
-        "O14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19",
-        "H20",
-        "H21",
-        "H22",
-        "H23"
+        "N",
+        "CA",
+        "HA",
+        "CB",
+        "CG",
+        "CD1",
+        "CE1",
+        "CZ",
+        "OH",
+        "CE2",
+        "CD2",
+        "C",
+        "O",
+        "OXT",
+        "H",
+        "H2",
+        "HB3",
+        "HB2",
+        "HD1",
+        "HE1",
+        "HE2",
+        "HD2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C5",
+          "label": "CG",
           "type": "C4"
         },
         {
-          "label": "C6",
+          "label": "CD1",
           "type": "C4"
         },
         {
-          "label": "C7",
+          "label": "CE1",
           "type": "C4"
         },
         {
-          "label": "C8",
+          "label": "CZ",
           "type": "C4"
         },
         {
-          "label": "C10",
+          "label": "CE2",
           "type": "C4"
         },
         {
-          "label": "C11",
+          "label": "CD2",
           "type": "C4"
         },
         {
-          "label": "C12",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O13",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -25187,33 +25970,33 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "C4",
-        "H5",
-        "N6",
-        "C7",
-        "O8",
-        "O9",
-        "H10",
-        "H11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18",
-        "H19"
+        "CG1",
+        "CB",
+        "CG2",
+        "CA",
+        "HA",
+        "N",
+        "C",
+        "O",
+        "OXT",
+        "HG11",
+        "HG12",
+        "HG13",
+        "HB",
+        "HG21",
+        "HG22",
+        "HG23",
+        "H",
+        "H2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C7",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O8",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -26744,6 +27527,58 @@
       "jpg": "molecules/images/mol/methanol.jpg"
     },
     {
+      "id": "mol/methyl_acetate",
+      "name": "Methyl acetate",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "COC(C)=O",
+      "formula": "C3H6O2",
+      "molecular_weight": 74.08,
+      "heavy_atoms": 5,
+      "atom_count": 11,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 0.9%, max angle diff 3.0%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/methyl_acetate.sdf",
+      "structure_atoms": 11,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "O1",
+        "C2",
+        "C3",
+        "O2",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "special_types": [
+        {
+          "label": "C2",
+          "type": "C1"
+        },
+        {
+          "label": "O2",
+          "type": "O1"
+        }
+      ],
+      "aka": [
+        "Acetic acid methyl ester",
+        "Methyl ethanoate",
+        "MeOAc"
+      ],
+      "phyp": "colorless liquid, fruity odor; mp -98 \u00b0C; bp 57 \u00b0C; soluble in water",
+      "chmp": "ester; formed from acetic acid and methanol; hydrolyzed by acid or base; Z (cis) ester conformation preferred"
+    },
+    {
       "id": "mol/methyl-acrylate",
       "name": "Methyl Acrylate",
       "category": "CHOPNS",
@@ -27252,6 +28087,42 @@
       "phyp": "colorless gas; spontaneously flammable in air",
       "chmp": "primary phosphine; weak base; strong reducing agent; ligand for metals",
       "jpg": "molecules/images/mol/Methylphosphine.jpg"
+    },
+    {
+      "id": "mol/methylphosphine",
+      "name": "Methylphosphine",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "CP",
+      "formula": "CH5P",
+      "molecular_weight": 48.02,
+      "heavy_atoms": 2,
+      "atom_count": 7,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 1.6%, max angle diff 2.0%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/methylphosphine.sdf",
+      "structure_atoms": 7,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "P1",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "special_types": [],
+      "video": "molecules/videos/mol/methylphosphine.mp4",
+      "phyp": "colorless gas; spontaneously flammable in air",
+      "chmp": "primary phosphine; weak base; strong reducing agent; ligand for metals",
+      "jpg": "molecules/images/mol/methylphosphine.jpg"
     },
     {
       "id": "mol/morpholine",
@@ -28386,6 +29257,50 @@
       "jpg": "molecules/images/mol/N2.jpg"
     },
     {
+      "id": "mol/n2",
+      "name": "Nitrogen",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "N#N",
+      "formula": "N2",
+      "molecular_weight": 28.01,
+      "heavy_atoms": 2,
+      "atom_count": 2,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 0.0%, max angle diff 0.0%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/n2.sdf",
+      "structure_atoms": 2,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N1",
+        "N2"
+      ],
+      "special_types": [
+        {
+          "label": "N1",
+          "type": "N2"
+        },
+        {
+          "label": "N2",
+          "type": "N2"
+        }
+      ],
+      "video": "molecules/videos/mol/n2.mp4",
+      "aka": [
+        "N2",
+        "Dinitrogen"
+      ],
+      "phyp": "colorless odorless gas; bp -195.8 \u00b0C; mp -210 \u00b0C; 78% of air",
+      "chmp": "very strong triple bond (~226 kcal/mol); inert; reduced to NH3 by Haber-Bosch",
+      "jpg": "molecules/images/mol/n2.jpg"
+    },
+    {
       "id": "mol/NCl3",
       "name": "Nitrogen trichloride",
       "category": "CHOPNS",
@@ -28504,6 +29419,51 @@
       "phyp": "colorless oily liquid; mp -28 \u00b0C; bp 101 \u00b0C; slightly soluble in water",
       "chmp": "nitroalkane; acidic alpha-H (pKa ~10.2), nitronate anion; Henry (nitroaldol) reaction; energetic fuel",
       "jpg": "molecules/images/mol/Nitromethane.jpg"
+    },
+    {
+      "id": "mol/nitromethane",
+      "name": "Nitromethane",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "C[N+](=O)[O-]",
+      "formula": "CH3NO2",
+      "molecular_weight": 61.04,
+      "heavy_atoms": 4,
+      "atom_count": 7,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 0.9%, max angle diff 2.0%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/nitromethane.sdf",
+      "structure_atoms": 7,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "N1",
+        "O1",
+        "O2",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1"
+        },
+        {
+          "label": "O2",
+          "type": "O3"
+        }
+      ],
+      "video": "molecules/videos/mol/nitromethane.mp4",
+      "phyp": "colorless oily liquid; mp -28 \u00b0C; bp 101 \u00b0C; slightly soluble in water",
+      "chmp": "nitroalkane; acidic alpha-H (pKa ~10.2), nitronate anion; Henry (nitroaldol) reaction; energetic fuel",
+      "jpg": "molecules/images/mol/nitromethane.jpg"
     },
     {
       "id": "mol/nitrosyl_chloride",
@@ -31119,6 +32079,120 @@
       "phyp": "colorless crystalline solid, blue fluorescence; mp 101 \u00b0C; bp 340 \u00b0C; insoluble in water",
       "chmp": "angular 3-ring PAH; 9,10 bond alkene-like (addition, oxidation to phenanthrenequinone)",
       "jpg": "molecules/images/mol/Phenanthrene.jpg"
+    },
+    {
+      "id": "mol/phenanthrene",
+      "name": "Phenanthrene",
+      "category": "CHOPNS",
+      "directory": "mol",
+      "smiles": "C1=CC=C2C(=C1)C=CC3=CC=CC=C32",
+      "formula": "C14H10",
+      "molecular_weight": 178.23,
+      "heavy_atoms": 14,
+      "atom_count": 24,
+      "ring_count": 3,
+      "ring_sizes": [
+        6,
+        6,
+        6
+      ],
+      "aromatic_rings": 3,
+      "chiral_centers": 0,
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 3.6%, max angle diff 1.8%; no issues",
+      "eval_issues": [],
+      "file": "molecules/structures/mol/phenanthrene.sdf",
+      "structure_atoms": 24,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "H10"
+      ],
+      "special_types": [
+        {
+          "label": "C1",
+          "type": "C4"
+        },
+        {
+          "label": "C2",
+          "type": "C4"
+        },
+        {
+          "label": "C3",
+          "type": "C4"
+        },
+        {
+          "label": "C4",
+          "type": "C6"
+        },
+        {
+          "label": "C5",
+          "type": "C6"
+        },
+        {
+          "label": "C6",
+          "type": "C4"
+        },
+        {
+          "label": "C7",
+          "type": "C4"
+        },
+        {
+          "label": "C8",
+          "type": "C4"
+        },
+        {
+          "label": "C9",
+          "type": "C6"
+        },
+        {
+          "label": "C10",
+          "type": "C4"
+        },
+        {
+          "label": "C11",
+          "type": "C4"
+        },
+        {
+          "label": "C12",
+          "type": "C4"
+        },
+        {
+          "label": "C13",
+          "type": "C4"
+        },
+        {
+          "label": "C14",
+          "type": "C6"
+        }
+      ],
+      "video": "molecules/videos/mol/phenanthrene.mp4",
+      "phyp": "colorless crystalline solid, blue fluorescence; mp 101 \u00b0C; bp 340 \u00b0C; insoluble in water",
+      "chmp": "angular 3-ring PAH; 9,10 bond alkene-like (addition, oxidation to phenanthrenequinone)",
+      "jpg": "molecules/images/mol/phenanthrene.jpg"
     },
     {
       "id": "mol/phenanthridine",
@@ -38502,19 +39576,19 @@
       "aromatic_rings": 1,
       "chiral_centers": 3,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.1%, max angle diff 6.5%; first issue: angle N4-C5-N7  120.9  114.3  +5.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.1%, max angle diff 6.5%; first issue: angle N1-C2-N3  120.9  114.3  +5.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle N4-C5-N7  120.9  114.3  +5.8%  [calc]"
+          "text": "angle N1-C2-N3  120.9  114.3  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-N7-C9  120.1  128.4  -6.5%  [calc]"
+          "text": "angle C2-N3-C4  120.1  128.4  -6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C9-N7  119.2  113.3  +5.2%  [calc]"
+          "text": "angle C5-C4-N3  119.2  113.3  +5.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/Thymidine.sdf",
@@ -38522,69 +39596,69 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
-        "C2",
-        "C3",
-        "N4",
+        "C7",
         "C5",
-        "O6",
-        "N7",
-        "H8",
-        "C9",
-        "O10",
-        "C11",
-        "H12",
-        "C13",
-        "C14",
-        "H15",
-        "C16",
-        "H17",
-        "O18",
-        "C19",
-        "O20",
-        "O21",
-        "H22",
-        "H23",
-        "H24",
-        "H25",
-        "H26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31"
+        "C6",
+        "N1",
+        "C2",
+        "O2",
+        "N3",
+        "H3",
+        "C4",
+        "O4",
+        "C1'",
+        "H1'",
+        "C2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "O3'",
+        "H71",
+        "H72",
+        "H73",
+        "H6",
+        "H2'",
+        "H2''",
+        "H5''",
+        "H5'",
+        "HO5'",
+        "HO3'"
       ],
       "special_types": [
         {
-          "label": "C2",
+          "label": "C5",
           "type": "C4"
         },
         {
-          "label": "C3",
+          "label": "C6",
           "type": "C4"
         },
         {
-          "label": "N4",
+          "label": "N1",
           "type": "N4"
         },
         {
-          "label": "C5",
+          "label": "C2",
           "type": "C5"
         },
         {
-          "label": "O6",
+          "label": "O2",
           "type": "O1"
         },
         {
-          "label": "N7",
+          "label": "N3",
           "type": "N4"
         },
         {
-          "label": "C9",
+          "label": "C4",
           "type": "C5"
         },
         {
-          "label": "O10",
+          "label": "O4",
           "type": "O1"
         }
       ],
@@ -38834,15 +39908,15 @@
       "aromatic_rings": 0,
       "chiral_centers": 2,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 6.4%; first issue: angle C2-C8-N7  108.3  101.8  +6.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 2.0%, max angle diff 6.4%; first issue: angle CG-CD-N  108.3  101.8  +6.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle C2-C8-N7  108.3  101.8  +6.4%  [calc]"
+          "text": "angle CG-CD-N  108.3  101.8  +6.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C2 C4 C5 N7 C8]: max out-of-plane 0.000 A (ref 0.267); conformation sml planar, ref envelope; max ring-bond diff 2.0%"
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [CG CB CA N CD]: max out-of-plane 0.000 A (ref 0.267); conformation sml planar, ref envelope; max ring-bond diff 2.0%"
         }
       ],
       "file": "molecules/structures/mol/aa-hyp.sdf",
@@ -38850,32 +39924,32 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "O1",
-        "C2",
-        "H3",
-        "C4",
-        "C5",
-        "H6",
-        "N7",
-        "C8",
-        "C9",
-        "O10",
-        "O11",
-        "H12",
-        "H13",
-        "H14",
-        "H15",
-        "H16",
-        "H17",
-        "H18"
+        "OD1",
+        "CG",
+        "HG",
+        "CB",
+        "CA",
+        "HA",
+        "N",
+        "CD",
+        "C",
+        "O",
+        "OXT",
+        "HD1",
+        "HB2",
+        "HB3",
+        "H",
+        "HD3",
+        "HD2",
+        "HXT"
       ],
       "special_types": [
         {
-          "label": "C9",
+          "label": "C",
           "type": "C1"
         },
         {
-          "label": "O10",
+          "label": "O",
           "type": "O1"
         }
       ],
@@ -40683,27 +41757,27 @@
       "aromatic_rings": 1,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.2%, max angle diff 6.3%; first issue: angle N3-C4-N6  120.9  115.1  +5.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.2%, max angle diff 6.3%; first issue: angle N1-C2-N3  120.9  115.1  +5.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle N3-C4-N6  120.9  115.1  +5.0%  [calc]"
+          "text": "angle N1-C2-N3  120.9  115.1  +5.0%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4-N6-C8  120.1  128.2  -6.3%  [calc]"
+          "text": "angle C2-N3-C4  120.1  128.2  -6.3%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C8-N6  119.2  112.3  +6.1%  [calc]"
+          "text": "angle C5-C4-N3  119.2  112.3  +6.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C1-C8-O9  120.4  127.3  -5.5%  [calc]"
+          "text": "angle C5-C4-O4  120.4  127.3  -5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C10 C12 C14 C16 O18]: max out-of-plane 0.228 A (ref 0.175); conformation sml twist, ref envelope; max ring-bond diff 2.7%"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C1' C2' C3' C4' O4']: max out-of-plane 0.228 A (ref 0.175); conformation sml twist, ref envelope; max ring-bond diff 2.7%"
         }
       ],
       "file": "molecules/structures/mol/uridine.sdf",
@@ -40711,44 +41785,56 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
+        "C5",
+        "C6",
+        "N1",
         "C2",
+        "O2",
         "N3",
+        "H3",
         "C4",
-        "O5",
-        "N6",
-        "H7",
-        "C8",
-        "O9",
-        "C10",
-        "H11",
-        "C12",
-        "H13",
-        "C14",
-        "H15",
-        "C16",
-        "H17",
-        "O18",
-        "C19",
-        "O20",
-        "O21",
-        "O22",
-        "H23",
-        "H24",
-        "H25",
-        "H26",
-        "H27",
-        "H28",
-        "H29"
+        "O4",
+        "C1'",
+        "H1'",
+        "C2'",
+        "H2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "O3'",
+        "O2'",
+        "H5",
+        "H6",
+        "H5''",
+        "H5'",
+        "HO5'",
+        "HO3'",
+        "HO2'"
       ],
       "special_types": [
         {
-          "label": "C1",
+          "label": "C5",
           "type": "C4"
         },
         {
-          "label": "C2",
+          "label": "C6",
           "type": "C4"
+        },
+        {
+          "label": "N1",
+          "type": "N4"
+        },
+        {
+          "label": "C2",
+          "type": "C5"
+        },
+        {
+          "label": "O2",
+          "type": "O1"
         },
         {
           "label": "N3",
@@ -40759,19 +41845,7 @@
           "type": "C5"
         },
         {
-          "label": "O5",
-          "type": "O1"
-        },
-        {
-          "label": "N6",
-          "type": "N4"
-        },
-        {
-          "label": "C8",
-          "type": "C5"
-        },
-        {
-          "label": "O9",
+          "label": "O4",
           "type": "O1"
         }
       ],
@@ -40802,35 +41876,35 @@
       "aromatic_rings": 1,
       "chiral_centers": 5,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.5%, max angle diff 8.6%; first issue: bond P21-O23  1.586  1.503  +5.5%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.5%, max angle diff 8.6%; first issue: bond P-OP2  1.586  1.503  +5.5%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond P21-O23  1.586  1.503  +5.5%  [calc]"
+          "text": "bond P-OP2  1.586  1.503  +5.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O20-P21-O24  105.4  99.0  +6.5%  [calc]"
+          "text": "angle O5'-P-OP3  105.4  99.0  +6.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O22-P21-O23  113.2  122.9  -7.9%  [calc]"
+          "text": "angle OP1-P-OP2  113.2  122.9  -7.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O22-P21-O24  113.2  104.3  +8.6%  [calc]"
+          "text": "angle OP1-P-OP3  113.2  104.3  +8.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle P21-O24-H31  108.9  103.0  +5.8%  [calc]"
+          "text": "angle P-OP3-HOP3  108.9  103.0  +5.8%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C14-O25-H32  108.9  102.6  +6.2%  [calc]"
+          "text": "angle C3'-O3'-HO3'  108.9  102.6  +6.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C10 C12 C14 C16 O18]: max out-of-plane 0.228 A (ref 0.233); conformation sml twist, ref envelope; max ring-bond diff 1.7%"
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C1' C2' C3' C4' O4']: max out-of-plane 0.228 A (ref 0.233); conformation sml twist, ref envelope; max ring-bond diff 1.7%"
         }
       ],
       "file": "molecules/structures/mol/U.sdf",
@@ -40838,48 +41912,60 @@
       "fragment_count": 1,
       "properties": "rdkit",
       "atom_labels": [
-        "C1",
+        "C5",
+        "C6",
+        "N1",
         "C2",
+        "O2",
         "N3",
+        "H3",
         "C4",
-        "O5",
-        "N6",
-        "H7",
-        "C8",
-        "O9",
-        "C10",
-        "H11",
-        "C12",
-        "H13",
-        "C14",
-        "H15",
-        "C16",
-        "H17",
-        "O18",
-        "C19",
-        "O20",
-        "P21",
-        "O22",
-        "O23",
-        "O24",
-        "O25",
-        "O26",
-        "H27",
-        "H28",
-        "H29",
-        "H30",
-        "H31",
-        "H32",
-        "H33"
+        "O4",
+        "C1'",
+        "H1'",
+        "C2'",
+        "H2'",
+        "C3'",
+        "H3'",
+        "C4'",
+        "H4'",
+        "O4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP1",
+        "OP2",
+        "OP3",
+        "O3'",
+        "O2'",
+        "H5",
+        "H6",
+        "H5''",
+        "H5'",
+        "HOP3",
+        "HO3'",
+        "HO2'"
       ],
       "special_types": [
         {
-          "label": "C1",
+          "label": "C5",
           "type": "C4"
         },
         {
-          "label": "C2",
+          "label": "C6",
           "type": "C4"
+        },
+        {
+          "label": "N1",
+          "type": "N4"
+        },
+        {
+          "label": "C2",
+          "type": "C5"
+        },
+        {
+          "label": "O2",
+          "type": "O1"
         },
         {
           "label": "N3",
@@ -40890,27 +41976,15 @@
           "type": "C5"
         },
         {
-          "label": "O5",
+          "label": "O4",
           "type": "O1"
         },
         {
-          "label": "N6",
-          "type": "N4"
-        },
-        {
-          "label": "C8",
-          "type": "C5"
-        },
-        {
-          "label": "O9",
-          "type": "O1"
-        },
-        {
-          "label": "P21",
+          "label": "P",
           "type": "P2"
         },
         {
-          "label": "O22",
+          "label": "OP1",
           "type": "O1"
         }
       ],
