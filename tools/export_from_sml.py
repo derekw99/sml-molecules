@@ -10,7 +10,7 @@ metadata. It does not copy SML source, manuals, or notes.
 A molecule is included when SML wrote a structure JSON (a ``molecule``
 atom list, or a ``molecules`` list for a hydrogen-bond assembly).
 Inputs with no JSON are skipped. Sugar and ATP are included. Hydrogen-bond
-assemblies that live in ``data/`` (a ``$MOL`` input, or a multi-fragment
+assemblies that live in ``cluster/`` (a ``$MOL`` input, or a multi-fragment
 JSON) are filed under Clusters instead of CHOPNS.
 
 Properties come from RDKit applied to the SMILES. When the SMILES is not
@@ -41,11 +41,11 @@ from rdkit.Chem import Descriptors, rdMolDescriptors
 
 RDLogger.DisableLog("rdApp.*")
 
-DIRS = ("data", "med", "sugar", "ATP", "protein", "dna", "rna")
+DIRS = ("mol", "cluster", "med", "sugar", "atp", "protein", "dna", "rna")
 CATEGORY_FOR = {
     "med": "Medicines",
     "sugar": "Sugars",
-    "ATP": "ATP",
+    "atp": "ATP",
     "protein": "Proteins",
     "dna": "DNA",
     "rna": "RNA",
@@ -328,7 +328,10 @@ def copy_jpg(out: Path, directory: str, stem: str, json_path: Path) -> str | Non
     dest = out / "molecules" / "images" / directory / f"{stem}.jpg"
     src = find_source_jpg(json_path)
     if src is None:
-        dest.unlink(missing_ok=True)
+        # Pictures (*.jpg) are not stored in the SML repository, so a checkout
+        # without them keeps the picture already published for this id.
+        if dest.is_file():
+            return dest.relative_to(out).as_posix()
         return None
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(src, dest)
@@ -467,7 +470,9 @@ def display_name(doc: dict, mol_text: str | None, stem: str) -> str:
 
 
 def category_of(directory: str, mol_text: str | None, frags: list) -> str:
-    if directory == "data":
+    if directory == "cluster":
+        return "Clusters"
+    if directory in ("mol", "data"):
         assembled = bool(mol_text and MOL_LINE_RE.search(mol_text))
         if assembled or len(frags) >= 2:
             return "Clusters"
@@ -489,8 +494,20 @@ def export_dir(root: Path, directory: str, structures: Path, out: Path):
     failures = []
     if not folder.is_dir():
         return exported, skipped, failures
+    # Local unit copies listed in units.txt come from mol/ (tools/sync_units.py);
+    # they are exported from mol/, not again from the derived folder.
+    copies = set()
+    units = folder / "units.txt"
+    if units.is_file():
+        for line in units.read_text(encoding="utf-8").splitlines():
+            line = line.split("#", 1)[0].strip()
+            if line:
+                # "stem" or "src_stem dest_stem": both names are unit copies.
+                for word in line.split():
+                    copies.add(word.casefold())
     json_paths = sorted(
-        path for path in folder.glob("*.json") if path.name != "basis.json"
+        path for path in folder.glob("*.json")
+        if path.name != "basis.json" and path.stem.casefold() not in copies
     )
     mol_paths = sorted(folder.glob("*.mol"))
     eval_paths = sorted(folder.glob("*.eval"))
@@ -568,6 +585,8 @@ def export_dir(root: Path, directory: str, structures: Path, out: Path):
     for mol_path in mol_paths:
         if mol_path.stem.casefold() in built_keys:
             continue
+        if mol_path.stem.casefold() in copies:
+            continue  # unit copy from mol/; exported from mol/ instead
         eval_path = eval_by_key.get(mol_path.stem.casefold())
         eval_text = eval_path.read_text(encoding="utf-8", errors="replace") if eval_path else ""
         verdict, _summary, _issues = parse_eval(eval_text)
@@ -596,6 +615,214 @@ def write_version(out: Path) -> str:
     return stamp
 
 
+# Layout before the 2026-12-30 restructure of the SML repository:
+# data/ held the basic molecules and the hydrogen-bond clusters, ATP/ held ATP.
+LEGACY_DIRS = {"data": ("mol", "cluster"), "ATP": ("atp", "mol")}
+# Old directories a moved molecule may take its picture/movie from. sugar/ and
+# med/ did not move, so their files are never taken (mol/sucrose is not
+# sugar/sucrose).
+MEDIA_SOURCES = {
+    "mol": ("data", "protein", "dna", "rna", "atp", "ATP"),
+    "cluster": ("data",),
+    "atp": ("ATP",),
+}
+MEDIA_KINDS = (("images", ".jpg", "jpg"), ("videos", ".mp4", "video"))
+
+
+def _media_files(folder: Path) -> dict:
+    """casefolded file name -> path, for the files directly inside folder."""
+    found = {}
+    if folder.is_dir():
+        for path in sorted(folder.iterdir()):
+            if path.is_file():
+                found.setdefault(path.name.casefold(), path)
+    return found
+
+
+def relocate_media(out: Path, molecules: list, root: Path | None = None) -> None:
+    """Move pictures and movies that were published under an old directory.
+
+    A molecule whose id changed (data/water -> mol/water, data/nma2 ->
+    cluster/NMA2, protein/aa-gly -> mol/aa-gly, ...) keeps its picture and
+    movie: the file published under the old directory and stem is moved to
+    molecules/<kind>/<directory>/<stem> with the new exact spelling.
+    """
+    moved = 0
+    for kind, ext, field in MEDIA_KINDS:
+        base = out / "molecules" / kind
+        if not base.is_dir():
+            continue
+        by_dir = {d.name: _media_files(d) for d in sorted(base.iterdir()) if d.is_dir()}
+        # (directory, stem casefold) of every exported molecule: a file that
+        # belongs to a molecule still exported from that directory stays there.
+        owners = {
+            (r["directory"], r["id"].split("/", 1)[1].casefold()) for r in molecules
+        }
+        # mol/<src> was copied into a derived folder as <dest> (units.txt
+        # "src dest"), e.g. mol/ribofuranose -> rna/ribose: the old derived
+        # picture/movie is named after dest.
+        alias = {}
+        if root is not None:
+            for (directory, dest), source in _unit_sources(root).items():
+                if dest != source.casefold():
+                    alias.setdefault(source.casefold(), []).append((directory, dest))
+        for record in molecules:
+            directory = record["directory"]
+            stem = record["id"].split("/", 1)[1]
+            dest = base / directory / f"{stem}{ext}"
+            if dest.is_file():
+                record[field] = dest.relative_to(out).as_posix()
+                continue
+            want = f"{stem}{ext}".casefold()
+            names = [(directory, stem.casefold())]
+            if directory == "mol":
+                names += alias.get(stem.casefold(), [])
+            source = None
+            # Same directory, different capitalization (nma2 -> NMA2).
+            candidate = by_dir.get(directory, {}).get(want)
+            if candidate is not None and candidate.name != dest.name:
+                source = candidate
+            if source is None:
+                for old in MEDIA_SOURCES.get(directory, ()):
+                    for owner_dir, name in names:
+                        if name != stem.casefold() and owner_dir != old:
+                            continue
+                        if (old, name) in owners:
+                            continue
+                        candidate = by_dir.get(old, {}).get(f"{name}{ext}".casefold())
+                        if candidate is not None:
+                            source = candidate
+                            break
+                    if source is not None:
+                        break
+            if source is None:
+                if not dest.is_file():
+                    record.pop(field, None)
+                continue
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            source.rename(dest)
+            by_dir[source.parent.name].pop(source.name.casefold(), None)
+            by_dir.setdefault(directory, {})[dest.name.casefold()] = dest
+            record[field] = dest.relative_to(out).as_posix()
+            moved += 1
+    print(f"moved {moved} picture/movie files to their new directories")
+
+
+def _unit_sources(root: Path) -> dict:
+    """(derived dir, local stem casefold) -> mol/ stem, from each units.txt."""
+    sources = {}
+    for directory in DIRS:
+        units = root / directory / "units.txt"
+        if directory == "mol" or not units.is_file():
+            continue
+        for line in units.read_text(encoding="utf-8").splitlines():
+            words = line.split("#", 1)[0].split()
+            if words:
+                sources[(directory, words[-1].casefold())] = words[0]
+    return sources
+
+
+def _exact_stem(folder: Path, stem: str) -> str | None:
+    """Stem of folder/<stem>.json with the spelling on disk, or None."""
+    if (folder / f"{stem}.json").is_file():
+        # Trust the directory listing, which keeps the on-disk spelling.
+        for path in folder.iterdir():
+            if path.suffix == ".json" and path.stem.casefold() == stem.casefold():
+                return path.stem
+    return None
+
+
+def write_redirects(root: Path, out: Path, molecules: list, previous_ids: list) -> None:
+    """Map ids published under the old layout to the ids used now.
+
+    The page is addressed by "#<id>" (for example #data/water). Old ids are
+    the ids of the previous molecules/index.json plus the ids that earlier
+    redirects already pointed from. molecules/redirects.json keeps every old
+    id -> new id pair, so links made before the restructure still open the
+    right molecule.
+    """
+    path = out / "molecules" / "redirects.json"
+    old_map = {}
+    if path.is_file():
+        try:
+            old_map = dict(json.loads(path.read_text(encoding="utf-8")).get("redirects") or {})
+        except (OSError, json.JSONDecodeError, AttributeError):
+            old_map = {}
+    new_ids = {record["id"] for record in molecules}
+    by_stem = {}
+    for record in molecules:
+        by_stem.setdefault(record["id"].split("/", 1)[1].casefold(), []).append(record["id"])
+    units = _unit_sources(root)
+    mol_dir = root / "mol"
+
+    def target_for(old_id: str) -> str | None:
+        if "/" not in old_id:
+            return None
+        directory, stem = old_id.split("/", 1)
+        directory = {"ATP": "atp"}.get(directory, directory)
+        if directory in ("protein", "dna", "rna", "atp", "cluster"):
+            source = units.get((directory, stem.casefold()))
+            if source is not None:
+                exact = _exact_stem(mol_dir, source) or source
+                if f"mol/{exact}" in new_ids:
+                    return f"mol/{exact}"
+        candidates = by_stem.get(stem.casefold(), [])
+        if old_id in candidates:
+            return None
+        legacy = {"data": ("mol", "cluster"), "atp": ("atp", "mol")}.get(directory)
+        if legacy:
+            for new_dir in legacy:
+                hit = [c for c in candidates if c.split("/", 1)[0] == new_dir]
+                if len(hit) == 1:
+                    return hit[0]
+        same = [c for c in candidates if c.split("/", 1)[0] == directory]
+        if len(same) == 1:
+            return same[0]
+        mol_hit = [c for c in candidates if c.startswith("mol/")]
+        if len(mol_hit) == 1:
+            return mol_hit[0]
+        if len(candidates) == 1:
+            return candidates[0]
+        return None
+
+    redirects = {}
+    for old_id in list(previous_ids) + list(old_map):
+        if old_id in new_ids:
+            continue
+        target = target_for(old_id)
+        if target is None and old_id in old_map:
+            # Follow an earlier redirect whose target has itself moved.
+            target = old_map[old_id] if old_map[old_id] in new_ids else target_for(old_map[old_id])
+        if target is not None and target != old_id:
+            redirects[old_id] = target
+    path.write_text(
+        json.dumps({"redirects": dict(sorted(redirects.items()))}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"wrote {path} ({len(redirects)} old ids)")
+
+
+def prune_unlisted_media(out: Path, molecules: list) -> None:
+    """Drop pictures and movies that no exported molecule uses any more."""
+    removed = 0
+    for kind, _ext, field in MEDIA_KINDS:
+        base = out / "molecules" / kind
+        if not base.is_dir():
+            continue
+        used = {record[field] for record in molecules if record.get(field)}
+        for folder in sorted(base.iterdir()):
+            if not folder.is_dir():
+                continue
+            for path in sorted(folder.iterdir()):
+                if path.is_file() and path.relative_to(out).as_posix() not in used:
+                    path.unlink()
+                    removed += 1
+            if not any(folder.iterdir()):
+                folder.rmdir()
+    if removed:
+        print(f"removed {removed} picture/movie files no longer listed")
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sml", type=Path, help="path to a local SML checkout")
@@ -607,6 +834,17 @@ def main(argv=None) -> int:
         return 1
     out = args.out.expanduser().resolve()
     structures = out / "molecules" / "structures"
+    previous_ids = []
+    old_index = out / "molecules" / "index.json"
+    if old_index.is_file():
+        try:
+            previous_ids = [
+                str(item.get("id"))
+                for item in json.loads(old_index.read_text(encoding="utf-8")).get("molecules") or []
+                if item.get("id")
+            ]
+        except (OSError, json.JSONDecodeError, AttributeError):
+            previous_ids = []
     if structures.exists():
         shutil.rmtree(structures)
     structures.mkdir(parents=True, exist_ok=True)
@@ -624,6 +862,9 @@ def main(argv=None) -> int:
         "categories": ["All", *CATEGORY_ORDER],
         "molecules": molecules,
     }
+    relocate_media(out, molecules, root)
+    prune_unlisted_media(out, molecules)
+    write_redirects(root, out, molecules, previous_ids)
     index_path = out / "molecules" / "index.json"
     index_path.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
     write_version(out)

@@ -12,11 +12,11 @@ Categories, in menu order:
 
 | Menu | SML directory |
 | --- | --- |
-| CHOPNS | `data/`, except hydrogen-bond assemblies |
+| CHOPNS | `mol/`, the basic molecules built from SMILES |
 | Medicines | `med/` |
-| Clusters | `data/` inputs that assemble fragments with `$MOL` |
+| Clusters | `cluster/`, the hydrogen-bond assemblies |
 | Sugars | `sugar/` |
-| ATP | `ATP/` |
+| ATP | `atp/` |
 | Proteins | `protein/` |
 | RNA | `rna/` |
 | DNA | `dna/` |
@@ -41,6 +41,8 @@ git commit -m "Refresh exported structures"
 git fetch origin main
 git push origin main
 ```
+
+Old links such as `#data/water` or `#ATP/amp` still open the same molecule: `molecules/redirects.json` maps ids from before the `data/` to `mol/` layout change to the current ids. Unit copies that the derived folders (`cluster/`, `protein/`, `dna/`, `rna/`, `atp/`) sync from `mol/` are exported once, from `mol/`. Pictures and movies already published are kept and moved along with their molecule.
 
 The export reads built `*.json` files next to each `*.mol`. It skips an input when SML never wrote that JSON. It does not run SML, and it does not modify the SML checkout. When `{name}.mp4` is present, ffmpeg re-encodes it to `molecules/videos/` at 960×768, H.264, CRF 28, with no audio. A molecule with no movie is still exported; the page simply has no player for it.
 

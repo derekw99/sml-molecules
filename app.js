@@ -947,6 +947,21 @@ async function boot() {
       requested = null;
     }
   }
+  // Ids published before the 2026-12-30 layout change (data/, ATP/, and the
+  // units that moved from protein/, dna/, rna/ into mol/) are mapped to the
+  // current id by molecules/redirects.json.
+  if (requested && !state.molecules.some((item) => item.id === requested)) {
+    try {
+      const redirectUrl = assetVersion ? encodePath("molecules/redirects.json") : "molecules/redirects.json";
+      const response = await fetch(redirectUrl, assetVersion ? undefined : { cache: "no-store" });
+      if (response.ok) {
+        const table = (await response.json()).redirects || {};
+        if (table[requested]) requested = table[requested];
+      }
+    } catch (error) {
+      // Without the table an old id simply falls back to the default molecule.
+    }
+  }
   if (requested && state.molecules.some((item) => item.id === requested)) {
     state.currentId = requested;
     const mol = state.molecules.find((item) => item.id === requested);
