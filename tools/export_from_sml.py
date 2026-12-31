@@ -41,10 +41,11 @@ from rdkit.Chem import Descriptors, rdMolDescriptors
 
 RDLogger.DisableLog("rdApp.*")
 
-DIRS = ("mol", "cluster", "med", "sugar", "atp", "protein", "dna", "rna")
+DIRS = ("mol", "cluster", "med", "sugar", "lipid", "atp", "protein", "dna", "rna")
 CATEGORY_FOR = {
     "med": "Medicines",
     "sugar": "Sugars",
+    "lipid": "Lipids",
     "atp": "ATP",
     "protein": "Proteins",
     "dna": "DNA",
@@ -55,6 +56,7 @@ CATEGORY_ORDER = [
     "Medicines",
     "Clusters",
     "Sugars",
+    "Lipids",
     "ATP",
     "Proteins",
     "RNA",
@@ -765,7 +767,7 @@ def write_redirects(root: Path, out: Path, molecules: list, previous_ids: list) 
             return None
         directory, stem = old_id.split("/", 1)
         directory = {"ATP": "atp"}.get(directory, directory)
-        if directory in ("protein", "dna", "rna", "atp", "cluster"):
+        if directory in ("protein", "dna", "rna", "atp", "cluster", "sugar", "lipid"):
             source = units.get((directory, stem.casefold()))
             if source is not None:
                 exact = _exact_stem(mol_dir, source) or source
