@@ -20,7 +20,7 @@
 
     <main class="landing" id="landing" aria-labelledby="landing-title">
     <section class="landing-summary" aria-labelledby="landing-title">
-      <h2 id="landing-title">The SML model</h2>
+      <h2 id="landing-title">The SML Model</h2>
       <p>SML is a molecular structure builder written entirely in Python. It builds three-dimensional structures from SMILES without depending on RDKit. It also assembles hydrogen-bonded clusters, proteins, nucleic acids, sugars and lipids.</p>
       <p>Each atom is assigned a type based on its element and bonding pattern, and carries a group of unit vectors for its bonds and lone pairs. When an atom is rotated, all of its vectors rotate together as one rigid group. Special variants adjust the basis for particular neighboring atoms or bonding environments, such as a specific bond angle or bond length.</p>
       <p>SML first places the atoms directly using non-iterative basis methods, whose names begin with <code>bas_</code>: placement along bond vectors, placement of rings and ring conformers, and initial setting of dihedral angles. Iterative refinement methods then improve the structure by lowering its energy. The RDOM method, for example, turns rigid groups of atoms about rotatable bonds.</p>
