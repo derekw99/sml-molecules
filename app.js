@@ -1010,6 +1010,7 @@ function currentHash() {
 function reactionRoute(hash) {
   if (hash === "reactions" || hash === "reactions/") return { kind: "index" };
   if (hash === "biochains" || hash === "biochains/") return { kind: "biochains" };
+  if (hash === "biochains/summary" || hash === "biochains/summary/") return { kind: "biochain-summary" };
   if (hash.startsWith("react/")) return { kind: "reaction", id: hash.slice(6).replace(/\/+$/, "") };
   return null;
 }
@@ -1261,11 +1262,15 @@ function navLine(extra) {
   return p;
 }
 
+function reactionSignNote() {
+  return el("p", "rxn-sign", "Energies are the changes from reactants to products, in kJ/mol: a positive value means energy is absorbed (endothermic, e.g. photosynthesis +2882) and a negative value means energy is released (exothermic), and EnergyNonHeat follows the same sign rule.");
+}
+
 async function showReactionIndex() {
   const token = ++rxnState.token;
   setReactionMode(true);
   const view = rxnView;
-  view.replaceChildren(navLine(), el("h2", "rxn-title", "Reactions"));
+  view.replaceChildren(navLine(), el("h2", "rxn-title", "Reactions"), reactionSignNote());
   document.title = "Reactions \u00b7 SML Molecules";
   const index = await loadReactionIndex();
   if (token !== rxnState.token) return;
@@ -1311,6 +1316,10 @@ function showBioChains() {
   const total = lists.reduce((n, list) => n + list.length, 0);
   const fragments = [nav, el("h2", "rxn-title", "BioChains"),
     el("p", "rxn-note", total + " proteins, DNA and RNA chains exported from SML.")];
+  const summary = el("p", "bio-summary-link");
+  summary.append(link("#biochains/summary", "BioChains Summary →"),
+    el("span", null, "How OPT=0 and OPT=1 build chains, diagrams and 3D views of backbone torsions, and evaluation figures."));
+  fragments.push(summary);
   groups.forEach(([dir, title], i) => {
     const list = lists[i];
     const section = el("section", "bio-section");
@@ -1356,16 +1365,17 @@ async function showReaction(id) {
   const token = ++rxnState.token;
   setReactionMode(true);
   const view = rxnView;
-  view.replaceChildren(navLine(), el("p", "rxn-note", "Loading reaction\u2026"));
+  view.replaceChildren(navLine(), reactionSignNote(), el("p", "rxn-note", "Loading reaction\u2026"));
   const rec = await loadReaction(id);
   if (token !== rxnState.token) return;
   if (!rec) {
-    view.replaceChildren(navLine(), el("h2", "rxn-title", "Reaction not found"), el("p", null, "No reaction named " + id + " is published."));
+    view.replaceChildren(navLine(), el("h2", "rxn-title", "Reaction not found"), reactionSignNote(), el("p", null, "No reaction named " + id + " is published."));
     return;
   }
   document.title = rec.title + " \u00b7 SML Molecules";
   const nodes = [navLine()];
   nodes.push(el("h2", "rxn-title", rec.title));
+  nodes.push(reactionSignNote());
   if (rec.description && rec.description.toLowerCase() !== String(rec.title).toLowerCase()) {
     nodes.push(el("p", "rxn-desc", rec.description));
   }
@@ -1443,11 +1453,13 @@ async function fillMolReactions(mol) {
 }
 
 function routeFromHash() {
+  stopBioSummary();
   const route = reactionRoute(currentHash());
   if (route) {
     rxnState.view = route;
     if (route.kind === "index") showReactionIndex();
     else if (route.kind === "biochains") showBioChains();
+    else if (route.kind === "biochain-summary") showBioChainSummary();
     else showReaction(route.id);
     return true;
   }
@@ -1489,6 +1501,7 @@ function installReactionRouting() {
   // Choosing a molecule while a reaction page is open returns to the browser.
   els.results.addEventListener("click", () => {
     if (rxnState.view) {
+      stopBioSummary();
       rxnState.view = null;
       setReactionMode(false);
     }
