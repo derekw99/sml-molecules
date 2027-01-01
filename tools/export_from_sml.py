@@ -152,6 +152,61 @@ def collect_geometry(doc: dict):
     return atoms, bonds, rings
 
 
+_BASIS_TYPES: dict = {}
+_BOND_WORDS = {"1": "single", "2": "double", "3": "triple", "0": "aromatic"}
+
+
+def load_basis_types(root: Path) -> None:
+    """Read the SML basis set (basis.json) so special types can be described."""
+    global _BASIS_TYPES
+    path = root / "basis.json"
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        _BASIS_TYPES = doc.get("basis") or {}
+    except (OSError, ValueError):
+        _BASIS_TYPES = {}
+
+
+def basis_type_description(typ: str) -> str:
+    """Short description of an SML atom type from its basis pattern.
+
+    The pattern lists the bond orders on the atom (1 single, 2 double,
+    3 triple, 0 aromatic) and, after the dash, its lone pairs, e.g.
+    P2:2111-0 -> "tetrahedral P, 1 double + 3 single bonds".
+    """
+    entry = _BASIS_TYPES.get(typ)
+    if not isinstance(entry, dict):
+        return ""
+    blis = str(entry.get("blis") or "")
+    bonds, _, lp = blis.partition("-")
+    elem = str(entry.get("Element") or typ)
+    nb = len(bonds)
+    try:
+        nlp = int(lp)
+    except ValueError:
+        nlp = int(entry.get("nLP") or 0)
+    shape = ""
+    if nb == 6:
+        shape = "octahedral"
+    elif nb == 5:
+        shape = "trigonal-bipyramidal"
+    elif nb == 4:
+        shape = "tetrahedral"
+    elif nb == 3:
+        shape = "pyramidal" if nlp else "planar"
+    elif nb == 2:
+        shape = "bent" if nlp else "linear"
+    parts = []
+    for code in "0231":
+        n = bonds.count(code)
+        if n:
+            parts.append(f"{n} {_BOND_WORDS[code]}")
+    text = f"{shape} {elem}".strip()
+    if parts:
+        text += ", " + " + ".join(parts) + (" bond" if sum(bonds.count(c) for c in "0231") == 1 else " bonds")
+    return text
+
+
 def atom_labels_and_specials(atoms: list) -> tuple[list, list]:
     """SML atom keys, and types that are not the plain element symbol.
 
@@ -167,7 +222,11 @@ def atom_labels_and_specials(atoms: list) -> tuple[list, list]:
         typ = str(atom.get("Type") or "").strip()
         labels.append(key or elem)
         if typ and typ != elem:
-            specials.append({"label": key or elem, "type": typ})
+            item = {"label": key or elem, "type": typ}
+            desc = basis_type_description(typ)
+            if desc:
+                item["desc"] = desc
+            specials.append(item)
     return labels, specials
 
 
@@ -857,6 +916,7 @@ def main(argv=None) -> int:
     parser.add_argument("--out", type=Path, default=Path("."), help="site root to write (default: .)")
     args = parser.parse_args(argv)
     root = args.sml.expanduser().resolve()
+    load_basis_types(root)
     if not root.is_dir():
         print(f"not a directory: {root}", file=sys.stderr)
         return 1

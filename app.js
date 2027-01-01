@@ -375,7 +375,9 @@ function renderSpecials(mol) {
   const list = document.createElement("ul");
   for (const item of items) {
     const li = document.createElement("li");
-    li.textContent = `${item.label}: ${item.type}`;
+    li.textContent = item.desc
+      ? `${item.label} — type ${item.type} (${item.desc})`
+      : `${item.label} — type ${item.type}`;
     list.appendChild(li);
   }
   els.specials.append(heading, list);

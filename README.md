@@ -25,7 +25,7 @@ Search matches a name (case-insensitive, partial) or a SMILES substring (case-se
 
 Coordinates in the SDF files are the ones SML wrote. Formula, molecular weight, atom counts, rings, and chiral-center counts are computed with RDKit from the SMILES. A peptide or polysaccharide sequence is not a chemical SMILES, so those counts come from the built atoms instead.
 
-Atom labels in the 3D view use SML's atom keys (`C1`, `O9`, `H23`), the same names as the eval file. Under the viewer, atoms whose SML type is not the plain element symbol are listed as `N4: N6`. If the checkout has a `.mp4` next to the structure, the page plays a smaller H.264 copy beside the viewer. That movie is where the RDOM caption is shown.
+Atom labels in the 3D view use SML's atom keys (`C1`, `O9`, `H23`), the same names as the eval file. Under the viewer, atoms whose SML type is not the plain element symbol are listed as `N4 — type N6 (planar N, 3 single bonds)`, so the type name cannot be mistaken for an atom name. If the checkout has a `.mp4` next to the structure, the page plays a smaller H.264 copy beside the viewer. That movie is where the RDOM caption is shown.
 
 This repository does not contain SML's source, manuals, or notes.
 
