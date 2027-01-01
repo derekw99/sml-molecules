@@ -1,0 +1,43 @@
+{
+ "id": "hydrogen_peroxide_photolysis",
+ "kind": "reaction",
+ "title": "Hydrogen peroxide photolysis",
+ "description": "photolysis of hydrogen peroxide to two hydroxyl radicals",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "H2O2",
+   "coefficient": 1.0,
+   "id": "mol/hydrogen_peroxide",
+   "source": "mol/hydrogen_peroxide",
+   "name": "hydrogen peroxide"
+  },
+  {
+   "role": "product",
+   "text": "OH",
+   "coefficient": 2.0,
+   "id": null
+  }
+ ],
+ "equation": "H2O2 -> 2 OH",
+ "energy_form": "light",
+ "energy_chg": 210.439,
+ "energy_calc": null,
+ "energy_nonheat": 470.971,
+ "electrons": 0.0,
+ "balanced": null,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML adds the missing hydrogen to the hydroxyl radical: SMILES [OH] builds H2O, so OH has no SML energy",
+ "energy_calc_unavailable": true,
+ "problems": [
+  "product 'OH x 2': not found in the molecule database"
+ ],
+ "form_parameters": {
+  "wavelength_nm": 254.0,
+  "photons": 1.0,
+  "quantum_yield": 1.0,
+  "photon_kj": 470.9707,
+  "threshold_kj": 203.975
+ },
+ "energy_nonheat_origin": "derived: 1 photon(s) / quantum yield 1 x 470.971 kJ/mol"
+}

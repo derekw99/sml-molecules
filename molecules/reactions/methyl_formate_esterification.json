@@ -1,0 +1,55 @@
+{
+ "id": "methyl_formate_esterification",
+ "kind": "reaction",
+ "title": "Methyl formate esterification",
+ "description": "esterification of formic acid with methanol",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "formic acid",
+   "coefficient": 1.0,
+   "id": "mol/formic_acid",
+   "source": "mol/formic_acid",
+   "name": "Formic acid"
+  },
+  {
+   "role": "reactant",
+   "text": "methanol",
+   "coefficient": 1.0,
+   "id": "mol/methanol",
+   "source": "mol/methanol",
+   "name": "methanol"
+  },
+  {
+   "role": "product",
+   "text": "methyl formate",
+   "coefficient": 1.0,
+   "id": "mol/methyl_formate",
+   "source": "mol/methyl_formate",
+   "name": "Methyl formate"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "catalyst",
+   "text": "acid",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "formic acid + methanol -> methyl formate + water",
+ "energy_form": "heat",
+ "energy_chg": -22.565,
+ "energy_calc": 0.207,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 0.000 + dP1..dP5 0.207; excluded dP6 0.000"
+}

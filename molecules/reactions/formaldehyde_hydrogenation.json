@@ -1,0 +1,41 @@
+{
+ "id": "formaldehyde_hydrogenation",
+ "kind": "reaction",
+ "title": "Formaldehyde hydrogenation",
+ "description": "hydrogenation of formaldehyde to methanol",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "formaldehyde",
+   "coefficient": 1.0,
+   "id": "mol/methanal",
+   "source": "mol/methanal",
+   "name": "Methanal"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "methanol",
+   "coefficient": 1.0,
+   "id": "mol/methanol",
+   "source": "mol/methanol",
+   "name": "methanol"
+  }
+ ],
+ "equation": "formaldehyde + H2 -> methanol",
+ "energy_form": "heat",
+ "energy_chg": -91.688,
+ "energy_calc": -109.0,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -109.000 + dP1..dP5 0.000; excluded dP6 0.000"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "photosynthesis/c4/ppdk",
+ "kind": "reaction",
+ "title": "PPDK, pyruvate to PEP",
+ "description": "pyruvate phosphate dikinase",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "pyruvic acid",
+   "coefficient": 1.0,
+   "id": "mol/pyruvic-acid",
+   "source": "mol/pyruvic-acid",
+   "name": "Pyruvic Acid"
+  },
+  {
+   "role": "reactant",
+   "text": "ATP",
+   "coefficient": 1.0,
+   "id": "mol/ATP",
+   "source": "mol/ATP",
+   "name": "Adenosine triphosphate"
+  },
+  {
+   "role": "reactant",
+   "text": "phosphoric acid",
+   "coefficient": 1.0,
+   "id": "mol/phosphoric_acid",
+   "source": "mol/phosphoric_acid",
+   "name": "Phosphoric acid"
+  },
+  {
+   "role": "product",
+   "text": "phosphoenolpyruvate",
+   "coefficient": 1.0,
+   "id": "mol/phosphoenolpyruvate",
+   "source": "mol/phosphoenolpyruvate",
+   "name": "Phosphoenolpyruvate"
+  },
+  {
+   "role": "product",
+   "text": "AMP",
+   "coefficient": 1.0,
+   "id": "mol/AMP-neutral",
+   "source": "mol/AMP-neutral",
+   "name": "Adenosine monophosphate (neutral)"
+  },
+  {
+   "role": "product",
+   "text": "pyrophosphoric acid",
+   "coefficient": 1.0,
+   "id": "mol/pyrophosphoric_acid",
+   "source": "mol/pyrophosphoric_acid",
+   "name": "Pyrophosphoric acid"
+  }
+ ],
+ "equation": "pyruvic acid + ATP + phosphoric acid -> phosphoenolpyruvate + AMP + pyrophosphoric acid",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -66.737,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, pyruvate + ATP + Pi -> PEP + AMP + PPi, pH 7.5, 25 C; +/- 2.4",
+ "energy_g": 8.2,
+ "energy_chg_unavailable": true,
+ "location": "mesophyll",
+ "used_in": [
+  {
+   "id": "photosynthesis/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath)"
+  },
+  {
+   "id": "photosynthesis/cam/day_decarboxylation",
+   "title": "CAM day decarboxylation"
+  }
+ ]
+}

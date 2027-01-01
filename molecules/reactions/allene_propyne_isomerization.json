@@ -1,0 +1,33 @@
+{
+ "id": "allene_propyne_isomerization",
+ "kind": "reaction",
+ "title": "Allene isomerization to propyne",
+ "description": "isomerization of allene to propyne",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "allene",
+   "coefficient": 1.0,
+   "id": "mol/allene",
+   "source": "mol/allene",
+   "name": "Allene"
+  },
+  {
+   "role": "product",
+   "text": "propyne",
+   "coefficient": 1.0,
+   "id": "mol/propyne",
+   "source": "mol/propyne",
+   "name": "propyne"
+  }
+ ],
+ "equation": "allene -> propyne",
+ "energy_form": "heat",
+ "energy_chg": -4.42,
+ "energy_calc": 37.73,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 37.700 + dP1..dP5 0.030; excluded dP6 0.000"
+}

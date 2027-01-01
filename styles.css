@@ -699,3 +699,111 @@ input:focus, select:focus, button:focus-visible, a:focus-visible {
 @media (max-width: 520px) {
   .filters { grid-template-columns: 1fr; }
 }
+
+/* Reactions: molecule-page list, reaction index and reaction pages. */
+.mol-reactions {
+  margin: 14px 0 0;
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.mol-reactions[hidden] { display: none; }
+
+.mol-reactions-title {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--accent);
+}
+
+.mol-reactions-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.mol-reactions-list li { margin: 2px 0; }
+
+.mol-reactions a, .rxn-view a { color: var(--accent); }
+
+.rxn-tag {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+main.layout[hidden], .rxn-view[hidden] { display: none; }
+
+.rxn-view {
+  max-width: 1100px;
+  margin: 16px auto 20px;
+  padding: 16px 20px 20px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.rxn-nav { margin: 0 0 10px; font-size: 14px; }
+.rxn-nav a { color: var(--accent); }
+
+.rxn-title { margin: 0 0 4px; font-size: 22px; }
+
+.rxn-desc, .rxn-kind { margin: 0 0 6px; color: var(--muted); }
+
+.rxn-view h3 { margin: 18px 0 6px; font-size: 17px; }
+.rxn-view h4 { margin: 14px 0 4px; font-size: 15px; }
+
+.rxn-equation {
+  margin: 10px 0;
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.rxn-arrow { padding: 0 4px; }
+
+.rxn-plain { color: var(--ink); }
+
+.rxn-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 4px;
+  font-size: 15px;
+}
+
+.rxn-table th, .rxn-table td {
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.rxn-energy th {
+  width: 42%;
+  color: var(--muted);
+  font-weight: 550;
+}
+
+.rxn-table thead th {
+  color: var(--muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.rxn-table td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.rxn-note { color: var(--muted); font-size: 13px; }
+
+.rxn-scroll { overflow-x: auto; }
+
+.rxn-used, .rxn-others { margin-top: 14px; }
+
+@media (max-width: 860px) {
+  .rxn-view { margin: 10px; padding: 12px; }
+  .rxn-equation { font-size: 16px; }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "steam_reforming",
+ "kind": "reaction",
+ "title": "Methane steam reforming",
+ "description": "steam reforming of methane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "CH4",
+   "coefficient": 1.0,
+   "id": "mol/ch4",
+   "source": "mol/ch4",
+   "name": "methane"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "CO",
+   "coefficient": 1.0,
+   "id": "mol/co",
+   "source": "mol/co",
+   "name": "Carbon monoxide"
+  },
+  {
+   "role": "product",
+   "text": "H2",
+   "coefficient": 3.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "catalyst",
+   "text": "Ni",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "CH4 + water -> CO + 3 H2",
+ "energy_form": "heat",
+ "energy_chg": 205.803,
+ "energy_calc": 206.2,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 206.200 + dP1..dP5 0.000; excluded dP6 -210.559"
+}

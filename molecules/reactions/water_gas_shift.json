@@ -1,0 +1,55 @@
+{
+ "id": "water_gas_shift",
+ "kind": "reaction",
+ "title": "Water-gas shift",
+ "description": "water-gas shift reaction",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "CO",
+   "coefficient": 1.0,
+   "id": "mol/co",
+   "source": "mol/co",
+   "name": "Carbon monoxide"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "CO2",
+   "coefficient": 1.0,
+   "id": "mol/co2",
+   "source": "mol/co2",
+   "name": "Carbon dioxide"
+  },
+  {
+   "role": "product",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "catalyst",
+   "text": "Fe2O3/Cr2O3 or Cu/ZnO",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "CO + water -> CO2 + H2",
+ "energy_form": "heat",
+ "energy_chg": -41.151,
+ "energy_calc": -41.0,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -41.000 + dP1..dP5 0.000; excluded dP6 210.559"
+}

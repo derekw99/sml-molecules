@@ -1,0 +1,52 @@
+{
+ "id": "photosynthesis/c4/ppi_hydrolysis",
+ "kind": "reaction",
+ "title": "Pyrophosphate hydrolysis",
+ "description": "pyrophosphate hydrolysis",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "pyrophosphoric acid",
+   "coefficient": 1.0,
+   "id": "mol/pyrophosphoric_acid",
+   "source": "mol/pyrophosphoric_acid",
+   "name": "Pyrophosphoric acid"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "phosphoric acid",
+   "coefficient": 2.0,
+   "id": "mol/phosphoric_acid",
+   "source": "mol/phosphoric_acid",
+   "name": "Phosphoric acid"
+  }
+ ],
+ "equation": "pyrophosphoric acid + water -> 2 phosphoric acid",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 2.791,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "no literature enthalpy assigned",
+ "energy_chg_unavailable": true,
+ "location": "mesophyll",
+ "used_in": [
+  {
+   "id": "photosynthesis/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath)"
+  },
+  {
+   "id": "photosynthesis/cam/day_decarboxylation",
+   "title": "CAM day decarboxylation"
+  }
+ ]
+}

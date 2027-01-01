@@ -1,0 +1,192 @@
+{
+ "id": "photosynthesis/photosynthesis_CAM",
+ "kind": "composite",
+ "title": "CAM photosynthesis",
+ "description": "CAM photosynthesis (composite of composites)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "photosynthesis/light_reactions",
+   "title": "Light reactions",
+   "kind": "composite",
+   "multiplier": 6.0,
+   "energy_form": "composite",
+   "energy_chg": null,
+   "energy_calc": -213.596,
+   "energy_nonheat": 1387.266,
+   "electrons": 0.0
+  },
+  {
+   "index": 2,
+   "id": "photosynthesis/light/cyclic_photophosphorylation",
+   "title": "Cyclic photophosphorylation (ATP only)",
+   "kind": "reaction",
+   "multiplier": 12.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -14.734,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "thylakoid"
+  },
+  {
+   "index": 3,
+   "id": "photosynthesis/cam/night_fixation",
+   "title": "CAM night CO2 fixation",
+   "kind": "composite",
+   "multiplier": 1.0,
+   "energy_form": "composite",
+   "energy_chg": null,
+   "energy_calc": 2249.686,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "night"
+  },
+  {
+   "index": 4,
+   "id": "photosynthesis/cam/day_decarboxylation",
+   "title": "CAM day decarboxylation",
+   "kind": "composite",
+   "multiplier": 1.0,
+   "energy_form": "composite",
+   "energy_chg": null,
+   "energy_calc": -2072.881,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day"
+  },
+  {
+   "index": 5,
+   "id": "photosynthesis/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P)",
+   "kind": "composite",
+   "multiplier": 2.0,
+   "energy_form": "composite",
+   "energy_chg": null,
+   "energy_calc": 2111.09,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0
+  },
+  {
+   "index": 6,
+   "id": "photosynthesis/calvin/glucose_formation",
+   "title": "Glucose formation from 2 G3P (lumped)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -58.319,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "Carbon dioxide",
+   "coefficient": 6.0,
+   "id": "mol/co2",
+   "source": "mol/co2"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 6.0,
+   "id": "mol/water",
+   "source": "mol/water"
+  },
+  {
+   "role": "product",
+   "text": "alpha D-Glucose",
+   "coefficient": 1.0,
+   "id": "mol/glucose",
+   "source": "mol/glucose"
+  },
+  {
+   "role": "product",
+   "text": "Oxygen",
+   "coefficient": 6.0,
+   "id": "mol/O2",
+   "source": "mol/O2"
+  }
+ ],
+ "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
+ "energy_chg": null,
+ "energy_calc": 2882.287,
+ "energy_nonheat": 8323.596,
+ "nonheat_by_form": {
+  "light": 8323.596
+ },
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "subtotals": {
+  "phase": [
+   {
+    "group": "day",
+    "steps": 22,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 632.601,
+    "energy_calc_partial": false,
+    "energy_nonheat": 8323.596,
+    "electrons": 0.0
+   },
+   {
+    "group": "night",
+    "steps": 4,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 2249.686,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ],
+  "location": [
+   {
+    "group": "thylakoid",
+    "steps": 3,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -3432.414,
+    "energy_calc_partial": false,
+    "energy_nonheat": 4222.114,
+    "electrons": -24.0
+   },
+   {
+    "group": "stroma",
+    "steps": 15,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 6137.896,
+    "energy_calc_partial": false,
+    "energy_nonheat": 4101.482,
+    "electrons": 24.0
+   },
+   {
+    "group": "cytosol",
+    "steps": 5,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 587.591,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   },
+   {
+    "group": "chloroplast",
+    "steps": 3,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -410.785,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "photosynthesis/c4/pep_carboxylase",
+ "kind": "reaction",
+ "title": "PEP carboxylase",
+ "description": "PEP carboxylase",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "phosphoenolpyruvate",
+   "coefficient": 1.0,
+   "id": "mol/phosphoenolpyruvate",
+   "source": "mol/phosphoenolpyruvate",
+   "name": "Phosphoenolpyruvate"
+  },
+  {
+   "role": "reactant",
+   "text": "bicarbonate",
+   "coefficient": 1.0,
+   "id": "mol/bicarbonate",
+   "source": "mol/bicarbonate",
+   "name": "Bicarbonate"
+  },
+  {
+   "role": "product",
+   "text": "OAA",
+   "coefficient": 1.0,
+   "id": "mol/oxaloacetic_acid",
+   "source": "mol/oxaloacetic_acid",
+   "name": "Oxaloacetic acid"
+  },
+  {
+   "role": "product",
+   "text": "H2PO4-",
+   "coefficient": 1.0,
+   "id": "mol/dihydrogen_phosphate",
+   "source": "mol/dihydrogen_phosphate",
+   "name": "Dihydrogen phosphate"
+  }
+ ],
+ "equation": "phosphoenolpyruvate + bicarbonate -> OAA + H2PO4-",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 204.729,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "eQuilibrator cannot estimate this reaction: uncertainty too high",
+ "energy_chg_unavailable": true,
+ "location": "mesophyll",
+ "used_in": [
+  {
+   "id": "photosynthesis/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath)"
+  },
+  {
+   "id": "photosynthesis/cam/night_fixation",
+   "title": "CAM night CO2 fixation"
+  }
+ ]
+}

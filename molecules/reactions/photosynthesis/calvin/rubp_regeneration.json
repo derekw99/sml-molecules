@@ -1,0 +1,67 @@
+{
+ "id": "photosynthesis/calvin/rubp_regeneration",
+ "kind": "reaction",
+ "title": "RuBP regeneration from 10 G3P (lumped)",
+ "description": "RuBP regeneration from 10 G3P (lumped)",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "G3P",
+   "coefficient": 10.0,
+   "id": "mol/glyceraldehyde_3-phosphate",
+   "source": "mol/glyceraldehyde_3-phosphate",
+   "name": "D-Glyceraldehyde 3-phosphate"
+  },
+  {
+   "role": "reactant",
+   "text": "ATP",
+   "coefficient": 6.0,
+   "id": "mol/ATP",
+   "source": "mol/ATP",
+   "name": "Adenosine triphosphate"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 4.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "RuBP",
+   "coefficient": 6.0,
+   "id": "mol/ribulose_1_5_bisphosphate",
+   "source": "mol/ribulose_1_5_bisphosphate",
+   "name": "D-Ribulose 1,5-bisphosphate"
+  },
+  {
+   "role": "product",
+   "text": "ADP",
+   "coefficient": 6.0,
+   "id": "mol/ADP",
+   "source": "mol/ADP",
+   "name": "Adenosine diphosphate"
+  },
+  {
+   "role": "product",
+   "text": "phosphoric acid",
+   "coefficient": 4.0,
+   "id": "mol/phosphoric_acid",
+   "source": "mol/phosphoric_acid",
+   "name": "Phosphoric acid"
+  }
+ ],
+ "equation": "10 G3P + 6 ATP + 4 water -> 6 RuBP + 6 ADP + 4 phosphoric acid",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -54.055,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "lumped regeneration; no single literature value is assigned",
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma"
+}

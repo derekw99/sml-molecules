@@ -1,0 +1,71 @@
+{
+ "id": "photosynthesis/light/psi_nadp_reduction",
+ "kind": "reaction",
+ "title": "PSI NADP+ reduction (700 nm)",
+ "description": "PSI: NADP+ reduction driven by 700 nm light",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "NADP+",
+   "coefficient": 2.0,
+   "id": "mol/NADP",
+   "source": "mol/NADP",
+   "name": "NADP+"
+  },
+  {
+   "role": "reactant",
+   "text": "hydronium",
+   "coefficient": 2.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  },
+  {
+   "role": "reactant",
+   "text": "e-",
+   "coefficient": 4.0,
+   "electron": true,
+   "id": null
+  },
+  {
+   "role": "product",
+   "text": "NADPH",
+   "coefficient": 2.0,
+   "id": "mol/NADPH",
+   "source": "mol/NADPH",
+   "name": "NADPH"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 2.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  }
+ ],
+ "equation": "2 NADP+ + 2 hydronium + 4 e- -> 2 NADPH + 2 water",
+ "energy_form": "light",
+ "energy_chg": null,
+ "energy_calc": 329.006,
+ "energy_nonheat": 683.58,
+ "electrons": 4.0,
+ "balanced": true,
+ "energy_chg_note": "no literature enthalpy is assigned to this half-reaction written with H3O+ and free electrons",
+ "energy_chg_unavailable": true,
+ "form_parameters": {
+  "wavelength_nm": 700.0,
+  "photons": 4.0,
+  "quantum_yield": 1.0,
+  "photon_kj": 170.8951
+ },
+ "energy_nonheat_origin": "derived: 4 photon(s) / quantum yield 1 x 170.895 kJ/mol",
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/light_reactions",
+   "title": "Light reactions"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "photosynthesis/cam/day_decarboxylation",
+ "kind": "composite",
+ "title": "CAM day decarboxylation",
+ "description": "CAM daytime decarboxylation and PEP regeneration (composite)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "photosynthesis/c4/malate_decarboxylation",
+   "title": "Malate decarboxylation (NADP-malic enzyme)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -277.016,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "cytosol"
+  },
+  {
+   "index": 2,
+   "id": "photosynthesis/c4/ppdk",
+   "title": "PPDK, pyruvate to PEP",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -66.737,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "chloroplast"
+  },
+  {
+   "index": 3,
+   "id": "photosynthesis/c4/ppi_hydrolysis",
+   "title": "Pyrophosphate hydrolysis",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 2.791,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "chloroplast"
+  },
+  {
+   "index": 4,
+   "id": "photosynthesis/c4/adenylate_kinase",
+   "title": "Adenylate kinase",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -4.518,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "chloroplast"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "Adenosine triphosphate",
+   "coefficient": 12.0,
+   "id": "mol/ATP",
+   "source": "mol/ATP"
+  },
+  {
+   "role": "reactant",
+   "text": "Malic Acid",
+   "coefficient": 6.0,
+   "id": "mol/malic-acid",
+   "source": "mol/malic-acid"
+  },
+  {
+   "role": "reactant",
+   "text": "NADP+",
+   "coefficient": 6.0,
+   "id": "mol/NADP",
+   "source": "mol/NADP"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 12.0,
+   "id": "mol/water",
+   "source": "mol/water"
+  },
+  {
+   "role": "product",
+   "text": "Adenosine diphosphate",
+   "coefficient": 12.0,
+   "id": "mol/ADP",
+   "source": "mol/ADP"
+  },
+  {
+   "role": "product",
+   "text": "Carbon dioxide",
+   "coefficient": 6.0,
+   "id": "mol/co2",
+   "source": "mol/co2"
+  },
+  {
+   "role": "product",
+   "text": "Hydronium",
+   "coefficient": 6.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium"
+  },
+  {
+   "role": "product",
+   "text": "NADPH",
+   "coefficient": 6.0,
+   "id": "mol/NADPH",
+   "source": "mol/NADPH"
+  },
+  {
+   "role": "product",
+   "text": "Phosphoenolpyruvate",
+   "coefficient": 6.0,
+   "id": "mol/phosphoenolpyruvate",
+   "source": "mol/phosphoenolpyruvate"
+  },
+  {
+   "role": "product",
+   "text": "Phosphoric acid",
+   "coefficient": 6.0,
+   "id": "mol/phosphoric_acid",
+   "source": "mol/phosphoric_acid"
+  }
+ ],
+ "equation": "12 Adenosine triphosphate + 6 Malic Acid + 6 NADP+ + 12 water -> 12 Adenosine diphosphate + 6 Carbon dioxide + 6 Hydronium + 6 NADPH + 6 Phosphoenolpyruvate + 6 Phosphoric acid",
+ "energy_chg": null,
+ "energy_calc": -2072.881,
+ "energy_nonheat": 0.0,
+ "nonheat_by_form": {},
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "subtotals": {
+  "phase": [
+   {
+    "group": "day",
+    "steps": 4,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -2072.881,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ],
+  "location": [
+   {
+    "group": "cytosol",
+    "steps": 1,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -1662.096,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   },
+   {
+    "group": "chloroplast",
+    "steps": 3,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -410.785,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ]
+ },
+ "used_in": [
+  {
+   "id": "photosynthesis/photosynthesis_CAM",
+   "title": "CAM photosynthesis"
+  }
+ ]
+}

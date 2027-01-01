@@ -830,6 +830,27 @@ def prune_unlisted_media(out: Path, molecules: list) -> None:
         print(f"removed {removed} picture/movie files no longer listed")
 
 
+def export_site_reactions(root: Path, out: Path, site_ids: set) -> None:
+    """Write molecules/reactions.json and molecules/reactions/<id>.json from react/**/*.rea.
+
+    Uses tools/export_reactions.py next to this file, which reuses the SML
+    checkout's tools/rxn_energy.py parser. A failure here is reported but does
+    not undo the molecule export.
+    """
+    helper = Path(__file__).resolve().parent / "export_reactions.py"
+    if not helper.is_file():
+        print("reactions: tools/export_reactions.py is missing; reactions not exported")
+        return
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("export_reactions", helper)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        module.export_reactions(root, out, set(site_ids))
+    except Exception as exc:
+        print(f"reactions: export failed: {exc}")
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sml", type=Path, help="path to a local SML checkout")
@@ -874,6 +895,7 @@ def main(argv=None) -> int:
     write_redirects(root, out, molecules, previous_ids)
     index_path = out / "molecules" / "index.json"
     index_path.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
+    export_site_reactions(root, out, {item["id"] for item in molecules})
     write_version(out)
     counts = Counter(item["category"] for item in molecules)
     print(f"wrote {len(molecules)} molecules to {index_path}")

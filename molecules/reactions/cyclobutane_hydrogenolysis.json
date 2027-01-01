@@ -1,0 +1,41 @@
+{
+ "id": "cyclobutane_hydrogenolysis",
+ "kind": "reaction",
+ "title": "Cyclobutane hydrogenolysis",
+ "description": "hydrogenolysis of cyclobutane to n-butane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "cyclobutane",
+   "coefficient": 1.0,
+   "id": "mol/cyclobutane",
+   "source": "mol/cyclobutane",
+   "name": "Cyclobutane"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "n-butane",
+   "coefficient": 1.0,
+   "id": "mol/butane",
+   "source": "mol/butane",
+   "name": "butane"
+  }
+ ],
+ "equation": "cyclobutane + H2 -> n-butane",
+ "energy_form": "heat",
+ "energy_chg": -153.41,
+ "energy_calc": -66.64,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -65.800 + dP1..dP5 -0.840; excluded dP6 0.000"
+}

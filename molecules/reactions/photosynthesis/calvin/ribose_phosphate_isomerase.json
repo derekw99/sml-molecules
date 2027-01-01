@@ -1,0 +1,43 @@
+{
+ "id": "photosynthesis/calvin/ribose_phosphate_isomerase",
+ "kind": "reaction",
+ "title": "Isomerase, R5P to Ru5P",
+ "description": "ribose-5-phosphate isomerase: R5P to Ru5P",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "R5P",
+   "coefficient": 1.0,
+   "id": "mol/ribose_5-phosphate",
+   "source": "mol/ribose_5-phosphate",
+   "name": "D-Ribose 5-phosphate"
+  },
+  {
+   "role": "product",
+   "text": "Ru5P",
+   "coefficient": 1.0,
+   "id": "mol/ribulose_5-phosphate",
+   "source": "mol/ribulose_5-phosphate",
+   "name": "D-Ribulose 5-phosphate"
+  }
+ ],
+ "equation": "R5P -> Ru5P",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -14.005,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator 3.0 estimate of dG'0, pH 7.5, 25 C; +/- 2.1",
+ "energy_g": 1.6,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P)"
+  }
+ ]
+}

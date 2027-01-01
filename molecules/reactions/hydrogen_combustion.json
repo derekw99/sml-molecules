@@ -1,0 +1,41 @@
+{
+ "id": "hydrogen_combustion",
+ "kind": "reaction",
+ "title": "Hydrogen combustion",
+ "description": "combustion of hydrogen",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "reactant",
+   "text": "O2",
+   "coefficient": 0.5,
+   "id": "mol/O2",
+   "source": "mol/O2",
+   "name": "Oxygen"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  }
+ ],
+ "equation": "H2 + 0.5 O2 -> water",
+ "energy_form": "heat",
+ "energy_chg": -241.805,
+ "energy_calc": -241.8,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -241.800 + dP1..dP5 0.000; excluded dP6 0.000"
+}

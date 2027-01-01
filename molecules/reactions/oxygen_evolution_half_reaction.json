@@ -1,0 +1,57 @@
+{
+ "id": "oxygen_evolution_half_reaction",
+ "kind": "reaction",
+ "title": "Oxygen evolution half-reaction",
+ "description": "oxygen evolution half-reaction: oxidation of water",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "O2",
+   "coefficient": 0.5,
+   "id": "mol/O2",
+   "source": "mol/O2",
+   "name": "Oxygen"
+  },
+  {
+   "role": "product",
+   "text": "H+",
+   "coefficient": 2.0,
+   "id": null
+  },
+  {
+   "role": "product",
+   "text": "e-",
+   "coefficient": 2.0,
+   "electron": true,
+   "id": null
+  }
+ ],
+ "equation": "water -> 0.5 O2 + 2 H+ + 2 e-",
+ "energy_form": "electric",
+ "energy_chg": null,
+ "energy_calc": null,
+ "energy_nonheat": 237.161,
+ "electrons": -2.0,
+ "balanced": null,
+ "energy_chg_note": "half-reaction with aqueous H+; not a gas-phase enthalpy",
+ "energy_calc_note": "H+ is not in the molecule library; SMILES [H+] builds H2+",
+ "energy_chg_unavailable": true,
+ "energy_calc_unavailable": true,
+ "problems": [
+  "product 'H+ x 2': not found in the molecule database"
+ ],
+ "form_parameters": {
+  "potential_V": -1.229,
+  "potential_kind": "electrode",
+  "n": 2.0
+ },
+ "energy_nonheat_origin": "derived: -n F E with n = 2, E = -1.229 V"
+}

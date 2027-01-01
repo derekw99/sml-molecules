@@ -1,0 +1,3152 @@
+{
+ "count": 80,
+ "reactions": [
+  {
+   "id": "photosynthesis/calvin/bpg_reduction",
+   "title": "1,3-BPG reduction to G3P (NADPH)",
+   "kind": "reaction",
+   "equation": "1,3-BPG + NADPH + hydronium -> G3P + NADP+ + phosphoric acid + water",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "butadiene_hydrogenation",
+   "title": "1,3-Butadiene hydrogenation",
+   "kind": "reaction",
+   "equation": "1,3-butadiene + 2 H2 -> n-butane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "butene_isomerization",
+   "title": "1-Butene isomerization to trans-2-butene",
+   "kind": "reaction",
+   "equation": "1-butene -> trans-2-butene",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/calvin/pga_kinase",
+   "title": "3-PGA kinase (ATP)",
+   "kind": "reaction",
+   "equation": "3-PGA + ATP -> 1,3-BPG + ADP",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "acetylene_full_hydrogenation",
+   "title": "Acetylene hydrogenation to ethane",
+   "kind": "reaction",
+   "equation": "acetylene + 2 H2 -> ethane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "acetylene_hydrogenation",
+   "title": "Acetylene hydrogenation to ethylene",
+   "kind": "reaction",
+   "equation": "acetylene + H2 -> ethylene",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/c4/adenylate_kinase",
+   "title": "Adenylate kinase",
+   "kind": "reaction",
+   "equation": "AMP + ATP -> 2 ADP",
+   "energy_form": "heat",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "photosynthesis/calvin/aldolase_sbp",
+   "title": "Aldolase, DHAP + E4P to S1,7BP",
+   "kind": "reaction",
+   "equation": "DHAP + E4P -> S1,7BP",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/calvin/aldolase_fbp",
+   "title": "Aldolase, DHAP + G3P to F1,6BP",
+   "kind": "reaction",
+   "equation": "DHAP + G3P -> F1,6BP",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "allene_propyne_isomerization",
+   "title": "Allene isomerization to propyne",
+   "kind": "reaction",
+   "equation": "allene -> propyne",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "benzene_homodesmotic",
+   "title": "Benzene homodesmotic stabilization",
+   "kind": "reaction",
+   "equation": "benzene + 3 ethylene -> 3 1,3-butadiene",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "benzene_hydrogenation",
+   "title": "Benzene hydrogenation",
+   "kind": "reaction",
+   "equation": "benzene + 3 H2 -> cyclohexane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "benzene_isodesmic",
+   "title": "Benzene isodesmic stabilization",
+   "kind": "reaction",
+   "equation": "benzene + 3 ethane -> cyclohexane + 3 ethylene",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/photosynthesis_C3",
+   "title": "C3 photosynthesis",
+   "kind": "composite",
+   "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
+   "energy_form": "composite",
+   "group": "photosynthesis"
+  },
+  {
+   "id": "photosynthesis/photosynthesis_C4",
+   "title": "C4 photosynthesis",
+   "kind": "composite",
+   "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
+   "energy_form": "composite",
+   "group": "photosynthesis"
+  },
+  {
+   "id": "photosynthesis/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath)",
+   "kind": "composite",
+   "equation": "12 Adenosine triphosphate + 12 water -> 12 Adenosine diphosphate + 12 Phosphoric acid",
+   "energy_form": "composite",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "photosynthesis/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P)",
+   "kind": "composite",
+   "equation": "9 Adenosine triphosphate + 3 Carbon dioxide + 6 Hydronium + 6 NADPH -> 9 Adenosine diphosphate + D-Glyceraldehyde 3-phosphate + 6 NADP+ + 8 Phosphoric acid + water",
+   "energy_form": "composite",
+   "group": "photosynthesis"
+  },
+  {
+   "id": "photosynthesis/cam/day_decarboxylation",
+   "title": "CAM day decarboxylation",
+   "kind": "composite",
+   "equation": "12 Adenosine triphosphate + 6 Malic Acid + 6 NADP+ + 12 water -> 12 Adenosine diphosphate + 6 Carbon dioxide + 6 Hydronium + 6 NADPH + 6 Phosphoenolpyruvate + 6 Phosphoric acid",
+   "energy_form": "composite",
+   "group": "photosynthesis/cam"
+  },
+  {
+   "id": "photosynthesis/cam/night_fixation",
+   "title": "CAM night CO2 fixation",
+   "kind": "composite",
+   "equation": "6 Carbon dioxide + 6 Hydronium + 6 NADPH + 6 Phosphoenolpyruvate -> 6 Malic Acid + 6 NADP+ + 6 Phosphoric acid",
+   "energy_form": "composite",
+   "group": "photosynthesis/cam"
+  },
+  {
+   "id": "photosynthesis/photosynthesis_CAM",
+   "title": "CAM photosynthesis",
+   "kind": "composite",
+   "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
+   "energy_form": "composite",
+   "group": "photosynthesis"
+  },
+  {
+   "id": "carbon_monoxide_combustion",
+   "title": "Carbon monoxide combustion",
+   "kind": "reaction",
+   "equation": "CO + 0.5 O2 -> CO2",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/c4/co2_hydration",
+   "title": "CO2 hydration to bicarbonate",
+   "kind": "reaction",
+   "equation": "CO2 + 2 water -> bicarbonate + hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "photosynthesis/light/cyclic_photophosphorylation",
+   "title": "Cyclic photophosphorylation (ATP only)",
+   "kind": "reaction",
+   "equation": "ADP + phosphoric acid -> ATP + water",
+   "energy_form": "heat",
+   "group": "photosynthesis/light"
+  },
+  {
+   "id": "cyclobutane_hydrogenolysis",
+   "title": "Cyclobutane hydrogenolysis",
+   "kind": "reaction",
+   "equation": "cyclobutane + H2 -> n-butane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "cyclobutane_isomerization",
+   "title": "Cyclobutane isomerization to 1-butene",
+   "kind": "reaction",
+   "equation": "cyclobutane -> 1-butene",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "cyclohexene_hydrogenation",
+   "title": "Cyclohexene hydrogenation",
+   "kind": "reaction",
+   "equation": "cyclohexene + H2 -> cyclohexane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "cyclopentane_hydrogenolysis",
+   "title": "Cyclopentane hydrogenolysis",
+   "kind": "reaction",
+   "equation": "cyclopentane + H2 -> n-pentane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "cyclopropane_hydrogenolysis",
+   "title": "Cyclopropane hydrogenolysis",
+   "kind": "reaction",
+   "equation": "cyclopropane + H2 -> propane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "cyclopropane_isomerization",
+   "title": "Cyclopropane isomerization to propene",
+   "kind": "reaction",
+   "equation": "cyclopropane -> propene",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "diels_alder_cyclohexene",
+   "title": "Diels-Alder butadiene + ethylene",
+   "kind": "reaction",
+   "equation": "1,3-butadiene + ethylene -> cyclohexene",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/calvin/ribulose_phosphate_epimerase",
+   "title": "Epimerase, Xu5P to Ru5P",
+   "kind": "reaction",
+   "equation": "Xu5P -> Ru5P",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "ethane_combustion",
+   "title": "Ethane combustion",
+   "kind": "reaction",
+   "equation": "C2H6 + 3.5 O2 -> 2 CO2 + 3 water",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "ethanol_dimethyl_ether_isomerization",
+   "title": "Ethanol isomerization to dimethyl ether",
+   "kind": "reaction",
+   "equation": "ethanol -> dimethyl ether",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "ethylene_epoxidation",
+   "title": "Ethylene epoxidation",
+   "kind": "reaction",
+   "equation": "ethylene + 0.5 O2 -> ethylene oxide",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "ethylene_hydration",
+   "title": "Ethylene hydration",
+   "kind": "reaction",
+   "equation": "ethylene + water -> ethanol",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "ethylene_hydrogenation",
+   "title": "Ethylene hydrogenation",
+   "kind": "reaction",
+   "equation": "ethylene + H2 -> ethane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "ethylene_oxide_isomerization",
+   "title": "Ethylene oxide isomerization to acetaldehyde",
+   "kind": "reaction",
+   "equation": "ethylene oxide -> acetaldehyde",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/calvin/fructose_bisphosphatase",
+   "title": "FBPase, F1,6BP to F6P",
+   "kind": "reaction",
+   "equation": "F1,6BP + water -> F6P + phosphoric acid",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "formaldehyde_hydrogenation",
+   "title": "Formaldehyde hydrogenation",
+   "kind": "reaction",
+   "equation": "formaldehyde + H2 -> methanol",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "formaldehyde_photodissociation",
+   "title": "Formaldehyde photodissociation (molecular channel)",
+   "kind": "reaction",
+   "equation": "formaldehyde -> H2 + CO",
+   "energy_form": "light",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/calvin/glucose_formation",
+   "title": "Glucose formation from 2 G3P (lumped)",
+   "kind": "reaction",
+   "equation": "2 G3P + 2 water -> glucose + 2 phosphoric acid",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/c4/phosphate_protonation",
+   "title": "H2PO4- protonation",
+   "kind": "reaction",
+   "equation": "H2PO4- + hydronium -> phosphoric acid + water",
+   "energy_form": "heat",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "haber_bosch",
+   "title": "Haber-Bosch ammonia synthesis",
+   "kind": "reaction",
+   "equation": "N2 + 3 H2 -> 2 ammonia",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "hydrogen_combustion",
+   "title": "Hydrogen combustion",
+   "kind": "reaction",
+   "equation": "H2 + 0.5 O2 -> water",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "hydrogen_electrode_half_reaction",
+   "title": "Hydrogen electrode half-reaction",
+   "kind": "reaction",
+   "equation": "2 H+ + 2 e- -> H2",
+   "energy_form": "electric",
+   "group": ""
+  },
+  {
+   "id": "hydrogen_peroxide_photolysis",
+   "title": "Hydrogen peroxide photolysis",
+   "kind": "reaction",
+   "equation": "H2O2 -> 2 OH",
+   "energy_form": "light",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/calvin/ribose_phosphate_isomerase",
+   "title": "Isomerase, R5P to Ru5P",
+   "kind": "reaction",
+   "equation": "R5P -> Ru5P",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "ketene_hydration",
+   "title": "Ketene hydration",
+   "kind": "reaction",
+   "equation": "ketene + water -> acetic acid",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/light_reactions",
+   "title": "Light reactions",
+   "kind": "composite",
+   "equation": "3 Adenosine diphosphate + 2 NADP+ + 3 Phosphoric acid + water -> 3 Adenosine triphosphate + 2 Hydronium + 2 NADPH + Oxygen",
+   "energy_form": "composite",
+   "group": "photosynthesis"
+  },
+  {
+   "id": "photosynthesis/c4/malate_decarboxylation",
+   "title": "Malate decarboxylation (NADP-malic enzyme)",
+   "kind": "reaction",
+   "equation": "malic acid + NADP+ + water -> pyruvic acid + CO2 + NADPH + hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "methane_combustion",
+   "title": "Methane combustion",
+   "kind": "reaction",
+   "equation": "CH4 + 2 O2 -> CO2 + 2 water",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "steam_reforming",
+   "title": "Methane steam reforming",
+   "kind": "reaction",
+   "equation": "CH4 + water -> CO + 3 H2",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "methanol_combustion",
+   "title": "Methanol combustion",
+   "kind": "reaction",
+   "equation": "methanol + 1.5 O2 -> CO2 + 2 water",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "methanol_synthesis",
+   "title": "Methanol synthesis",
+   "kind": "reaction",
+   "equation": "CO + 2 H2 -> methanol",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "methyl_acetate_esterification",
+   "title": "Methyl acetate esterification",
+   "kind": "reaction",
+   "equation": "acetic acid + methanol -> methyl acetate + water",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "methyl_formate_esterification",
+   "title": "Methyl formate esterification",
+   "kind": "reaction",
+   "equation": "formic acid + methanol -> methyl formate + water",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "butane_isomerization",
+   "title": "n-Butane isomerization to isobutane",
+   "kind": "reaction",
+   "equation": "n-butane -> isobutane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "pentane_isomerization",
+   "title": "n-Pentane isomerization to neopentane",
+   "kind": "reaction",
+   "equation": "n-pentane -> neopentane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "no2_photolysis",
+   "title": "NO2 photolysis",
+   "kind": "reaction",
+   "equation": "NO2 -> NO + O",
+   "energy_form": "light",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/c4/oaa_to_malate",
+   "title": "OAA reduction to malate (NADPH)",
+   "kind": "reaction",
+   "equation": "OAA + NADPH + hydronium -> malic acid + NADP+ + water",
+   "energy_form": "heat",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "oxygen_evolution_half_reaction",
+   "title": "Oxygen evolution half-reaction",
+   "kind": "reaction",
+   "equation": "water -> 0.5 O2 + 2 H+ + 2 e-",
+   "energy_form": "electric",
+   "group": ""
+  },
+  {
+   "id": "ozone_photolysis",
+   "title": "Ozone photolysis",
+   "kind": "reaction",
+   "equation": "O3 -> O2 + O",
+   "energy_form": "light",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/c4/pep_carboxylase",
+   "title": "PEP carboxylase",
+   "kind": "reaction",
+   "equation": "phosphoenolpyruvate + bicarbonate -> OAA + H2PO4-",
+   "energy_form": "heat",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "photosynthesis/light/photophosphorylation",
+   "title": "Photophosphorylation (ATP synthase)",
+   "kind": "reaction",
+   "equation": "ADP + phosphoric acid -> ATP + water",
+   "energy_form": "heat",
+   "group": "photosynthesis/light"
+  },
+  {
+   "id": "photosynthesis/c4/ppdk",
+   "title": "PPDK, pyruvate to PEP",
+   "kind": "reaction",
+   "equation": "pyruvic acid + ATP + phosphoric acid -> phosphoenolpyruvate + AMP + pyrophosphoric acid",
+   "energy_form": "heat",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "photosynthesis/calvin/phosphoribulokinase",
+   "title": "PRK, Ru5P + ATP to RuBP",
+   "kind": "reaction",
+   "equation": "Ru5P + ATP -> RuBP + ADP",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "propanal_acetone_isomerization",
+   "title": "Propanal isomerization to acetone",
+   "kind": "reaction",
+   "equation": "propanal -> acetone",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "propene_hydrogenation",
+   "title": "Propene hydrogenation",
+   "kind": "reaction",
+   "equation": "propene + H2 -> propane",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/light/psi_nadp_reduction",
+   "title": "PSI NADP+ reduction (700 nm)",
+   "kind": "reaction",
+   "equation": "2 NADP+ + 2 hydronium + 4 e- -> 2 NADPH + 2 water",
+   "energy_form": "light",
+   "group": "photosynthesis/light"
+  },
+  {
+   "id": "photosynthesis/light/psii_water_oxidation",
+   "title": "PSII water oxidation (680 nm)",
+   "kind": "reaction",
+   "equation": "6 water -> O2 + 4 hydronium + 4 e-",
+   "energy_form": "light",
+   "group": "photosynthesis/light"
+  },
+  {
+   "id": "photosynthesis/c4/ppi_hydrolysis",
+   "title": "Pyrophosphate hydrolysis",
+   "kind": "reaction",
+   "equation": "pyrophosphoric acid + water -> 2 phosphoric acid",
+   "energy_form": "heat",
+   "group": "photosynthesis/c4"
+  },
+  {
+   "id": "photosynthesis/calvin/rubisco",
+   "title": "RuBisCO carboxylation",
+   "kind": "reaction",
+   "equation": "RuBP + CO2 + water -> 2 3-PGA",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/calvin/rubp_regeneration",
+   "title": "RuBP regeneration from 10 G3P (lumped)",
+   "kind": "reaction",
+   "equation": "10 G3P + 6 ATP + 4 water -> 6 RuBP + 6 ADP + 4 phosphoric acid",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "sabatier",
+   "title": "Sabatier CO2 methanation",
+   "kind": "reaction",
+   "equation": "CO2 + 4 H2 -> CH4 + 2 water",
+   "energy_form": "heat",
+   "group": ""
+  },
+  {
+   "id": "photosynthesis/calvin/sedoheptulose_bisphosphatase",
+   "title": "SBPase, S1,7BP to S7P",
+   "kind": "reaction",
+   "equation": "S1,7BP + water -> S7P + phosphoric acid",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/calvin/triose_phosphate_isomerase",
+   "title": "TPI, G3P to DHAP",
+   "kind": "reaction",
+   "equation": "G3P -> DHAP",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/calvin/transketolase_f6p",
+   "title": "Transketolase, F6P + G3P to E4P + Xu5P",
+   "kind": "reaction",
+   "equation": "F6P + G3P -> E4P + Xu5P",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/calvin/transketolase_s7p",
+   "title": "Transketolase, S7P + G3P to Xu5P + R5P",
+   "kind": "reaction",
+   "equation": "S7P + G3P -> Xu5P + R5P",
+   "energy_form": "heat",
+   "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "water_electrolysis",
+   "title": "Water electrolysis",
+   "kind": "reaction",
+   "equation": "2 water -> 2 H2 + O2",
+   "energy_form": "electric",
+   "group": ""
+  },
+  {
+   "id": "water_gas_shift",
+   "title": "Water-gas shift",
+   "kind": "reaction",
+   "equation": "CO + water -> CO2 + H2",
+   "energy_form": "heat",
+   "group": ""
+  }
+ ],
+ "by_molecule": {
+  "mol/1_3-bisphosphoglyceric_acid": [
+   {
+    "id": "photosynthesis/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/pga_kinase",
+    "title": "3-PGA kinase (ATP)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/2-butane": [
+   {
+    "id": "butene_isomerization",
+    "title": "1-Butene isomerization to trans-2-butene",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/3-phosphoglyceric_acid": [
+   {
+    "id": "photosynthesis/calvin/pga_kinase",
+    "title": "3-PGA kinase (ATP)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubisco",
+    "title": "RuBisCO carboxylation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ADP": [
+   {
+    "id": "photosynthesis/calvin/pga_kinase",
+    "title": "3-PGA kinase (ATP)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/adenylate_kinase",
+    "title": "Adenylate kinase",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/light_reactions",
+    "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/AMP-neutral": [
+   {
+    "id": "photosynthesis/c4/adenylate_kinase",
+    "title": "Adenylate kinase",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ATP": [
+   {
+    "id": "photosynthesis/calvin/pga_kinase",
+    "title": "3-PGA kinase (ATP)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/adenylate_kinase",
+    "title": "Adenylate kinase",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/light_reactions",
+    "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/Cyclohexane": [
+   {
+    "id": "benzene_hydrogenation",
+    "title": "Benzene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "benzene_isodesmic",
+    "title": "Benzene isodesmic stabilization",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclohexene_hydrogenation",
+    "title": "Cyclohexene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/Ethenone": [
+   {
+    "id": "ketene_hydration",
+    "title": "Ketene hydration",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/H2": [
+   {
+    "id": "butadiene_hydrogenation",
+    "title": "1,3-Butadiene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "acetylene_full_hydrogenation",
+    "title": "Acetylene hydrogenation to ethane",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "acetylene_hydrogenation",
+    "title": "Acetylene hydrogenation to ethylene",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "benzene_hydrogenation",
+    "title": "Benzene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclobutane_hydrogenolysis",
+    "title": "Cyclobutane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclohexene_hydrogenation",
+    "title": "Cyclohexene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclopentane_hydrogenolysis",
+    "title": "Cyclopentane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclopropane_hydrogenolysis",
+    "title": "Cyclopropane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_hydrogenation",
+    "title": "Ethylene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "formaldehyde_hydrogenation",
+    "title": "Formaldehyde hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "formaldehyde_photodissociation",
+    "title": "Formaldehyde photodissociation (molecular channel)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "haber_bosch",
+    "title": "Haber-Bosch ammonia synthesis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "hydrogen_combustion",
+    "title": "Hydrogen combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "hydrogen_electrode_half_reaction",
+    "title": "Hydrogen electrode half-reaction",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "steam_reforming",
+    "title": "Methane steam reforming",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methanol_synthesis",
+    "title": "Methanol synthesis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "propene_hydrogenation",
+    "title": "Propene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "sabatier",
+    "title": "Sabatier CO2 methanation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "water_electrolysis",
+    "title": "Water electrolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "water_gas_shift",
+    "title": "Water-gas shift",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/NADP": [
+   {
+    "id": "photosynthesis/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/psi_nadp_reduction",
+    "title": "PSI NADP+ reduction (700 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/light_reactions",
+    "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/NADPH": [
+   {
+    "id": "photosynthesis/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/psi_nadp_reduction",
+    "title": "PSI NADP+ reduction (700 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/light_reactions",
+    "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/O2": [
+   {
+    "id": "carbon_monoxide_combustion",
+    "title": "Carbon monoxide combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethane_combustion",
+    "title": "Ethane combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_epoxidation",
+    "title": "Ethylene epoxidation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "hydrogen_combustion",
+    "title": "Hydrogen combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methane_combustion",
+    "title": "Methane combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methanol_combustion",
+    "title": "Methanol combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "oxygen_evolution_half_reaction",
+    "title": "Oxygen evolution half-reaction",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ozone_photolysis",
+    "title": "Ozone photolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/psii_water_oxidation",
+    "title": "PSII water oxidation (680 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "water_electrolysis",
+    "title": "Water electrolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/light_reactions",
+    "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/acetaldehyde": [
+   {
+    "id": "ethylene_oxide_isomerization",
+    "title": "Ethylene oxide isomerization to acetaldehyde",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/acetic_acid": [
+   {
+    "id": "ketene_hydration",
+    "title": "Ketene hydration",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methyl_acetate_esterification",
+    "title": "Methyl acetate esterification",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/acetone": [
+   {
+    "id": "propanal_acetone_isomerization",
+    "title": "Propanal isomerization to acetone",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/allene": [
+   {
+    "id": "allene_propyne_isomerization",
+    "title": "Allene isomerization to propyne",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/ammonia": [
+   {
+    "id": "haber_bosch",
+    "title": "Haber-Bosch ammonia synthesis",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/benzene": [
+   {
+    "id": "benzene_homodesmotic",
+    "title": "Benzene homodesmotic stabilization",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "benzene_hydrogenation",
+    "title": "Benzene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "benzene_isodesmic",
+    "title": "Benzene isodesmic stabilization",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/bicarbonate": [
+   {
+    "id": "photosynthesis/c4/co2_hydration",
+    "title": "CO2 hydration to bicarbonate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/pep_carboxylase",
+    "title": "PEP carboxylase",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/butadiene": [
+   {
+    "id": "butadiene_hydrogenation",
+    "title": "1,3-Butadiene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "benzene_homodesmotic",
+    "title": "Benzene homodesmotic stabilization",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "diels_alder_cyclohexene",
+    "title": "Diels-Alder butadiene + ethylene",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/butane": [
+   {
+    "id": "butadiene_hydrogenation",
+    "title": "1,3-Butadiene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclobutane_hydrogenolysis",
+    "title": "Cyclobutane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "butane_isomerization",
+    "title": "n-Butane isomerization to isobutane",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/c2h2": [
+   {
+    "id": "acetylene_full_hydrogenation",
+    "title": "Acetylene hydrogenation to ethane",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "acetylene_hydrogenation",
+    "title": "Acetylene hydrogenation to ethylene",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/c2h4": [
+   {
+    "id": "acetylene_hydrogenation",
+    "title": "Acetylene hydrogenation to ethylene",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "benzene_homodesmotic",
+    "title": "Benzene homodesmotic stabilization",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "benzene_isodesmic",
+    "title": "Benzene isodesmic stabilization",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "diels_alder_cyclohexene",
+    "title": "Diels-Alder butadiene + ethylene",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_epoxidation",
+    "title": "Ethylene epoxidation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_hydration",
+    "title": "Ethylene hydration",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_hydrogenation",
+    "title": "Ethylene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/c2h6": [
+   {
+    "id": "acetylene_full_hydrogenation",
+    "title": "Acetylene hydrogenation to ethane",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "benzene_isodesmic",
+    "title": "Benzene isodesmic stabilization",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethane_combustion",
+    "title": "Ethane combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_hydrogenation",
+    "title": "Ethylene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/c4h8": [
+   {
+    "id": "butene_isomerization",
+    "title": "1-Butene isomerization to trans-2-butene",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclobutane_isomerization",
+    "title": "Cyclobutane isomerization to 1-butene",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/ch4": [
+   {
+    "id": "methane_combustion",
+    "title": "Methane combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "steam_reforming",
+    "title": "Methane steam reforming",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "sabatier",
+    "title": "Sabatier CO2 methanation",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/co": [
+   {
+    "id": "carbon_monoxide_combustion",
+    "title": "Carbon monoxide combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "formaldehyde_photodissociation",
+    "title": "Formaldehyde photodissociation (molecular channel)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "steam_reforming",
+    "title": "Methane steam reforming",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methanol_synthesis",
+    "title": "Methanol synthesis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "water_gas_shift",
+    "title": "Water-gas shift",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/co2": [
+   {
+    "id": "carbon_monoxide_combustion",
+    "title": "Carbon monoxide combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/co2_hydration",
+    "title": "CO2 hydration to bicarbonate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethane_combustion",
+    "title": "Ethane combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methane_combustion",
+    "title": "Methane combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methanol_combustion",
+    "title": "Methanol combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubisco",
+    "title": "RuBisCO carboxylation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "sabatier",
+    "title": "Sabatier CO2 methanation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "water_gas_shift",
+    "title": "Water-gas shift",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/cyclobutane": [
+   {
+    "id": "cyclobutane_hydrogenolysis",
+    "title": "Cyclobutane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclobutane_isomerization",
+    "title": "Cyclobutane isomerization to 1-butene",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/cyclohexene": [
+   {
+    "id": "cyclohexene_hydrogenation",
+    "title": "Cyclohexene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "diels_alder_cyclohexene",
+    "title": "Diels-Alder butadiene + ethylene",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/cyclopentane": [
+   {
+    "id": "cyclopentane_hydrogenolysis",
+    "title": "Cyclopentane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/cyclopropane": [
+   {
+    "id": "cyclopropane_hydrogenolysis",
+    "title": "Cyclopropane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "cyclopropane_isomerization",
+    "title": "Cyclopropane isomerization to propene",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/dihydrogen_phosphate": [
+   {
+    "id": "photosynthesis/c4/phosphate_protonation",
+    "title": "H2PO4- protonation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/pep_carboxylase",
+    "title": "PEP carboxylase",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/dihydroxyacetone_phosphate": [
+   {
+    "id": "photosynthesis/calvin/aldolase_sbp",
+    "title": "Aldolase, DHAP + E4P to S1,7BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/aldolase_fbp",
+    "title": "Aldolase, DHAP + G3P to F1,6BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/triose_phosphate_isomerase",
+    "title": "TPI, G3P to DHAP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/dimethyl_ether": [
+   {
+    "id": "ethanol_dimethyl_ether_isomerization",
+    "title": "Ethanol isomerization to dimethyl ether",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/erythrose_4-phosphate": [
+   {
+    "id": "photosynthesis/calvin/aldolase_sbp",
+    "title": "Aldolase, DHAP + E4P to S1,7BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/transketolase_f6p",
+    "title": "Transketolase, F6P + G3P to E4P + Xu5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ethanol": [
+   {
+    "id": "ethanol_dimethyl_ether_isomerization",
+    "title": "Ethanol isomerization to dimethyl ether",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_hydration",
+    "title": "Ethylene hydration",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/ethylene_oxide": [
+   {
+    "id": "ethylene_epoxidation",
+    "title": "Ethylene epoxidation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_oxide_isomerization",
+    "title": "Ethylene oxide isomerization to acetaldehyde",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/formic_acid": [
+   {
+    "id": "methyl_formate_esterification",
+    "title": "Methyl formate esterification",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/fructose_1_6-bisphosphate": [
+   {
+    "id": "photosynthesis/calvin/aldolase_fbp",
+    "title": "Aldolase, DHAP + G3P to F1,6BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/fructose_bisphosphatase",
+    "title": "FBPase, F1,6BP to F6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/fructose_6-phosphate": [
+   {
+    "id": "photosynthesis/calvin/fructose_bisphosphatase",
+    "title": "FBPase, F1,6BP to F6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/transketolase_f6p",
+    "title": "Transketolase, F6P + G3P to E4P + Xu5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/glucose": [
+   {
+    "id": "photosynthesis/calvin/glucose_formation",
+    "title": "Glucose formation from 2 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/glyceraldehyde_3-phosphate": [
+   {
+    "id": "photosynthesis/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/aldolase_fbp",
+    "title": "Aldolase, DHAP + G3P to F1,6BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/glucose_formation",
+    "title": "Glucose formation from 2 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/triose_phosphate_isomerase",
+    "title": "TPI, G3P to DHAP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/transketolase_f6p",
+    "title": "Transketolase, F6P + G3P to E4P + Xu5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/transketolase_s7p",
+    "title": "Transketolase, S7P + G3P to Xu5P + R5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/hydrogen_peroxide": [
+   {
+    "id": "hydrogen_peroxide_photolysis",
+    "title": "Hydrogen peroxide photolysis",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/hydronium": [
+   {
+    "id": "photosynthesis/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/co2_hydration",
+    "title": "CO2 hydration to bicarbonate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/phosphate_protonation",
+    "title": "H2PO4- protonation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/psi_nadp_reduction",
+    "title": "PSI NADP+ reduction (700 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/psii_water_oxidation",
+    "title": "PSII water oxidation (680 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/light_reactions",
+    "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/isobutane": [
+   {
+    "id": "butane_isomerization",
+    "title": "n-Butane isomerization to isobutane",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/malic-acid": [
+   {
+    "id": "photosynthesis/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/methanal": [
+   {
+    "id": "formaldehyde_hydrogenation",
+    "title": "Formaldehyde hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "formaldehyde_photodissociation",
+    "title": "Formaldehyde photodissociation (molecular channel)",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/methanol": [
+   {
+    "id": "formaldehyde_hydrogenation",
+    "title": "Formaldehyde hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methanol_combustion",
+    "title": "Methanol combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methanol_synthesis",
+    "title": "Methanol synthesis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methyl_acetate_esterification",
+    "title": "Methyl acetate esterification",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methyl_formate_esterification",
+    "title": "Methyl formate esterification",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/methyl_acetate": [
+   {
+    "id": "methyl_acetate_esterification",
+    "title": "Methyl acetate esterification",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/methyl_formate": [
+   {
+    "id": "methyl_formate_esterification",
+    "title": "Methyl formate esterification",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/n2": [
+   {
+    "id": "haber_bosch",
+    "title": "Haber-Bosch ammonia synthesis",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/neopentane": [
+   {
+    "id": "pentane_isomerization",
+    "title": "n-Pentane isomerization to neopentane",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/nitric_oxide": [
+   {
+    "id": "no2_photolysis",
+    "title": "NO2 photolysis",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/nitrogen_dioxide": [
+   {
+    "id": "no2_photolysis",
+    "title": "NO2 photolysis",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/oxaloacetic_acid": [
+   {
+    "id": "photosynthesis/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/pep_carboxylase",
+    "title": "PEP carboxylase",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ozone": [
+   {
+    "id": "ozone_photolysis",
+    "title": "Ozone photolysis",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/pentane": [
+   {
+    "id": "cyclopentane_hydrogenolysis",
+    "title": "Cyclopentane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "pentane_isomerization",
+    "title": "n-Pentane isomerization to neopentane",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/phosphoenolpyruvate": [
+   {
+    "id": "photosynthesis/c4/pep_carboxylase",
+    "title": "PEP carboxylase",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/phosphoric_acid": [
+   {
+    "id": "photosynthesis/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/fructose_bisphosphatase",
+    "title": "FBPase, F1,6BP to F6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/glucose_formation",
+    "title": "Glucose formation from 2 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/phosphate_protonation",
+    "title": "H2PO4- protonation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/ppi_hydrolysis",
+    "title": "Pyrophosphate hydrolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/sedoheptulose_bisphosphatase",
+    "title": "SBPase, S1,7BP to S7P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/light_reactions",
+    "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/propanal": [
+   {
+    "id": "propanal_acetone_isomerization",
+    "title": "Propanal isomerization to acetone",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/propane": [
+   {
+    "id": "cyclopropane_hydrogenolysis",
+    "title": "Cyclopropane hydrogenolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "propene_hydrogenation",
+    "title": "Propene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/propene": [
+   {
+    "id": "cyclopropane_isomerization",
+    "title": "Cyclopropane isomerization to propene",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "propene_hydrogenation",
+    "title": "Propene hydrogenation",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/propyne": [
+   {
+    "id": "allene_propyne_isomerization",
+    "title": "Allene isomerization to propyne",
+    "kind": "reaction",
+    "via": "direct"
+   }
+  ],
+  "mol/pyrophosphoric_acid": [
+   {
+    "id": "photosynthesis/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/ppi_hydrolysis",
+    "title": "Pyrophosphate hydrolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/pyruvic-acid": [
+   {
+    "id": "photosynthesis/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ribose_5-phosphate": [
+   {
+    "id": "photosynthesis/calvin/ribose_phosphate_isomerase",
+    "title": "Isomerase, R5P to Ru5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/transketolase_s7p",
+    "title": "Transketolase, S7P + G3P to Xu5P + R5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ribulose_1_5_bisphosphate": [
+   {
+    "id": "photosynthesis/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubisco",
+    "title": "RuBisCO carboxylation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ribulose_5-phosphate": [
+   {
+    "id": "photosynthesis/calvin/ribulose_phosphate_epimerase",
+    "title": "Epimerase, Xu5P to Ru5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/ribose_phosphate_isomerase",
+    "title": "Isomerase, R5P to Ru5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/sedoheptulose_1_7-bisphosphate": [
+   {
+    "id": "photosynthesis/calvin/aldolase_sbp",
+    "title": "Aldolase, DHAP + E4P to S1,7BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/sedoheptulose_bisphosphatase",
+    "title": "SBPase, S1,7BP to S7P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/sedoheptulose_7-phosphate": [
+   {
+    "id": "photosynthesis/calvin/sedoheptulose_bisphosphatase",
+    "title": "SBPase, S1,7BP to S7P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/transketolase_s7p",
+    "title": "Transketolase, S7P + G3P to Xu5P + R5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/water": [
+   {
+    "id": "photosynthesis/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/co2_hydration",
+    "title": "CO2 hydration to bicarbonate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethane_combustion",
+    "title": "Ethane combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ethylene_hydration",
+    "title": "Ethylene hydration",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/fructose_bisphosphatase",
+    "title": "FBPase, F1,6BP to F6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/glucose_formation",
+    "title": "Glucose formation from 2 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/phosphate_protonation",
+    "title": "H2PO4- protonation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "hydrogen_combustion",
+    "title": "Hydrogen combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "ketene_hydration",
+    "title": "Ketene hydration",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methane_combustion",
+    "title": "Methane combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "steam_reforming",
+    "title": "Methane steam reforming",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methanol_combustion",
+    "title": "Methanol combustion",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methyl_acetate_esterification",
+    "title": "Methyl acetate esterification",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "methyl_formate_esterification",
+    "title": "Methyl formate esterification",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "oxygen_evolution_half_reaction",
+    "title": "Oxygen evolution half-reaction",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/psi_nadp_reduction",
+    "title": "PSI NADP+ reduction (700 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/light/psii_water_oxidation",
+    "title": "PSII water oxidation (680 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/c4/ppi_hydrolysis",
+    "title": "Pyrophosphate hydrolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubisco",
+    "title": "RuBisCO carboxylation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "sabatier",
+    "title": "Sabatier CO2 methanation",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/sedoheptulose_bisphosphatase",
+    "title": "SBPase, S1,7BP to S7P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "water_electrolysis",
+    "title": "Water electrolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "water_gas_shift",
+    "title": "Water-gas shift",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/cam/night_fixation",
+    "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/light_reactions",
+    "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/xylulose_5-phosphate": [
+   {
+    "id": "photosynthesis/calvin/ribulose_phosphate_epimerase",
+    "title": "Epimerase, Xu5P to Ru5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/transketolase_f6p",
+    "title": "Transketolase, F6P + G3P to E4P + Xu5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/calvin/transketolase_s7p",
+    "title": "Transketolase, S7P + G3P to Xu5P + R5P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C3",
+    "title": "C3 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_C4",
+    "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/photosynthesis_CAM",
+    "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ]
+ },
+ "unresolved_species": {
+  "H+": [
+   "hydrogen_electrode_half_reaction",
+   "oxygen_evolution_half_reaction"
+  ],
+  "O": [
+   "no2_photolysis",
+   "ozone_photolysis"
+  ],
+  "OH": [
+   "hydrogen_peroxide_photolysis"
+  ]
+ }
+}

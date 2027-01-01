@@ -1,0 +1,50 @@
+{
+ "id": "no2_photolysis",
+ "kind": "reaction",
+ "title": "NO2 photolysis",
+ "description": "photolysis of nitrogen dioxide to nitric oxide and an oxygen atom",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "NO2",
+   "coefficient": 1.0,
+   "id": "mol/nitrogen_dioxide",
+   "source": "mol/nitrogen_dioxide",
+   "name": "Nitrogen dioxide"
+  },
+  {
+   "role": "product",
+   "text": "NO",
+   "coefficient": 1.0,
+   "id": "mol/nitric_oxide",
+   "source": "mol/nitric_oxide",
+   "name": "Nitric oxide"
+  },
+  {
+   "role": "product",
+   "text": "O",
+   "coefficient": 1.0,
+   "id": null,
+   "source": "atom/O",
+   "name": "Oxygen atom",
+   "atom": true
+  }
+ ],
+ "equation": "NO2 -> NO + O",
+ "energy_form": "light",
+ "energy_chg": 306.301,
+ "energy_calc": 450.8,
+ "energy_nonheat": 341.79,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 450.800 + dP1..dP5 0.000; excluded dP6 -4.686",
+ "form_parameters": {
+  "wavelength_nm": 350.0,
+  "photons": 1.0,
+  "quantum_yield": 1.0,
+  "photon_kj": 341.7902,
+  "threshold_kj": 300.605
+ },
+ "energy_nonheat_origin": "derived: 1 photon(s) / quantum yield 1 x 341.790 kJ/mol"
+}

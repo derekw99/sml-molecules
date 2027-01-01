@@ -1,0 +1,86 @@
+{
+ "id": "photosynthesis/c4/malate_decarboxylation",
+ "kind": "reaction",
+ "title": "Malate decarboxylation (NADP-malic enzyme)",
+ "description": "NADP-malic enzyme decarboxylation",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "malic acid",
+   "coefficient": 1.0,
+   "id": "mol/malic-acid",
+   "source": "mol/malic-acid",
+   "name": "Malic Acid"
+  },
+  {
+   "role": "reactant",
+   "text": "NADP+",
+   "coefficient": 1.0,
+   "id": "mol/NADP",
+   "source": "mol/NADP",
+   "name": "NADP+"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "pyruvic acid",
+   "coefficient": 1.0,
+   "id": "mol/pyruvic-acid",
+   "source": "mol/pyruvic-acid",
+   "name": "Pyruvic Acid"
+  },
+  {
+   "role": "product",
+   "text": "CO2",
+   "coefficient": 1.0,
+   "id": "mol/co2",
+   "source": "mol/co2",
+   "name": "Carbon dioxide"
+  },
+  {
+   "role": "product",
+   "text": "NADPH",
+   "coefficient": 1.0,
+   "id": "mol/NADPH",
+   "source": "mol/NADPH",
+   "name": "NADPH"
+  },
+  {
+   "role": "product",
+   "text": "hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  }
+ ],
+ "equation": "malic acid + NADP+ + water -> pyruvic acid + CO2 + NADPH + hydronium",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -277.016,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, malate + NADP+ -> pyruvate + CO2 + NADPH, pH 7.5, 25 C; +/- 7.2",
+ "energy_g": 13.2,
+ "energy_chg_unavailable": true,
+ "location": "bundle-sheath",
+ "used_in": [
+  {
+   "id": "photosynthesis/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath)"
+  },
+  {
+   "id": "photosynthesis/cam/day_decarboxylation",
+   "title": "CAM day decarboxylation"
+  }
+ ]
+}

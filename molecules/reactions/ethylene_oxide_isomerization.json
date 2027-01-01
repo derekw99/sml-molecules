@@ -1,0 +1,33 @@
+{
+ "id": "ethylene_oxide_isomerization",
+ "kind": "reaction",
+ "title": "Ethylene oxide isomerization to acetaldehyde",
+ "description": "isomerization of ethylene oxide to acetaldehyde",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "ethylene oxide",
+   "coefficient": 1.0,
+   "id": "mol/ethylene_oxide",
+   "source": "mol/ethylene_oxide",
+   "name": "Ethylene oxide"
+  },
+  {
+   "role": "product",
+   "text": "acetaldehyde",
+   "coefficient": 1.0,
+   "id": "mol/acetaldehyde",
+   "source": "mol/acetaldehyde",
+   "name": "acetaldehyde"
+  }
+ ],
+ "equation": "ethylene oxide -> acetaldehyde",
+ "energy_form": "heat",
+ "energy_chg": -113.07,
+ "energy_calc": 6.991,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 17.200 + dP1..dP5 -10.209; excluded dP6 0.000"
+}

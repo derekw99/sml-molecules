@@ -1,0 +1,41 @@
+{
+ "id": "propene_hydrogenation",
+ "kind": "reaction",
+ "title": "Propene hydrogenation",
+ "description": "hydrogenation of propene to propane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "propene",
+   "coefficient": 1.0,
+   "id": "mol/propene",
+   "source": "mol/propene",
+   "name": "Propene"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "propane",
+   "coefficient": 1.0,
+   "id": "mol/propane",
+   "source": "mol/propane",
+   "name": "propane"
+  }
+ ],
+ "equation": "propene + H2 -> propane",
+ "energy_form": "heat",
+ "energy_chg": -125.01,
+ "energy_calc": -136.791,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -136.500 + dP1..dP5 -0.291; excluded dP6 0.000"
+}

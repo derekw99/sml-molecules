@@ -1,0 +1,60 @@
+{
+ "id": "photosynthesis/c4/phosphate_protonation",
+ "kind": "reaction",
+ "title": "H2PO4- protonation",
+ "description": "protonation of dihydrogen phosphate",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "H2PO4-",
+   "coefficient": 1.0,
+   "id": "mol/dihydrogen_phosphate",
+   "source": "mol/dihydrogen_phosphate",
+   "name": "Dihydrogen phosphate"
+  },
+  {
+   "role": "reactant",
+   "text": "hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  },
+  {
+   "role": "product",
+   "text": "phosphoric acid",
+   "coefficient": 1.0,
+   "id": "mol/phosphoric_acid",
+   "source": "mol/phosphoric_acid",
+   "name": "Phosphoric acid"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  }
+ ],
+ "equation": "H2PO4- + hydronium -> phosphoric acid + water",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 0.043,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "proton bookkeeping step, no literature value assigned",
+ "energy_chg_unavailable": true,
+ "location": "mesophyll",
+ "used_in": [
+  {
+   "id": "photosynthesis/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath)"
+  },
+  {
+   "id": "photosynthesis/cam/night_fixation",
+   "title": "CAM night CO2 fixation"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "ethylene_hydration",
+ "kind": "reaction",
+ "title": "Ethylene hydration",
+ "description": "hydration of ethylene to ethanol",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "ethylene",
+   "coefficient": 1.0,
+   "id": "mol/c2h4",
+   "source": "mol/c2h4",
+   "name": "ethene"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "ethanol",
+   "coefficient": 1.0,
+   "id": "mol/ethanol",
+   "source": "mol/ethanol",
+   "name": "ethanol"
+  },
+  {
+   "role": "catalyst",
+   "text": "H3PO4/SiO2",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "ethylene + water -> ethanol",
+ "energy_form": "heat",
+ "energy_chg": -45.605,
+ "energy_calc": -44.766,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -44.700 + dP1..dP5 -0.066; excluded dP6 0.000"
+}

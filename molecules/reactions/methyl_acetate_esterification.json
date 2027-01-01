@@ -1,0 +1,55 @@
+{
+ "id": "methyl_acetate_esterification",
+ "kind": "reaction",
+ "title": "Methyl acetate esterification",
+ "description": "esterification of acetic acid with methanol",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "acetic acid",
+   "coefficient": 1.0,
+   "id": "mol/acetic_acid",
+   "source": "mol/acetic_acid",
+   "name": "acetic acid"
+  },
+  {
+   "role": "reactant",
+   "text": "methanol",
+   "coefficient": 1.0,
+   "id": "mol/methanol",
+   "source": "mol/methanol",
+   "name": "methanol"
+  },
+  {
+   "role": "product",
+   "text": "methyl acetate",
+   "coefficient": 1.0,
+   "id": "mol/methyl_acetate",
+   "source": "mol/methyl_acetate",
+   "name": "Methyl acetate"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "catalyst",
+   "text": "acid",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "acetic acid + methanol -> methyl acetate + water",
+ "energy_form": "heat",
+ "energy_chg": -21.245,
+ "energy_calc": 0.878,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -0.000 + dP1..dP5 0.878; excluded dP6 0.000"
+}

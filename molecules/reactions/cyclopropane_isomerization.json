@@ -1,0 +1,33 @@
+{
+ "id": "cyclopropane_isomerization",
+ "kind": "reaction",
+ "title": "Cyclopropane isomerization to propene",
+ "description": "thermal isomerization of cyclopropane to propene",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "cyclopropane",
+   "coefficient": 1.0,
+   "id": "mol/cyclopropane",
+   "source": "mol/cyclopropane",
+   "name": "Cyclopropane"
+  },
+  {
+   "role": "product",
+   "text": "propene",
+   "coefficient": 1.0,
+   "id": "mol/propene",
+   "source": "mol/propene",
+   "name": "Propene"
+  }
+ ],
+ "equation": "cyclopropane -> propene",
+ "energy_form": "heat",
+ "energy_chg": -33.88,
+ "energy_calc": 60.874,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 70.700 + dP1..dP5 -9.826; excluded dP6 0.000"
+}

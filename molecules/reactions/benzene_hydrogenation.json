@@ -1,0 +1,41 @@
+{
+ "id": "benzene_hydrogenation",
+ "kind": "reaction",
+ "title": "Benzene hydrogenation",
+ "description": "hydrogenation of benzene to cyclohexane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "benzene",
+   "coefficient": 1.0,
+   "id": "mol/benzene",
+   "source": "mol/benzene",
+   "name": "benzene"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 3.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "cyclohexane",
+   "coefficient": 1.0,
+   "id": "mol/Cyclohexane",
+   "source": "mol/Cyclohexane",
+   "name": "Cyclohexane"
+  }
+ ],
+ "equation": "benzene + 3 H2 -> cyclohexane",
+ "energy_form": "heat",
+ "energy_chg": -205.99,
+ "energy_calc": -138.107,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -137.400 + dP1..dP5 -0.707; excluded dP6 0.000"
+}

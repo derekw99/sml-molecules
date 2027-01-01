@@ -1,0 +1,47 @@
+{
+ "id": "water_electrolysis",
+ "kind": "reaction",
+ "title": "Water electrolysis",
+ "description": "electrolysis of liquid water to hydrogen and oxygen",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 2.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "H2",
+   "coefficient": 2.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "O2",
+   "coefficient": 1.0,
+   "id": "mol/O2",
+   "source": "mol/O2",
+   "name": "Oxygen"
+  }
+ ],
+ "equation": "2 water -> 2 H2 + O2",
+ "energy_form": "electric",
+ "energy_chg": 571.6,
+ "energy_calc": 483.6,
+ "energy_nonheat": 474.322,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), water liquid, H2 and O2 gas, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 483.600 + dP1..dP5 0.000; excluded dP6 0.000",
+ "form_parameters": {
+  "potential_V": -1.229,
+  "potential_kind": "cell",
+  "n": 4.0
+ },
+ "energy_nonheat_origin": "derived: -n F E with n = 4, E = -1.229 V"
+}

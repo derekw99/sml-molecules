@@ -1,0 +1,41 @@
+{
+ "id": "cyclopentane_hydrogenolysis",
+ "kind": "reaction",
+ "title": "Cyclopentane hydrogenolysis",
+ "description": "hydrogenolysis of cyclopentane to n-pentane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "cyclopentane",
+   "coefficient": 1.0,
+   "id": "mol/cyclopentane",
+   "source": "mol/cyclopentane",
+   "name": "Cyclopentane"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "n-pentane",
+   "coefficient": 1.0,
+   "id": "mol/pentane",
+   "source": "mol/pentane",
+   "name": "pentane"
+  }
+ ],
+ "equation": "cyclopentane + H2 -> n-pentane",
+ "energy_form": "heat",
+ "energy_chg": -69.8,
+ "energy_calc": -66.293,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -65.800 + dP1..dP5 -0.493; excluded dP6 0.000"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "photosynthesis/calvin/rubisco",
+ "kind": "reaction",
+ "title": "RuBisCO carboxylation",
+ "description": "RuBisCO carboxylation",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "RuBP",
+   "coefficient": 1.0,
+   "id": "mol/ribulose_1_5_bisphosphate",
+   "source": "mol/ribulose_1_5_bisphosphate",
+   "name": "D-Ribulose 1,5-bisphosphate"
+  },
+  {
+   "role": "reactant",
+   "text": "CO2",
+   "coefficient": 1.0,
+   "id": "mol/co2",
+   "source": "mol/co2",
+   "name": "Carbon dioxide"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "3-PGA",
+   "coefficient": 2.0,
+   "id": "mol/3-phosphoglyceric_acid",
+   "source": "mol/3-phosphoglyceric_acid",
+   "name": "3-Phosphoglyceric acid"
+  }
+ ],
+ "equation": "RuBP + CO2 + water -> 2 3-PGA",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -58.136,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, RuBP + CO2 + H2O -> 2 3-phosphoglycerate, pH 7.5, 25 C; +/- 15.0",
+ "energy_g": -33.1,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P)"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "butadiene_hydrogenation",
+ "kind": "reaction",
+ "title": "1,3-Butadiene hydrogenation",
+ "description": "complete hydrogenation of 1,3-butadiene to n-butane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "1,3-butadiene",
+   "coefficient": 1.0,
+   "id": "mol/butadiene",
+   "source": "mol/butadiene",
+   "name": "butadiene"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 2.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "n-butane",
+   "coefficient": 1.0,
+   "id": "mol/butane",
+   "source": "mol/butane",
+   "name": "butane"
+  }
+ ],
+ "equation": "1,3-butadiene + 2 H2 -> n-butane",
+ "energy_form": "heat",
+ "energy_chg": -236.72,
+ "energy_calc": -273.268,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -273.000 + dP1..dP5 -0.268; excluded dP6 0.000"
+}

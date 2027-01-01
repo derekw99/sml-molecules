@@ -717,6 +717,7 @@ async function showMolecule(mol) {
   els.pos.textContent = index >= 0 ? `${index + 1} / ${list.length}` : `— / ${list.length}`;
   fillInfo(mol);
   fillMetaRepeat(mol);
+  fillMolReactions(mol);
   fillProps(mol);
   renderSpecials(mol);
   showMovie(mol);
@@ -881,6 +882,7 @@ function bind() {
   });
   document.addEventListener("keydown", (event) => {
     if (event.altKey || event.metaKey || event.ctrlKey) return;
+    if (rxnState.view) return;
     const tag = document.activeElement && document.activeElement.tagName;
     if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
     if (event.key === "ArrowLeft") {
@@ -939,8 +941,10 @@ async function boot() {
     els.status.textContent = "The molecule index did not load.";
     return;
   }
+  installReactionRouting();
+  const reactionStart = !!reactionRoute(currentHash());
   let requested = null;
-  if (location.hash.length > 1) {
+  if (location.hash.length > 1 && !reactionStart) {
     try {
       requested = decodeURIComponent(location.hash.slice(1));
     } catch (error) {
@@ -969,6 +973,467 @@ async function boot() {
     state.category = els.category.value;
   }
   readControls();
+  if (reactionStart) routeFromHash();
 }
 
 boot();
+
+// ---------------------------------------------------------------------------
+// Reactions. molecules/reactions.json lists every exported reaction and maps
+// each molecule id to the reactions it takes part in. Each reaction has
+// molecules/reactions/<id>.json. Routes: #reactions (index) and
+// #react/<id> (one reaction). Molecule routes are unchanged.
+// ---------------------------------------------------------------------------
+const rxnState = { index: null, indexPromise: null, details: new Map(), token: 0, view: null };
+let rxnView = null;
+let molReactionsBox = null;
+
+function molHash(id) {
+  return "#" + encodeURIComponent(id);
+}
+
+function rxnHash(id) {
+  return "#react/" + String(id).split("/").map(encodeURIComponent).join("/");
+}
+
+function currentHash() {
+  if (location.hash.length <= 1) return "";
+  try {
+    return decodeURIComponent(location.hash.slice(1));
+  } catch (error) {
+    return location.hash.slice(1);
+  }
+}
+
+function reactionRoute(hash) {
+  if (hash === "reactions" || hash === "reactions/") return { kind: "index" };
+  if (hash.startsWith("react/")) return { kind: "reaction", id: hash.slice(6).replace(/\/+$/, "") };
+  return null;
+}
+
+function versioned(path) {
+  return assetVersion ? encodePath(path) : path;
+}
+
+async function loadReactionIndex() {
+  if (rxnState.index) return rxnState.index;
+  if (!rxnState.indexPromise) {
+    rxnState.indexPromise = fetch(versioned("molecules/reactions.json"), assetVersion ? undefined : { cache: "no-store" })
+      .then((response) => (response.ok ? response.json() : null))
+      .then((data) => {
+        rxnState.index = data;
+        return data;
+      })
+      .catch(() => null);
+  }
+  return rxnState.indexPromise;
+}
+
+async function loadReaction(id) {
+  if (rxnState.details.has(id)) return rxnState.details.get(id);
+  const path = "molecules/reactions/" + id.split("/").map(encodeURIComponent).join("/") + ".json";
+  try {
+    const response = await fetch(versioned(path));
+    if (!response.ok) return null;
+    const data = await response.json();
+    rxnState.details.set(id, data);
+    return data;
+  } catch (error) {
+    return null;
+  }
+}
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+function link(href, text, className) {
+  const a = el("a", className, text);
+  a.href = href;
+  return a;
+}
+
+function coeffText(c) {
+  if (c == null) return "";
+  const n = Number(c);
+  if (Math.abs(n - 1) < 1e-9) return "";
+  return (Math.abs(n - Math.round(n)) < 1e-9 ? String(Math.round(n)) : String(n)) + " ";
+}
+
+function speciesNode(s) {
+  const span = el("span", "rxn-species");
+  const c = coeffText(s.coefficient);
+  if (c) span.append(document.createTextNode(c));
+  if (s.electron) {
+    span.append(document.createTextNode("e\u207b"));
+  } else if (s.id) {
+    const a = link(molHash(s.id), s.text);
+    if (s.name && s.name !== s.text) a.title = s.name;
+    span.append(a);
+  } else {
+    const t = el("span", "rxn-plain", s.text);
+    if (s.atom) t.title = "Single atom (database entry, no structure page)";
+    span.append(t);
+  }
+  return span;
+}
+
+function equationNode(species) {
+  const p = el("p", "rxn-equation");
+  const side = (role) => (species || []).filter((s) => s.role === role);
+  const write = (list) => {
+    if (!list.length) {
+      p.append(document.createTextNode("(nothing)"));
+      return;
+    }
+    list.forEach((s, i) => {
+      if (i) p.append(document.createTextNode(" + "));
+      p.append(speciesNode(s));
+    });
+  };
+  write(side("reactant"));
+  p.append(el("span", "rxn-arrow", " \u2192 "));
+  write(side("product"));
+  return p;
+}
+
+function fmtEnergy(v) {
+  if (v == null) return "not available";
+  const n = Number(v);
+  return (n > 0 ? "+" : "") + n.toFixed(3);
+}
+
+function fmtElectrons(v) {
+  const n = Number(v || 0);
+  if (!n) return "0";
+  const a = Math.abs(n);
+  const t = Math.abs(a - Math.round(a)) < 1e-9 ? String(Math.round(a)) : String(a);
+  return (n < 0 ? "\u2212" : "+") + t + (n < 0 ? " (released)" : " (absorbed)");
+}
+
+function energyTable(rec) {
+  const table = el("table", "rxn-table rxn-energy");
+  const body = document.createElement("tbody");
+  const rowOf = (label, value, note) => {
+    const tr = document.createElement("tr");
+    tr.append(el("th", null, label));
+    const td = el("td", null, value);
+    if (note) td.append(el("span", "rxn-note", " " + note));
+    tr.append(td);
+    body.append(tr);
+  };
+  const composite = rec.kind === "composite";
+  let lit = fmtEnergy(rec.energy_chg);
+  if (rec.energy_chg == null && rec.energy_chg_partial != null) lit = "partial " + fmtEnergy(rec.energy_chg_partial);
+  rowOf(composite ? "Literature \u0394H, sum of steps (kJ/mol)" : "Literature \u0394H\u00b0 (kJ/mol)", lit, rec.energy_chg_note);
+  let calc = fmtEnergy(rec.energy_calc);
+  if (rec.energy_calc_partial) calc = "partial " + calc;
+  rowOf(composite ? "SML EnergyCalc, sum of steps (kJ/mol)" : "SML EnergyCalc (kJ/mol)", calc, composite ? null : rec.energy_calc_note);
+  const form = composite ? null : rec.energy_form || "heat";
+  if (composite) {
+    const byForm = rec.nonheat_by_form || {};
+    const forms = Object.keys(byForm);
+    if (forms.length) {
+      for (const f of forms) rowOf("Non-heat energy, " + f + " (kJ/mol)", fmtEnergy(byForm[f]));
+    } else {
+      rowOf("Non-heat energy (kJ/mol)", fmtEnergy(rec.energy_nonheat == null ? 0 : rec.energy_nonheat));
+    }
+  } else {
+    let label = "Non-heat energy (kJ/mol)";
+    if (form !== "heat") label = "Non-heat energy, " + form + " (kJ/mol)";
+    const value = form === "heat" && rec.energy_nonheat == null ? "0.000" : fmtEnergy(rec.energy_nonheat == null ? 0 : rec.energy_nonheat);
+    rowOf(label, value, rec.energy_nonheat_origin ? rec.energy_nonheat_origin.replace(/^derived: /, "") : null);
+    rowOf("Energy form", form);
+    const fp = rec.form_parameters || {};
+    if (fp.wavelength_nm != null) rowOf("Wavelength", fp.wavelength_nm + " nm");
+    if (fp.photons != null) rowOf("Photons per reaction", String(fp.photons));
+    if (fp.photon_kj != null) rowOf("Energy per mole of photons (kJ/mol)", Number(fp.photon_kj).toFixed(3));
+    if (fp.quantum_yield != null && fp.quantum_yield !== 1) rowOf("Quantum yield", String(fp.quantum_yield));
+    if (fp.threshold_kj != null) rowOf("Threshold energy (kJ/mol)", Number(fp.threshold_kj).toFixed(3));
+    if (fp.potential_V != null) rowOf(fp.potential_kind === "electrode" ? "Electrode potential E\u00b0 (V)" : "Cell potential E (V)", String(fp.potential_V));
+    if (fp.n != null && form === "electric") rowOf("Electrons transferred, n", String(fp.n));
+  }
+  if (rec.energy_g != null || rec.energy_g_note) {
+    rowOf("\u0394G\u00b0\u2032 (kJ/mol)", fmtEnergy(rec.energy_g), rec.energy_g_note);
+  }
+  rowOf("Electrons", fmtElectrons(rec.electrons));
+  if (rec.phase) rowOf("Phase", rec.phase);
+  if (rec.location) rowOf("Location", rec.location);
+  if (rec.balanced != null) rowOf("Atom and charge balance", rec.balanced ? "balanced" : "not balanced");
+  table.append(body);
+  return table;
+}
+
+function stepTable(rec) {
+  const table = el("table", "rxn-table rxn-steps");
+  const head = document.createElement("thead");
+  const hr = document.createElement("tr");
+  for (const h of ["Step", "Reaction", "\u00d7", "Phase", "Location", "SML EnergyCalc", "Non-heat", "Electrons"]) {
+    hr.append(el("th", null, h));
+  }
+  head.append(hr);
+  const body = document.createElement("tbody");
+  for (const st of rec.steps || []) {
+    const tr = document.createElement("tr");
+    tr.append(el("td", null, String(st.index)));
+    const td = el("td");
+    td.append(link(rxnHash(st.id), st.title));
+    if (st.kind === "composite") td.append(el("span", "rxn-tag", " composite"));
+    else if (st.energy_form && st.energy_form !== "heat") td.append(el("span", "rxn-tag", " " + st.energy_form));
+    tr.append(td);
+    tr.append(el("td", "num", coeffText(st.multiplier).trim() || "1"));
+    tr.append(el("td", null, st.phase || ""));
+    tr.append(el("td", null, st.location || ""));
+    tr.append(el("td", "num", st.energy_calc == null ? "n/a" : fmtEnergy(st.energy_calc) + (st.energy_calc_partial ? "*" : "")));
+    tr.append(el("td", "num", st.energy_nonheat == null ? "n/a" : Number(st.energy_nonheat).toFixed(3)));
+    tr.append(el("td", "num", Number(st.electrons || 0) ? fmtElectrons(st.electrons).split(" ")[0] : "0"));
+    body.append(tr);
+  }
+  table.append(head, body);
+  const wrap = el("div", "rxn-scroll");
+  wrap.append(table);
+  const note = el("p", "rxn-note", "Energies are per step as written; the totals multiply each step by its count (\u00d7).");
+  const box = el("div");
+  box.append(wrap, note);
+  return box;
+}
+
+function subtotalTable(title, rows) {
+  const box = el("div", "rxn-subtotal");
+  box.append(el("h4", null, title));
+  const table = el("table", "rxn-table");
+  const head = document.createElement("thead");
+  const hr = document.createElement("tr");
+  for (const h of [title.replace("Subtotals by ", ""), "Steps", "Literature \u0394H", "SML EnergyCalc", "Non-heat", "Electrons"]) hr.append(el("th", null, h));
+  head.append(hr);
+  const body = document.createElement("tbody");
+  let partial = false;
+  for (const r of rows) {
+    const tr = document.createElement("tr");
+    tr.append(el("td", null, r.group));
+    tr.append(el("td", "num", String(r.steps)));
+    tr.append(el("td", "num", r.energy_chg == null ? "n/a" : fmtEnergy(r.energy_chg) + (r.energy_chg_partial ? "*" : "")));
+    tr.append(el("td", "num", r.energy_calc == null ? "n/a" : fmtEnergy(r.energy_calc) + (r.energy_calc_partial ? "*" : "")));
+    tr.append(el("td", "num", r.energy_nonheat == null ? "n/a" : Number(r.energy_nonheat).toFixed(3)));
+    tr.append(el("td", "num", Number(r.electrons || 0) ? fmtElectrons(r.electrons).split(" ")[0] : "0"));
+    if (r.energy_chg_partial || r.energy_calc_partial) partial = true;
+    body.append(tr);
+  }
+  table.append(head, body);
+  box.append(table);
+  if (partial) box.append(el("p", "rxn-note", "* partial: at least one step in this group has no value."));
+  return box;
+}
+
+function ensureReactionView() {
+  if (rxnView) return rxnView;
+  rxnView = el("main", "rxn-view");
+  rxnView.id = "reaction-view";
+  rxnView.hidden = true;
+  const layout = document.querySelector("main.layout");
+  layout.parentNode.insertBefore(rxnView, layout.nextSibling);
+  return rxnView;
+}
+
+function setReactionMode(on) {
+  const layout = document.querySelector("main.layout");
+  const view = ensureReactionView();
+  layout.hidden = on;
+  view.hidden = !on;
+  if (on && playing) setPlaying(false);
+}
+
+function navLine(extra) {
+  const p = el("p", "rxn-nav");
+  p.append(link("#", "\u2190 Molecules"));
+  p.append(document.createTextNode(" \u00b7 "));
+  p.append(link("#reactions", "All reactions"));
+  if (extra) {
+    p.append(document.createTextNode(" \u00b7 "));
+    p.append(extra);
+  }
+  return p;
+}
+
+async function showReactionIndex() {
+  const token = ++rxnState.token;
+  setReactionMode(true);
+  const view = rxnView;
+  view.replaceChildren(navLine(), el("h2", "rxn-title", "Reactions"));
+  document.title = "Reactions \u00b7 SML Molecules";
+  const index = await loadReactionIndex();
+  if (token !== rxnState.token) return;
+  if (!index) {
+    view.append(el("p", null, "The reaction index did not load."));
+    return;
+  }
+  const list = index.reactions || [];
+  view.append(el("p", "rxn-note", list.length + " reactions exported from the SML reaction files. Composite reactions are made of steps."));
+  const table = el("table", "rxn-table rxn-index");
+  const head = document.createElement("thead");
+  const hr = document.createElement("tr");
+  for (const h of ["Reaction", "Equation", "Type", "Group"]) hr.append(el("th", null, h));
+  head.append(hr);
+  table.append(head);
+  const body = document.createElement("tbody");
+  for (const r of list) {
+    const tr = document.createElement("tr");
+    const td = el("td");
+    td.append(link(rxnHash(r.id), r.title));
+    tr.append(td);
+    tr.append(el("td", "rxn-eq-cell", (r.equation || "").replace("->", "\u2192").replace(/e-(?=\s|$| \+)/g, "e\u207b")));
+    tr.append(el("td", null, r.kind === "composite" ? "composite" : r.energy_form || "heat"));
+    tr.append(el("td", null, r.group || ""));
+    body.append(tr);
+  }
+  table.append(body);
+  const wrap = el("div", "rxn-scroll");
+  wrap.append(table);
+  view.append(wrap);
+  window.scrollTo(0, 0);
+}
+
+async function showReaction(id) {
+  const token = ++rxnState.token;
+  setReactionMode(true);
+  const view = rxnView;
+  view.replaceChildren(navLine(), el("p", "rxn-note", "Loading reaction\u2026"));
+  const rec = await loadReaction(id);
+  if (token !== rxnState.token) return;
+  if (!rec) {
+    view.replaceChildren(navLine(), el("h2", "rxn-title", "Reaction not found"), el("p", null, "No reaction named " + id + " is published."));
+    return;
+  }
+  document.title = rec.title + " \u00b7 SML Molecules";
+  const nodes = [navLine()];
+  nodes.push(el("h2", "rxn-title", rec.title));
+  if (rec.description && rec.description.toLowerCase() !== String(rec.title).toLowerCase()) {
+    nodes.push(el("p", "rxn-desc", rec.description));
+  }
+  const kindBits = [rec.kind === "composite" ? "Composite reaction" : "Reaction"];
+  if (rec.kind !== "composite" && rec.energy_form && rec.energy_form !== "heat") kindBits.push("energy form: " + rec.energy_form);
+  nodes.push(el("p", "rxn-kind", kindBits.join(" \u00b7 ")));
+  if (rec.kind === "composite") {
+    nodes.push(el("h3", null, "Net reaction"));
+    nodes.push(equationNode(rec.net_species));
+    nodes.push(el("h3", null, "Totals"));
+    nodes.push(energyTable(rec));
+    nodes.push(el("h3", null, "Steps"));
+    nodes.push(stepTable(rec));
+    const subs = rec.subtotals || {};
+    if (subs.phase) nodes.push(subtotalTable("Subtotals by phase", subs.phase));
+    if (subs.location) nodes.push(subtotalTable("Subtotals by location", subs.location));
+  } else {
+    nodes.push(equationNode(rec.species));
+    const others = (rec.species || []).filter((s) => s.role !== "reactant" && s.role !== "product");
+    if (others.length) {
+      const p = el("p", "rxn-others");
+      others.forEach((s, i) => {
+        if (i) p.append(document.createTextNode("; "));
+        p.append(document.createTextNode(s.role + ": "));
+        p.append(speciesNode(s));
+      });
+      nodes.push(p);
+    }
+    nodes.push(el("h3", null, "Energies"));
+    nodes.push(energyTable(rec));
+  }
+  if (rec.used_in && rec.used_in.length) {
+    const p = el("p", "rxn-used");
+    p.append(document.createTextNode("Step in: "));
+    rec.used_in.forEach((u, i) => {
+      if (i) p.append(document.createTextNode(", "));
+      p.append(link(rxnHash(u.id), u.title));
+    });
+    nodes.push(p);
+  }
+  view.replaceChildren(...nodes);
+  window.scrollTo(0, 0);
+}
+
+function ensureMolReactionsBox() {
+  if (molReactionsBox) return molReactionsBox;
+  molReactionsBox = el("section", "mol-reactions");
+  molReactionsBox.id = "mol-reactions";
+  molReactionsBox.hidden = true;
+  molReactionsBox.setAttribute("aria-label", "Reactions");
+  const anchor = els.metaRepeat;
+  anchor.parentNode.insertBefore(molReactionsBox, anchor.nextSibling);
+  return molReactionsBox;
+}
+
+async function fillMolReactions(mol) {
+  const box = ensureMolReactionsBox();
+  box.hidden = true;
+  box.replaceChildren();
+  const index = await loadReactionIndex();
+  if (!index || state.currentId !== mol.id || rxnState.view) return;
+  const list = (index.by_molecule || {})[mol.id] || [];
+  if (!list.length) return;
+  box.append(el("h3", "mol-reactions-title", "Reactions"));
+  const ul = el("ul", "mol-reactions-list");
+  for (const r of list) {
+    const li = document.createElement("li");
+    li.append(link(rxnHash(r.id), r.title));
+    if (r.via === "steps") li.append(el("span", "rxn-tag", " composite, via its steps"));
+    else if (r.kind === "composite") li.append(el("span", "rxn-tag", " composite"));
+    ul.append(li);
+  }
+  box.append(ul);
+  box.hidden = false;
+}
+
+function routeFromHash() {
+  const route = reactionRoute(currentHash());
+  if (route) {
+    rxnState.view = route;
+    if (route.kind === "index") showReactionIndex();
+    else showReaction(route.id);
+    return true;
+  }
+  const wasReaction = !!rxnState.view;
+  rxnState.view = null;
+  rxnState.token++;
+  setReactionMode(false);
+  document.title = "SML Molecules";
+  return wasReaction ? "left" : false;
+}
+
+async function showMoleculeFromHash() {
+  let requested = currentHash() || null;
+  if (requested && !state.molecules.some((item) => item.id === requested)) {
+    try {
+      const response = await fetch(versioned("molecules/redirects.json"), assetVersion ? undefined : { cache: "no-store" });
+      if (response.ok) {
+        const table = (await response.json()).redirects || {};
+        if (table[requested]) requested = table[requested];
+      }
+    } catch (error) {
+      // fall back to the current molecule
+    }
+  }
+  if (requested && state.molecules.some((item) => item.id === requested)) {
+    if (requested !== state.currentId) select(requested, true);
+    else showMolecule(state.molecules.find((item) => item.id === requested));
+  } else if (state.currentId) {
+    select(state.currentId, false);
+  }
+}
+
+function installReactionRouting() {
+  window.addEventListener("hashchange", () => {
+    const result = routeFromHash();
+    if (result === true) return;
+    if (result === "left") showMoleculeFromHash();
+  });
+  // Choosing a molecule while a reaction page is open returns to the browser.
+  els.results.addEventListener("click", () => {
+    if (rxnState.view) {
+      rxnState.view = null;
+      setReactionMode(false);
+    }
+  });
+}

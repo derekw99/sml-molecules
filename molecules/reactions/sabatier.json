@@ -1,0 +1,55 @@
+{
+ "id": "sabatier",
+ "kind": "reaction",
+ "title": "Sabatier CO2 methanation",
+ "description": "Sabatier methanation of carbon dioxide",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "CO2",
+   "coefficient": 1.0,
+   "id": "mol/co2",
+   "source": "mol/co2",
+   "name": "Carbon dioxide"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 4.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "CH4",
+   "coefficient": 1.0,
+   "id": "mol/ch4",
+   "source": "mol/ch4",
+   "name": "methane"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 2.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "catalyst",
+   "text": "Ni",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "CO2 + 4 H2 -> CH4 + 2 water",
+ "energy_form": "heat",
+ "energy_chg": -164.652,
+ "energy_calc": -165.2,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -165.200 + dP1..dP5 0.000; excluded dP6 0.000"
+}

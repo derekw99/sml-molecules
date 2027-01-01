@@ -1,0 +1,47 @@
+{
+ "id": "haber_bosch",
+ "kind": "reaction",
+ "title": "Haber-Bosch ammonia synthesis",
+ "description": "ammonia synthesis from nitrogen and hydrogen",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "N2",
+   "coefficient": 1.0,
+   "id": "mol/n2",
+   "source": "mol/n2",
+   "name": "Nitrogen"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 3.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "ammonia",
+   "coefficient": 2.0,
+   "id": "mol/ammonia",
+   "source": "mol/ammonia",
+   "name": "ammonia"
+  },
+  {
+   "role": "catalyst",
+   "text": "Fe",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "N2 + 3 H2 -> 2 ammonia",
+ "energy_form": "heat",
+ "energy_chg": -91.112,
+ "energy_calc": -92.0,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -92.000 + dP1..dP5 0.000; excluded dP6 0.000"
+}

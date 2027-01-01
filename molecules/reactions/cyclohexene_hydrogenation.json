@@ -1,0 +1,41 @@
+{
+ "id": "cyclohexene_hydrogenation",
+ "kind": "reaction",
+ "title": "Cyclohexene hydrogenation",
+ "description": "hydrogenation of cyclohexene to cyclohexane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "cyclohexene",
+   "coefficient": 1.0,
+   "id": "mol/cyclohexene",
+   "source": "mol/cyclohexene",
+   "name": "Cyclohexene"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "cyclohexane",
+   "coefficient": 1.0,
+   "id": "mol/Cyclohexane",
+   "source": "mol/Cyclohexane",
+   "name": "Cyclohexane"
+  }
+ ],
+ "equation": "cyclohexene + H2 -> cyclohexane",
+ "energy_form": "heat",
+ "energy_chg": -118.51,
+ "energy_calc": -136.669,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -136.500 + dP1..dP5 -0.169; excluded dP6 0.000"
+}

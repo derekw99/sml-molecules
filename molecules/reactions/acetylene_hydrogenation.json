@@ -1,0 +1,41 @@
+{
+ "id": "acetylene_hydrogenation",
+ "kind": "reaction",
+ "title": "Acetylene hydrogenation to ethylene",
+ "description": "partial hydrogenation of acetylene to ethylene",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "acetylene",
+   "coefficient": 1.0,
+   "id": "mol/c2h2",
+   "source": "mol/c2h2",
+   "name": "ethyne"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "ethylene",
+   "coefficient": 1.0,
+   "id": "mol/c2h4",
+   "source": "mol/c2h4",
+   "name": "ethene"
+  }
+ ],
+ "equation": "acetylene + H2 -> ethylene",
+ "energy_form": "heat",
+ "energy_chg": -175.94,
+ "energy_calc": -174.2,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -174.200 + dP1..dP5 0.000; excluded dP6 0.000"
+}

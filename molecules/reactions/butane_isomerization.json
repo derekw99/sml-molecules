@@ -1,0 +1,33 @@
+{
+ "id": "butane_isomerization",
+ "kind": "reaction",
+ "title": "n-Butane isomerization to isobutane",
+ "description": "isomerization of n-butane to isobutane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "n-butane",
+   "coefficient": 1.0,
+   "id": "mol/butane",
+   "source": "mol/butane",
+   "name": "butane"
+  },
+  {
+   "role": "product",
+   "text": "isobutane",
+   "coefficient": 1.0,
+   "id": "mol/isobutane",
+   "source": "mol/isobutane",
+   "name": "isobutane"
+  }
+ ],
+ "equation": "n-butane -> isobutane",
+ "energy_form": "heat",
+ "energy_chg": -8.84,
+ "energy_calc": 0.314,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 0.000 + dP1..dP5 0.314; excluded dP6 0.000"
+}

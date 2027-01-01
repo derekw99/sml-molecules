@@ -1,0 +1,41 @@
+{
+ "id": "ketene_hydration",
+ "kind": "reaction",
+ "title": "Ketene hydration",
+ "description": "hydration of ketene to acetic acid",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "ketene",
+   "coefficient": 1.0,
+   "id": "mol/Ethenone",
+   "source": "mol/Ethenone",
+   "name": "Ethenone"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "acetic acid",
+   "coefficient": 1.0,
+   "id": "mol/acetic_acid",
+   "source": "mol/acetic_acid",
+   "name": "acetic acid"
+  }
+ ],
+ "equation": "ketene + water -> acetic acid",
+ "energy_form": "heat",
+ "energy_chg": -142.465,
+ "energy_calc": -61.866,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -61.800 + dP1..dP5 -0.066; excluded dP6 0.000"
+}

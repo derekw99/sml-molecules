@@ -1,0 +1,41 @@
+{
+ "id": "cyclopropane_hydrogenolysis",
+ "kind": "reaction",
+ "title": "Cyclopropane hydrogenolysis",
+ "description": "hydrogenolysis of cyclopropane to propane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "cyclopropane",
+   "coefficient": 1.0,
+   "id": "mol/cyclopropane",
+   "source": "mol/cyclopropane",
+   "name": "Cyclopropane"
+  },
+  {
+   "role": "reactant",
+   "text": "H2",
+   "coefficient": 1.0,
+   "id": "mol/H2",
+   "source": "mol/H2",
+   "name": "Hydrogen"
+  },
+  {
+   "role": "product",
+   "text": "propane",
+   "coefficient": 1.0,
+   "id": "mol/propane",
+   "source": "mol/propane",
+   "name": "propane"
+  }
+ ],
+ "equation": "cyclopropane + H2 -> propane",
+ "energy_form": "heat",
+ "energy_chg": -158.89,
+ "energy_calc": -75.917,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -65.800 + dP1..dP5 -10.117; excluded dP6 0.000"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "pentane_isomerization",
+ "kind": "reaction",
+ "title": "n-Pentane isomerization to neopentane",
+ "description": "isomerization of n-pentane to neopentane",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "n-pentane",
+   "coefficient": 1.0,
+   "id": "mol/pentane",
+   "source": "mol/pentane",
+   "name": "pentane"
+  },
+  {
+   "role": "product",
+   "text": "neopentane",
+   "coefficient": 1.0,
+   "id": "mol/neopentane",
+   "source": "mol/neopentane",
+   "name": "neopentane"
+  }
+ ],
+ "equation": "n-pentane -> neopentane",
+ "energy_form": "heat",
+ "energy_chg": -21.06,
+ "energy_calc": 0.809,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 0.000 + dP1..dP5 0.809; excluded dP6 0.000"
+}

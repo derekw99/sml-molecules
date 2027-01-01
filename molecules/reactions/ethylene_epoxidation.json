@@ -1,0 +1,47 @@
+{
+ "id": "ethylene_epoxidation",
+ "kind": "reaction",
+ "title": "Ethylene epoxidation",
+ "description": "epoxidation of ethylene to ethylene oxide",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "ethylene",
+   "coefficient": 1.0,
+   "id": "mol/c2h4",
+   "source": "mol/c2h4",
+   "name": "ethene"
+  },
+  {
+   "role": "reactant",
+   "text": "O2",
+   "coefficient": 0.5,
+   "id": "mol/O2",
+   "source": "mol/O2",
+   "name": "Oxygen"
+  },
+  {
+   "role": "product",
+   "text": "ethylene oxide",
+   "coefficient": 1.0,
+   "id": "mol/ethylene_oxide",
+   "source": "mol/ethylene_oxide",
+   "name": "Ethylene oxide"
+  },
+  {
+   "role": "catalyst",
+   "text": "Ag",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "ethylene + 0.5 O2 -> ethylene oxide",
+ "energy_form": "heat",
+ "energy_chg": -104.84,
+ "energy_calc": -184.491,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE -194.700 + dP1..dP5 10.209; excluded dP6 0.000"
+}
