@@ -570,12 +570,28 @@ def export_dir(root: Path, directory: str, structures: Path, out: Path):
                 # "stem" or "src_stem dest_stem": both names are unit copies.
                 for word in line.split():
                     copies.add(word.casefold())
+    # OPT=1 peptide outputs are name_1.json (plain names are OPT=0). They are
+    # not published as separate molecules.
+    mol_stems = {p.stem.casefold() for p in folder.glob("*.mol")}
+
+    def is_opt1_output(stem: str) -> bool:
+        key = stem.casefold()
+        return key.endswith("_1") and key not in mol_stems and key[:-2] in mol_stems
+
     json_paths = sorted(
         path for path in folder.glob("*.json")
         if path.name != "basis.json" and path.stem.casefold() not in copies
+        and not is_opt1_output(path.stem)
     )
     mol_paths = sorted(folder.glob("*.mol"))
     eval_paths = sorted(folder.glob("*.eval"))
+    # Biochain evaluations are stored apart from the structures. The published
+    # biochain verdicts are the OPT=0 results in fig/eval/biochains/opt0/.
+    if directory in ("protein", "dna", "rna"):
+        bio = root / "fig" / "eval" / "biochains" / "opt0" / directory
+        if bio.is_dir():
+            have = {p.stem.casefold() for p in eval_paths}
+            eval_paths = eval_paths + [p for p in sorted(bio.glob("*.eval")) if p.stem.casefold() not in have]
     mol_by_key = casefold_map(mol_paths)
     eval_by_key = casefold_map(eval_paths)
     built_keys = set()

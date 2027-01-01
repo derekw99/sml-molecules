@@ -420919,6 +420919,10 @@
         }
       ],
       "video": "molecules/videos/rna/rna_au.mp4",
+      "aka": [
+        "ApU",
+        "AU"
+      ],
       "jpg": "molecules/images/rna/rna_au.jpg"
     },
     {
@@ -443438,6 +443442,215 @@
       ],
       "video": "molecules/videos/dna/334d.mp4",
       "jpg": "molecules/images/dna/334d.jpg"
+    },
+    {
+      "id": "dna/dna_gc",
+      "name": "DNA dinucleotide dGpC (2'-deoxyguanylyl-3',5'-2'-deoxycytidine) RDOM torsion illustration",
+      "category": "DNA",
+      "directory": "dna",
+      "smiles": "GC",
+      "formula": "C19H24N8O13P2",
+      "molecular_weight": 634.39,
+      "heavy_atoms": 42,
+      "atom_count": 66,
+      "ring_count": 5,
+      "ring_sizes": [
+        6,
+        5,
+        5,
+        6,
+        5
+      ],
+      "aromatic_rings": 3,
+      "chiral_centers": 6,
+      "verdict": null,
+      "eval_summary": "",
+      "eval_issues": [],
+      "file": "molecules/structures/dna/dna_gc.sdf",
+      "structure_atoms": 66,
+      "fragment_count": 1,
+      "properties": "structure",
+      "atom_labels": [
+        "N2_1",
+        "C2_1",
+        "N3_1",
+        "C4_1",
+        "N9_1",
+        "C8_1",
+        "N7_1",
+        "C5_1",
+        "C6_1",
+        "O6_1",
+        "N1_1",
+        "H1_1",
+        "C1'_1",
+        "H1'_1",
+        "C2'_1",
+        "C3'_1",
+        "H3'_1",
+        "O3'_1",
+        "C4'_1",
+        "H4'_1",
+        "C5'_1",
+        "O5'_1",
+        "P_1",
+        "OP2_1",
+        "OP3_1",
+        "OP1_1",
+        "O4'_1",
+        "H22_1",
+        "H21_1",
+        "H8_1",
+        "H2'_1",
+        "H2''_1",
+        "H5''_1",
+        "H5'_1",
+        "HOP3_1",
+        "C5_2",
+        "C6_2",
+        "N1_2",
+        "C2_2",
+        "O2_2",
+        "N3_2",
+        "C4_2",
+        "N4_2",
+        "C1'_2",
+        "H1'_2",
+        "C2'_2",
+        "C3'_2",
+        "H3'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C5'_2",
+        "O5'_2",
+        "P_2",
+        "OP2_2",
+        "OP1_2",
+        "O3'_2",
+        "H5_2",
+        "H6_2",
+        "H41_2",
+        "H42_2",
+        "H2'_2",
+        "H2''_2",
+        "H5''_2",
+        "H5'_2",
+        "HO3'_2"
+      ],
+      "special_types": [
+        {
+          "label": "C2_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3_1",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4_1",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "N9_1",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N7_1",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C5_1",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C6_1",
+          "type": "C5",
+          "desc": "planar C, 2 aromatic + 1 double bonds"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "N1_1",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "P_1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "OP1_1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C5_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_2",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C2_2",
+          "type": "C5",
+          "desc": "planar C, 2 aromatic + 1 double bonds"
+        },
+        {
+          "label": "O2_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "P_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "OP2_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/dna/dna_gc.mp4",
+      "aka": [
+        "dGpC",
+        "GC"
+      ],
+      "jpg": "molecules/images/dna/dna_gc.jpg"
     },
     {
       "id": "dna/1ac7",
