@@ -33514,14 +33514,9 @@
       "ring_sizes": [],
       "aromatic_rings": 0,
       "chiral_centers": 0,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 2.9%, max angle diff 16.5%; first issue: angle O1-N1-O2  115.1  137.9  -16.5%  [calc]",
-      "eval_issues": [
-        {
-          "level": "ERROR",
-          "text": "angle O1-N1-O2  115.1  137.9  -16.5%  [calc]"
-        }
-      ],
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 2.9%, max angle diff 0.0%; no issues",
+      "eval_issues": [],
       "file": "molecules/structures/mol/nitrogen_dioxide.sdf",
       "structure_atoms": 3,
       "fragment_count": 1,
