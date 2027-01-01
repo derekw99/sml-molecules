@@ -158,10 +158,18 @@ function pruneFavs() {
   }
 }
 
+const TAG_FOR_CATEGORY = { Medicines: "Med", Sugars: "Sugar", Lipids: "Lipid" };
+
+function matchesCategory(mol, category) {
+  if (category === "All") return true;
+  if (category === "Favorites") return favHas(mol.id);
+  if (mol.category === category) return true;
+  const tag = TAG_FOR_CATEGORY[category];
+  return Boolean(tag && Array.isArray(mol.tags) && mol.tags.includes(tag));
+}
+
 function matches(mol) {
-  if (state.category === "Favorites") {
-    if (!favHas(mol.id)) return false;
-  } else if (state.category !== "All" && mol.category !== state.category) return false;
+  if (!matchesCategory(mol, state.category)) return false;
   const query = state.query.trim();
   if (query) {
     const needle = query.toLowerCase();
@@ -244,6 +252,7 @@ function fillProps(mol) {
   const source = mol.properties === "rdkit" ? "from SMILES" : "from the built atoms";
   els.props.replaceChildren(
     row("Category", mol.category),
+    ...(Array.isArray(mol.tags) && mol.tags.length ? [row("Tags", mol.tags.join(", "))] : []),
     row("Formula", mol.formula || "—"),
     row("Molecular weight", mol.molecular_weight != null ? `${mol.molecular_weight} g/mol` : "—"),
     row("Heavy atoms", String(mol.heavy_atoms ?? "—")),
@@ -1336,11 +1345,11 @@ function showBioChains() {
   document.title = "BioChains · SML Molecules";
   const nav = el("p", "rxn-nav");
   nav.append(link("#browse", "← Molecules"));
-  const groups = [["protein", "Proteins"], ["dna", "DNA"], ["rna", "RNA"]];
+  const groups = [["protein", "Proteins"], ["dna", "DNA"], ["rna", "RNA"], ["med", "Medicines (macromolecules)"]];
   const lists = groups.map(([dir]) => state.molecules.filter((m) => m.directory === dir));
   const total = lists.reduce((n, list) => n + list.length, 0);
   const fragments = [nav, el("h2", "rxn-title", "BioChains"),
-    el("p", "rxn-note", total + " proteins, DNA and RNA chains exported from SML.")];
+    el("p", "rxn-note", total + " proteins, DNA, RNA and macromolecule medicine chains exported from SML.")];
   const summary = el("p", "bio-summary-link");
   summary.append(link("#biochains/summary", "BioChains Summary →"),
     el("span", null, "How OPT=0 and OPT=1 build chains, diagrams and 3D views of backbone torsions, and evaluation figures."));
@@ -1477,7 +1486,7 @@ async function fillMolReactions(mol) {
   box.hidden = false;
 }
 
-const biochainCategories = ["ATP", "Proteins", "RNA", "DNA", "Lipids", "Sugars"];
+const biochainCategories = ["ATP", "Proteins", "RNA", "DNA", "Lipids", "Sugars", "Medicines"];
 
 function updateMainNav() {
   const hash = currentHash();
@@ -1498,13 +1507,16 @@ async function showLanding() {
   const landing = document.getElementById("landing");
   landing.hidden = false;
   document.title = "SML Molecules";
-  const count = (category) => state.molecules.filter((m) => m.category === category).length;
+  const count = (category) => state.molecules.filter((m) => matchesCategory(m, category)).length;
+  const exactCount = (category) => state.molecules.filter((m) => m.category === category).length;
   const molecules = (n) => n + (n === 1 ? " molecule" : " molecules");
   landing.querySelectorAll("[data-count]").forEach((node) => {
     const category = node.dataset.count;
     if (category === "All") node.textContent = String(state.molecules.length);
     else if (category === "Biochains") {
       node.textContent = molecules(state.molecules.filter((m) => biochainCategories.includes(m.category)).length);
+    } else if (category.startsWith("Biochain:")) {
+      node.textContent = molecules(exactCount(category.slice(9)));
     } else if (category !== "Reactions") node.textContent = molecules(count(category));
   });
   window.scrollTo(0, 0);

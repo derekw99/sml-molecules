@@ -30,6 +30,7 @@ import argparse
 import json
 import re
 import shutil
+import sqlite3
 import subprocess
 import sys
 from collections import Counter
@@ -531,6 +532,27 @@ def display_name(doc: dict, mol_text: str | None, stem: str) -> str:
     return str(doc.get("file_name") or stem)
 
 
+def load_db_tags(root: Path) -> dict:
+    """Read non-exclusive attribute tags (Med, Sugar, Lipid) from mol/molecules.db."""
+    db_path = root / "mol" / "molecules.db"
+    out = {}
+    if not db_path.is_file():
+        return out
+    try:
+        con = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+        try:
+            cols = {r[1] for r in con.execute("PRAGMA table_info(molecules)").fetchall()}
+            if "tags" in cols:
+                for folder, stem, tags in con.execute("SELECT folder, stem, tags FROM molecules"):
+                    if tags:
+                        out[(folder, stem.casefold())] = [t.strip() for t in tags.split(",") if t.strip()]
+        finally:
+            con.close()
+    except sqlite3.Error:
+        pass
+    return out
+
+
 def category_of(directory: str, mol_text: str | None, frags: list) -> str:
     if directory == "cluster":
         return "Clusters"
@@ -538,9 +560,6 @@ def category_of(directory: str, mol_text: str | None, frags: list) -> str:
         assembled = bool(mol_text and MOL_LINE_RE.search(mol_text))
         if assembled or len(frags) >= 2:
             return "Clusters"
-        # Basic sugars moved from sugar/ to mol/ on 2026-12-31 keep the Sugars label.
-        if mol_text and SUGAR_LIBRARY_RE.search(mol_text):
-            return "Sugars"
         return "CHOPNS"
     return CATEGORY_FOR[directory]
 
@@ -552,7 +571,7 @@ def load_json(path: Path):
         return None
 
 
-def export_dir(root: Path, directory: str, structures: Path, out: Path):
+def export_dir(root: Path, directory: str, structures: Path, out: Path, db_tags: dict | None = None):
     folder = root / directory
     exported = []
     skipped = []
@@ -629,6 +648,7 @@ def export_dir(root: Path, directory: str, structures: Path, out: Path):
             "id": f"{directory}/{stem}",
             "name": display_name(doc, mol_text, stem),
             "category": category_of(directory, mol_text, frags),
+            "tags": (db_tags or {}).get((directory, path.stem.casefold()), []),
             "directory": directory,
             "smiles": smiles,
             "formula": props["formula"],
@@ -704,7 +724,7 @@ LEGACY_DIRS = {"data": ("mol", "cluster"), "ATP": ("atp", "mol")}
 # 2026-12-31; a sugar/ picture is taken only when sugar/ no longer exports that
 # stem (the sac-* chains stay in sugar/).
 MEDIA_SOURCES = {
-    "mol": ("data", "protein", "dna", "rna", "atp", "ATP", "sugar"),
+    "mol": ("data", "protein", "dna", "rna", "atp", "ATP", "sugar", "med"),
     "cluster": ("data",),
     "atp": ("ATP",),
 }
@@ -832,8 +852,11 @@ def write_redirects(root: Path, out: Path, molecules: list, previous_ids: list) 
             old_map = {}
     new_ids = {record["id"] for record in molecules}
     by_stem = {}
+    by_norm = {}
     for record in molecules:
-        by_stem.setdefault(record["id"].split("/", 1)[1].casefold(), []).append(record["id"])
+        st = record["id"].split("/", 1)[1].casefold()
+        by_stem.setdefault(st, []).append(record["id"])
+        by_norm.setdefault(st.replace("_", "-"), []).append(record["id"])
     units = _unit_sources(root)
     mol_dir = root / "mol"
 
@@ -842,13 +865,13 @@ def write_redirects(root: Path, out: Path, molecules: list, previous_ids: list) 
             return None
         directory, stem = old_id.split("/", 1)
         directory = {"ATP": "atp"}.get(directory, directory)
-        if directory in ("protein", "dna", "rna", "atp", "cluster", "sugar", "lipid"):
+        if directory in ("protein", "dna", "rna", "atp", "cluster", "sugar", "lipid", "med"):
             source = units.get((directory, stem.casefold()))
             if source is not None:
                 exact = _exact_stem(mol_dir, source) or source
                 if f"mol/{exact}" in new_ids:
                     return f"mol/{exact}"
-        candidates = by_stem.get(stem.casefold(), [])
+        candidates = by_stem.get(stem.casefold(), []) or by_norm.get(stem.casefold().replace("_", "-"), [])
         if old_id in candidates:
             return None
         legacy = {"data": ("mol", "cluster"), "atp": ("atp", "mol")}.get(directory)
@@ -955,8 +978,9 @@ def main(argv=None) -> int:
     molecules = []
     skipped = []
     failures = []
+    db_tags = load_db_tags(root)
     for directory in DIRS:
-        exported, missing, bad = export_dir(root, directory, structures, out)
+        exported, missing, bad = export_dir(root, directory, structures, out, db_tags)
         molecules.extend(exported)
         skipped.extend(missing)
         failures.extend(bad)
