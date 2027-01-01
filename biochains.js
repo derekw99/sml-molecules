@@ -428,7 +428,7 @@ function bioVideoFigure(number, file, label, caption) {
 
 function bioSummaryNav() {
   const nav = el("p", "rxn-nav");
-  nav.append(link("#biochains", "← BioChains: all chains"), document.createTextNode(" · "), link("#", "Molecules"));
+  nav.append(link("#biochains", "← BioChains: all chains"), document.createTextNode(" · "), link("#browse", "Molecules"));
   return nav;
 }
 

@@ -941,6 +941,8 @@ async function boot() {
   } catch (error) {
     els.count.textContent = "The molecule index did not load.";
     els.status.textContent = "The molecule index did not load.";
+    installReactionRouting();
+    routeFromHash();
     return;
   }
   installReactionRouting();
@@ -974,8 +976,15 @@ async function boot() {
     if (mol) els.category.value = mol.category;
     state.category = els.category.value;
   }
+  const initialRoute = reactionRoute(currentHash());
+  if (initialRoute && (initialRoute.kind === "landing" || initialRoute.kind === "browse")) {
+    routeFromHash();
+    return;
+  }
+  setReactionMode(false);
   readControls();
   if (reactionStart) routeFromHash();
+  updateMainNav();
 }
 
 boot();
@@ -1007,7 +1016,18 @@ function currentHash() {
   }
 }
 
+const browseCategories = ["All", "CHOPNS", "Medicines", "Clusters", "ATP", "Proteins", "RNA", "DNA", "Lipids", "Sugars", "Favorites"];
+
+function browseCategory(value) {
+  const v = value.toLowerCase();
+  if (v === "lipid" || v === "lipids") return "Lipids";
+  return browseCategories.find((category) => category.toLowerCase() === v) || "All";
+}
+
 function reactionRoute(hash) {
+  if (hash === "" || hash === "home" || hash === "home/") return { kind: "landing" };
+  if (hash === "browse" || hash === "browse/") return { kind: "browse", category: "All" };
+  if (hash.startsWith("browse/")) return { kind: "browse", category: browseCategory(hash.slice(7).split("/")[0]) };
   if (hash === "reactions" || hash === "reactions/") return { kind: "index" };
   if (hash === "biochains" || hash === "biochains/") return { kind: "biochains" };
   if (hash === "biochains/summary" || hash === "biochains/summary/") return { kind: "biochain-summary" };
@@ -1247,12 +1267,17 @@ function setReactionMode(on) {
   const view = ensureReactionView();
   layout.hidden = on;
   view.hidden = !on;
-  if (on && playing) setPlaying(false);
+  const landing = document.getElementById("landing");
+  if (landing) landing.hidden = true;
+  if (on) {
+    if (playing) setPlaying(false);
+    els.movie.pause();
+  }
 }
 
 function navLine(extra) {
   const p = el("p", "rxn-nav");
-  p.append(link("#", "\u2190 Molecules"));
+  p.append(link("#browse", "\u2190 Molecules"));
   p.append(document.createTextNode(" \u00b7 "));
   p.append(link("#reactions", "All reactions"));
   if (extra) {
@@ -1310,7 +1335,7 @@ function showBioChains() {
   const view = rxnView;
   document.title = "BioChains · SML Molecules";
   const nav = el("p", "rxn-nav");
-  nav.append(link("#", "← Molecules"));
+  nav.append(link("#browse", "← Molecules"));
   const groups = [["protein", "Proteins"], ["dna", "DNA"], ["rna", "RNA"]];
   const lists = groups.map(([dir]) => state.molecules.filter((m) => m.directory === dir));
   const total = lists.reduce((n, list) => n + list.length, 0);
@@ -1452,9 +1477,88 @@ async function fillMolReactions(mol) {
   box.hidden = false;
 }
 
+const biochainCategories = ["ATP", "Proteins", "RNA", "DNA", "Lipids", "Sugars"];
+
+function updateMainNav() {
+  const hash = currentHash();
+  document.querySelectorAll("nav.credit a").forEach((a) => {
+    const target = a.getAttribute("href");
+    const active = (target === "#" && (hash === "" || hash === "home" || hash === "home/")) ||
+      (target === "#reactions" && (hash === "reactions" || hash === "reactions/" || hash.startsWith("react/"))) ||
+      (target === "#biochains" && (hash === "biochains" || hash.startsWith("biochains/")));
+    if (active) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+}
+
+async function showLanding() {
+  ++rxnState.token;
+  setReactionMode(true);
+  rxnView.hidden = true;
+  const landing = document.getElementById("landing");
+  landing.hidden = false;
+  document.title = "SML Molecules";
+  const count = (category) => state.molecules.filter((m) => m.category === category).length;
+  const molecules = (n) => n + (n === 1 ? " molecule" : " molecules");
+  landing.querySelectorAll("[data-count]").forEach((node) => {
+    const category = node.dataset.count;
+    if (category === "All") node.textContent = String(state.molecules.length);
+    else if (category === "Biochains") {
+      node.textContent = molecules(state.molecules.filter((m) => biochainCategories.includes(m.category)).length);
+    } else if (category !== "Reactions") node.textContent = molecules(count(category));
+  });
+  window.scrollTo(0, 0);
+  const reactions = await loadReactionIndex();
+  const node = landing.querySelector('[data-count="Reactions"]');
+  if (reactions) {
+    const n = (reactions.reactions || []).length;
+    node.textContent = n + (n === 1 ? " reaction" : " reactions");
+  } else node.textContent = "";
+}
+
+function resetBrowseControls(category) {
+  els.category.value = category;
+  els.search.value = "";
+  els.hasRings.value = "any";
+  els.ringCount.value = "any";
+  els.ringSize.value = "any";
+  els.aromatic.value = "any";
+  els.chiral.value = "any";
+  els.verdict.value = "any";
+}
+
+function showBrowse(category) {
+  ++rxnState.token;
+  rxnState.view = null;
+  setReactionMode(false);
+  resetBrowseControls(category);
+  document.title = (category === "All" ? "Browse molecules" : (category === "Lipids" ? "Lipid" : category)) + " · SML Molecules";
+  readControls();
+  if (viewer) {
+    requestAnimationFrame(() => {
+      if (!document.querySelector("main.layout").hidden) {
+        viewer.resize();
+        viewer.zoomTo();
+        viewer.render();
+      }
+    });
+  }
+  window.scrollTo(0, 0);
+}
+
 function routeFromHash() {
   stopBioSummary();
+  updateMainNav();
   const route = reactionRoute(currentHash());
+  if (route && route.kind === "browse") {
+    showBrowse(route.category);
+    return true;
+  }
+  if (route && route.kind === "landing") {
+    rxnState.view = route;
+    showLanding();
+    return true;
+  }
   if (route) {
     rxnState.view = route;
     if (route.kind === "index") showReactionIndex();
@@ -1485,8 +1589,14 @@ async function showMoleculeFromHash() {
     }
   }
   if (requested && state.molecules.some((item) => item.id === requested)) {
+    const mol = state.molecules.find((item) => item.id === requested);
+    if (!filtered().some((item) => item.id === requested)) {
+      resetBrowseControls(mol.category);
+      state.category = mol.category;
+      readControls();
+    }
     if (requested !== state.currentId) select(requested, true);
-    else showMolecule(state.molecules.find((item) => item.id === requested));
+    else showMolecule(mol);
   } else if (state.currentId) {
     select(state.currentId, false);
   }
@@ -1496,7 +1606,7 @@ function installReactionRouting() {
   window.addEventListener("hashchange", () => {
     const result = routeFromHash();
     if (result === true) return;
-    if (result === "left") showMoleculeFromHash();
+    showMoleculeFromHash();
   });
   // Choosing a molecule while a reaction page is open returns to the browser.
   els.results.addEventListener("click", () => {
