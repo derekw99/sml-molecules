@@ -1009,6 +1009,7 @@ function currentHash() {
 
 function reactionRoute(hash) {
   if (hash === "reactions" || hash === "reactions/") return { kind: "index" };
+  if (hash === "biochains" || hash === "biochains/") return { kind: "biochains" };
   if (hash.startsWith("react/")) return { kind: "reaction", id: hash.slice(6).replace(/\/+$/, "") };
   return null;
 }
@@ -1298,6 +1299,59 @@ async function showReactionIndex() {
   window.scrollTo(0, 0);
 }
 
+function showBioChains() {
+  ++rxnState.token;
+  setReactionMode(true);
+  const view = rxnView;
+  document.title = "BioChains · SML Molecules";
+  const nav = el("p", "rxn-nav");
+  nav.append(link("#", "← Molecules"));
+  const groups = [["protein", "Proteins"], ["dna", "DNA"], ["rna", "RNA"]];
+  const lists = groups.map(([dir]) => state.molecules.filter((m) => m.directory === dir));
+  const total = lists.reduce((n, list) => n + list.length, 0);
+  const fragments = [nav, el("h2", "rxn-title", "BioChains"),
+    el("p", "rxn-note", total + " proteins, DNA and RNA chains exported from SML.")];
+  groups.forEach(([dir, title], i) => {
+    const list = lists[i];
+    const section = el("section", "bio-section");
+    section.dataset.directory = dir;
+    section.append(el("h3", null, title + " (" + list.length + ")"));
+    const table = el("table", "rxn-table rxn-index bio-table");
+    const head = document.createElement("thead");
+    const hr = document.createElement("tr");
+    for (const h of ["Name", "Atoms", "Eval", "Eval summary"]) {
+      const th = el("th", null, h);
+      th.scope = "col";
+      hr.append(th);
+    }
+    head.append(hr);
+    table.append(head);
+    const body = document.createElement("tbody");
+    for (const m of list) {
+      const tr = document.createElement("tr");
+      const name = el("td");
+      name.append(link(molHash(m.id), m.name || fileName(m)));
+      if (m.name && m.name !== fileName(m)) {
+        name.append(document.createElement("br"), el("span", "rxn-tag", fileName(m)));
+      }
+      const verdict = el("td");
+      verdict.append(el("span", "pill " + verdictClass(m.verdict), verdictText(m.verdict)));
+      tr.append(name,
+        el("td", "num", m.atom_count != null ? String(m.atom_count) : "—"),
+        verdict,
+        el("td", null, m.eval_summary || "—"));
+      body.append(tr);
+    }
+    table.append(body);
+    const wrap = el("div", "rxn-scroll");
+    wrap.append(table);
+    section.append(wrap);
+    fragments.push(section);
+  });
+  view.replaceChildren(...fragments);
+  window.scrollTo(0, 0);
+}
+
 async function showReaction(id) {
   const token = ++rxnState.token;
   setReactionMode(true);
@@ -1393,6 +1447,7 @@ function routeFromHash() {
   if (route) {
     rxnState.view = route;
     if (route.kind === "index") showReactionIndex();
+    else if (route.kind === "biochains") showBioChains();
     else showReaction(route.id);
     return true;
   }
