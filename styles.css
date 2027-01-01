@@ -903,3 +903,4 @@ main.layout[hidden], .rxn-view[hidden] { display: none; }
   background: #edf5f2;
   font-size: 14px;
 }
+.bio-figure video { display: block; width: 100%; max-width: 720px; height: auto; margin: 0 auto; border-radius: 6px; background: #fff; }

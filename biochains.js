@@ -412,6 +412,20 @@ function bioImageFigure(number, file, alt, caption) {
   return fig;
 }
 
+function bioVideoFigure(number, file, label, caption) {
+  const fig = el("figure", "bio-figure bio-video-figure");
+  const vid = document.createElement("video");
+  vid.src = "biochains/" + file + "?v=20270101rdom";
+  vid.controls = true;
+  vid.loop = true;
+  vid.muted = true;
+  vid.playsInline = true;
+  vid.preload = "metadata";
+  vid.setAttribute("aria-label", label);
+  fig.append(vid, el("figcaption", null, "Figure " + number + ". " + caption));
+  return fig;
+}
+
 function bioSummaryNav() {
   const nav = el("p", "rxn-nav");
   nav.append(link("#biochains", "← BioChains: all chains"), document.createTextNode(" · "), link("#", "Molecules"));
@@ -469,6 +483,18 @@ function showBioChainSummary() {
     [8, "dna_torsions.png", "DNA torsion and sugar pucker maps", "DNA backbone torsions, glycosidic angles and sugar puckering in OPT=0 and OPT=1."],
   ];
   for (const [n, file, alt, caption] of summaries) root.append(bioImageFigure(n, file, alt, caption));
+
+  root.append(el("h3", null, "Dynamic RDOM torsion motion (T = 300 K)"));
+  root.append(el("p", null, "These 3D movies illustrate SML’s temperature-driven RDOM torsion motion on two-unit chains. Each rotatable torsion oscillates around its built angle by an amplitude inversely related to its RDOM barrier energy V: amp = 18° × T / (T + 60·V) for V < 15 kJ/mol, and 0° at or above 15 kJ/mol (illustrative scaling, not an exact Boltzmann distribution). Each rotation is a rigid SO(3) turn that preserves bond lengths and atomic unit-vector frames."));
+  const movies = [
+    [9, "gly_cys.mp4", "Gly-Cys dipeptide 3D RDOM torsion movie",
+      "Gly–Cys dipeptide at T = 300 K (Gly has no side chain; Cys has a –CH₂–SH thiol with yellow S). Low-barrier backbone torsions φ and ψ (V = 0.9 kJ/mol, ±15.25°) swing visibly; terminal and side-chain torsions (4.9–12.1 kJ/mol, ±5.26°–9.09°) swing moderately; the high-barrier peptide bond ω (75.3 kJ/mol) and C-terminal C–OH (54.4 kJ/mol) exceed the 15 kJ/mol cutoff and stay rigid (0°)."],
+    [10, "rna_au.mp4", "RNA ApU dinucleotide 3D RDOM torsion movie",
+      "RNA dinucleotide ApU (purine A + pyrimidine U) at T = 300 K. Low-barrier backbone torsions β and ε (V = 4.5 kJ/mol, ±9.47°) swing most, glycosidic χ (8.3 kJ/mol, ±6.77°) swings moderately, α, γ and ζ (12.1 kJ/mol, ±5.26°) move less, and the endocyclic sugar-ring torsion δ is not an RDOM bond and stays fixed (0°)."],
+    [11, "dna_gc.mp4", "DNA dGpC dinucleotide 3D RDOM torsion movie",
+      "DNA dinucleotide dGpC (purine G + pyrimidine C) at T = 300 K. Backbone torsions β and ε (V = 4.5 kJ/mol, ±9.47°) swing most, glycosidic χ (8.3 kJ/mol, ±6.77°) swings moderately, α, γ and ζ (12.1 kJ/mol, ±5.26°) move less, and endocyclic δ stays fixed (0°)."],
+  ];
+  for (const [n, file, label, caption] of movies) root.append(bioVideoFigure(n, file, label, caption));
   const bottom = bioSummaryNav();
   bottom.classList.add("bio-bottom-nav");
   root.append(bottom);
