@@ -38,7 +38,7 @@
  "electrons": 0.0,
  "balanced": true,
  "energy_chg_note": "literature dHrxn(298.15 K), gas phase, from ATcT v1.130 dHf(298.15 K); see notes/reaction_energy.md",
- "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 143.500 + dP1..dP5 0.000; excluded dP6 141.640",
+ "energy_calc_note": "SML ReactionE = dBondingE + dP1..dP5 (P6 excluded); dBondingE 143.500 + dP1..dP5 0.000; excluded dP6 184.175",
  "form_parameters": {
   "wavelength_nm": 254.0,
   "photons": 1.0,
