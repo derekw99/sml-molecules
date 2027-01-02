@@ -1091,3 +1091,14 @@ nav.credit a:focus-visible, .landing a:focus-visible {
 .rxn-step-list li { margin: 1px 0; }
 .rxn-mult { color: var(--muted); }
 .rxn-composites td.rxn-step-links { min-width: 220px; }
+@media (max-width: 700px) {
+  /* Phone: each composite becomes a block, with its net equation and steps below its name. */
+  .rxn-composites, .rxn-composites tbody, .rxn-composites tr, .rxn-composites td { display: block; width: auto; }
+  .rxn-composites thead { display: none; }
+  .rxn-composites tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  .rxn-composites td { border: 0; padding: 2px 0; min-width: 0; }
+  .rxn-composites td:first-child { font-weight: 600; }
+  .rxn-composites td.rxn-step-links { min-width: 0; }
+  .rxn-composites td:last-child { color: var(--muted); font-size: 13px; }
+  .rxn-composites td:last-child::before { content: "Group: "; }
+}
