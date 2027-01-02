@@ -1,0 +1,218 @@
+{
+ "id": "glycolysis/glycolysis",
+ "kind": "composite",
+ "title": "Glycolysis (glucose to 2 pyruvate)",
+ "description": "glycolysis: glucose to 2 pyruvate (composite, every enzyme step)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "glycolysis/hexokinase",
+   "title": "Step 1, hexokinase, glucose to G6P",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 65.111,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 2,
+   "id": "glycolysis/phosphoglucose_isomerase",
+   "title": "Step 2, phosphoglucose isomerase, G6P to F6P",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -17.213,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 3,
+   "id": "glycolysis/phosphofructokinase",
+   "title": "Step 3, phosphofructokinase-1, F6P to F1,6BP",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 11.075,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 4,
+   "id": "glycolysis/aldolase",
+   "title": "Step 4, aldolase, F1,6BP to DHAP + G3P",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 25.492,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 5,
+   "id": "glycolysis/triose_phosphate_isomerase",
+   "title": "Step 5, triose-phosphate isomerase, DHAP to G3P",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 3.322,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 6,
+   "id": "glycolysis/gapdh",
+   "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -402.463,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 7,
+   "id": "glycolysis/phosphoglycerate_kinase",
+   "title": "Step 7, phosphoglycerate kinase, 1,3-BPG to 3PG",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -6.161,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 8,
+   "id": "glycolysis/phosphoglycerate_mutase",
+   "title": "Step 8, phosphoglycerate mutase, 3PG to 2PG",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -0.096,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 9,
+   "id": "glycolysis/enolase",
+   "title": "Step 9, enolase, 2PG to PEP",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -79.424,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 10,
+   "id": "glycolysis/pyruvate_kinase",
+   "title": "Step 10, pyruvate kinase, PEP to pyruvate",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 83.198,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "Adenosine diphosphate",
+   "coefficient": 2.0,
+   "id": "mol/ADP",
+   "source": "mol/ADP"
+  },
+  {
+   "role": "reactant",
+   "text": "alpha D-Glucose",
+   "coefficient": 1.0,
+   "id": "mol/glucose",
+   "source": "mol/glucose"
+  },
+  {
+   "role": "reactant",
+   "text": "NAD+",
+   "coefficient": 2.0,
+   "id": "mol/NAD",
+   "source": "mol/NAD"
+  },
+  {
+   "role": "reactant",
+   "text": "Phosphoric acid",
+   "coefficient": 2.0,
+   "id": "mol/phosphoric_acid",
+   "source": "mol/phosphoric_acid"
+  },
+  {
+   "role": "product",
+   "text": "Adenosine triphosphate",
+   "coefficient": 2.0,
+   "id": "mol/ATP",
+   "source": "mol/ATP"
+  },
+  {
+   "role": "product",
+   "text": "Hydronium",
+   "coefficient": 2.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium"
+  },
+  {
+   "role": "product",
+   "text": "NADH",
+   "coefficient": 2.0,
+   "id": "mol/NADH",
+   "source": "mol/NADH"
+  },
+  {
+   "role": "product",
+   "text": "Pyruvic Acid",
+   "coefficient": 2.0,
+   "id": "mol/pyruvic-acid",
+   "source": "mol/pyruvic-acid"
+  }
+ ],
+ "equation": "2 Adenosine diphosphate + alpha D-Glucose + 2 NAD+ + 2 Phosphoric acid -> 2 Adenosine triphosphate + 2 Hydronium + 2 NADH + 2 Pyruvic Acid",
+ "energy_chg": null,
+ "energy_calc": -722.106,
+ "energy_nonheat": 0.0,
+ "nonheat_by_form": {},
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "subtotals": {
+  "location": [
+   {
+    "group": "cytosol",
+    "steps": 10,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -722.106,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ]
+ }
+}

@@ -433,6 +433,12 @@ def export_reactions(root: Path, out: Path, site_ids: set[str]) -> dict:
             "energy_form": rec.get("energy_form", "composite"),
             "group": rid.rsplit("/", 1)[0] if "/" in rid else "",
         })
+        if rec["kind"] == "composite":
+            # Direct sub-steps, so the index can list composites with links to their steps.
+            listing[-1]["steps"] = [{"id": st["id"], "title": st["title"], "kind": st["kind"],
+                                     "multiplier": st.get("multiplier", 1)}
+                                    for st in rec.get("steps", [])]
+            listing[-1]["energy_calc"] = rec.get("energy_calc")
     unresolved = {k: sorted(v) for k, v in sorted(resolver.unresolved.items())}
     index = {
         "count": len(listing),

@@ -1,0 +1,48 @@
+{
+ "id": "glycolysis/phosphoglucose_isomerase",
+ "kind": "reaction",
+ "title": "Step 2, phosphoglucose isomerase, G6P to F6P",
+ "description": "phosphoglucose isomerase: glucose 6-phosphate to fructose 6-phosphate",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "G6P",
+   "coefficient": 1.0,
+   "id": "mol/glucose_6-phosphate",
+   "source": "mol/glucose_6-phosphate",
+   "name": "D-Glucose 6-phosphate"
+  },
+  {
+   "role": "product",
+   "text": "F6P",
+   "coefficient": 1.0,
+   "id": "mol/fructose_6-phosphate",
+   "source": "mol/fructose_6-phosphate",
+   "name": "D-Fructose 6-phosphate"
+  },
+  {
+   "role": "catalyst",
+   "text": "phosphoglucose isomerase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "G6P -> F6P",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -17.213,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, D-glucose 6-phosphate -> D-fructose 6-phosphate, pH 7.5, 25 C; +/- 1.4",
+ "energy_g": 2.1,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/glycolysis",
+   "title": "Glycolysis (glucose to 2 pyruvate)"
+  }
+ ]
+}

@@ -4526,6 +4526,89 @@
       "jpg": "molecules/images/mol/2-nitrotoluene.jpg"
     },
     {
+      "id": "mol/2-phosphoglyceric_acid",
+      "name": "2-Phosphoglyceric acid",
+      "category": "CHOPNS",
+      "tags": [],
+      "directory": "mol",
+      "smiles": "O=C(O)[C@@H](CO)OP(=O)(O)O",
+      "formula": "C3H7O7P",
+      "molecular_weight": 186.06,
+      "heavy_atoms": 11,
+      "atom_count": 18,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.6%, max angle diff 6.9%; first issue: angle O5-P1-O6  113.2  119.7  -5.4%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle O5-P1-O6  113.2  119.7  -5.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O6-P1-O7  105.4  98.6  +6.9%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/2-phosphoglyceric_acid.sdf",
+      "structure_atoms": 18,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "C2",
+        "H2",
+        "C3",
+        "O3",
+        "O4",
+        "P1",
+        "O5",
+        "O6",
+        "O7",
+        "H1",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O5",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/2-phosphoglyceric_acid.mp4",
+      "aka": [
+        "2-PG",
+        "2-PGA",
+        "2-Phosphoglycerate",
+        "D-2-Phosphoglyceric acid"
+      ],
+      "chmp": "2-phospho-D-glycerate, isomer of 3-phosphoglyceric acid; written in the neutral acid form like 3-phosphoglyceric acid",
+      "jpg": "molecules/images/mol/2-phosphoglyceric_acid.jpg"
+    },
+    {
       "id": "mol/2-pyridone",
       "name": "2-Pyridone",
       "category": "CHOPNS",
@@ -20936,6 +21019,99 @@
         "gal-d-open"
       ],
       "jpg": "molecules/images/mol/gal-d-open.jpg"
+    },
+    {
+      "id": "mol/glucose_6-phosphate",
+      "name": "D-Glucose 6-phosphate",
+      "category": "CHOPNS",
+      "tags": [
+        "Sugar"
+      ],
+      "directory": "mol",
+      "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "formula": "C6H13O9P",
+      "molecular_weight": 260.13,
+      "heavy_atoms": 16,
+      "atom_count": 29,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 4,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 2.4%, max angle diff 5.2%; first issue: angle C3-C4-C5  109.5  115.4  -5.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle C3-C4-C5  109.5  115.4  -5.2%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/glucose_6-phosphate.sdf",
+      "structure_atoms": 29,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "H2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "H8",
+        "O5",
+        "C6",
+        "O6",
+        "P1",
+        "O7",
+        "O8",
+        "O9",
+        "H1",
+        "H3",
+        "H5",
+        "H7",
+        "H9",
+        "H10",
+        "H11",
+        "H12",
+        "H13"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O7",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/glucose_6-phosphate.mp4",
+      "aka": [
+        "G6P",
+        "Glucose-6-phosphate",
+        "D-Glucose 6-phosphate",
+        "Robison ester"
+      ],
+      "phyp": "white solid (as salts); very soluble in water",
+      "chmp": "aldose phosphate; open-chain aldehydo form, as the other sugar phosphates in mol/; phosphate ester pKa ~1 and ~6",
+      "jpg": "molecules/images/mol/glucose_6-phosphate.jpg"
     },
     {
       "id": "mol/glc-d-open",
@@ -43849,6 +44025,500 @@
       "phyp": "reactive liquid imine; readily oligomerizes to 1,3,5-triphenylhexahydro-1,3,5-triazine",
       "chmp": "conjugated C=N imine bond (1.273 \u00c5) linked to phenyl ring (N-C(ar) 1.410 \u00c5); undergoes [4+2] aza-Diels-Alder cycloadditions",
       "jpg": "molecules/images/mol/N-phenylmethanimine.jpg"
+    },
+    {
+      "id": "mol/NAD",
+      "name": "NAD+",
+      "category": "CHOPNS",
+      "tags": [],
+      "directory": "mol",
+      "smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+      "formula": "C21H28N7O14P2+",
+      "molecular_weight": 664.44,
+      "heavy_atoms": 44,
+      "atom_count": 72,
+      "ring_count": 5,
+      "ring_sizes": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 3,
+      "chiral_centers": 10,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 3.5%, max angle diff 8.8%; first issue: angle PB_2-O2B_2-HOB2_2  108.9  116.6  -6.6%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "angle PB_2-O2B_2-HOB2_2  108.9  116.6  -6.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle PA_2-O2A_2-HOA2_2  108.9  119.4  -8.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4'_2-C4'_2-C3'_2  112.9  107.3  +5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H61_2-N6_2-H62_2  110.0  119.4  -7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_2-N3_2-C4_2  119.0  112.4  +5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1'_2-C2'_2-C3'_2  108.9  103.1  +5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.005 A (ref 0.174); conformation sml planar, ref envelope; max ring-bond diff 1.7%"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C1_1 O4_1 C4_1 C3_1 C2_1]: max out-of-plane 0.015 A (ref 0.211); conformation sml planar, ref envelope; max ring-bond diff 2.4%"
+        }
+      ],
+      "file": "molecules/structures/mol/NAD.sdf",
+      "structure_atoms": 72,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6_1",
+        "C6_1",
+        "O6_1",
+        "C7_1",
+        "C8_1",
+        "C9_1",
+        "C10_1",
+        "N1_1",
+        "C1_1",
+        "H1_1",
+        "O4_1",
+        "C4_1",
+        "H4_1",
+        "C5_1",
+        "O5_1",
+        "PB_2",
+        "O1B_2",
+        "O2B_2",
+        "O3A_2",
+        "PA_2",
+        "O1A_2",
+        "O2A_2",
+        "O5'_2",
+        "C5'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C1'_2",
+        "H1'_2",
+        "N9_2",
+        "C8_2",
+        "N7_2",
+        "C5_2",
+        "C6_2",
+        "N6_2",
+        "N1_2",
+        "C2_2",
+        "N3_2",
+        "C4_2",
+        "C2'_2",
+        "H2'_2",
+        "O2'_2",
+        "C3'_2",
+        "H3'_2",
+        "O3'_2",
+        "C3_1",
+        "H3_1",
+        "O3_1",
+        "C2_1",
+        "H2_1",
+        "O2_1",
+        "C11_1",
+        "H6_1",
+        "H7_1",
+        "H8_1",
+        "H9_1",
+        "H10_1",
+        "H52_1",
+        "H51_1",
+        "HOB2_2",
+        "HOA2_2",
+        "H5'_2",
+        "H5''_2",
+        "H8_2",
+        "H61_2",
+        "H62_2",
+        "H2_2",
+        "HO2'_2",
+        "HO3'_2",
+        "HO3_1",
+        "HO2_1",
+        "H11_1"
+      ],
+      "special_types": [
+        {
+          "label": "N6_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "C6_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C7_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C9_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C10_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_1",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "PB_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1B_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PA_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1A_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "N9_2",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N7_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C5_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C11_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        }
+      ],
+      "video": "molecules/videos/mol/NAD.mp4",
+      "aka": [
+        "NAD+",
+        "NAD",
+        "Nicotinamide adenine dinucleotide",
+        "Nadide"
+      ],
+      "phyp": "white powder; very soluble in water; unstable in alkali",
+      "chmp": "nicotinamide adenine dinucleotide, oxidized form; pyridinium cation; written with neutral phosphate OH groups and charge +1, like NADP+",
+      "jpg": "molecules/images/mol/NAD.jpg"
+    },
+    {
+      "id": "mol/NADH",
+      "name": "NADH",
+      "category": "CHOPNS",
+      "tags": [],
+      "directory": "mol",
+      "smiles": "NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1",
+      "formula": "C21H29N7O14P2",
+      "molecular_weight": 665.45,
+      "heavy_atoms": 44,
+      "atom_count": 73,
+      "ring_count": 5,
+      "ring_sizes": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 10,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 5.7%, max angle diff 9.3%; first issue: bond O2A_2-HOA2_2  0.963  1.022  -5.7%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O2A_2-HOA2_2  0.963  1.022  -5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H62_2-N6_2-H61_2  110.0  121.2  -9.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_2-N3_2-C4_2  119.0  113.1  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C1_1 O4_1 C4_1 C3_1 C2_1]: max out-of-plane 0.000 A (ref 0.188); conformation sml planar, ref envelope; max ring-bond diff 2.5%"
+        }
+      ],
+      "file": "molecules/structures/mol/NADH.sdf",
+      "structure_atoms": 73,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6_1",
+        "C6_1",
+        "O6_1",
+        "C7_1",
+        "C8_1",
+        "N1_1",
+        "C1_1",
+        "H1_1",
+        "O4_1",
+        "C4_1",
+        "H4_1",
+        "C5_1",
+        "O5_1",
+        "PB_2",
+        "O1B_2",
+        "O2B_2",
+        "O3A_2",
+        "PA_2",
+        "O1A_2",
+        "O2A_2",
+        "O5'_2",
+        "C5'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C1'_2",
+        "H1'_2",
+        "N9_2",
+        "C8_2",
+        "N7_2",
+        "C5_2",
+        "C6_2",
+        "N6_2",
+        "N1_2",
+        "C2_2",
+        "N3_2",
+        "C4_2",
+        "C2'_2",
+        "H2'_2",
+        "O2'_2",
+        "C3'_2",
+        "H3'_2",
+        "O3'_2",
+        "C3_1",
+        "H3_1",
+        "O3_1",
+        "C2_1",
+        "H2_1",
+        "O2_1",
+        "C9_1",
+        "C10_1",
+        "C11_1",
+        "H6_1",
+        "H7_1",
+        "H8_1",
+        "H52_1",
+        "H51_1",
+        "HOB2_2",
+        "HOA2_2",
+        "H5'_2",
+        "H5''_2",
+        "H8_2",
+        "H62_2",
+        "H61_2",
+        "H2_2",
+        "HO2'_2",
+        "HO3'_2",
+        "HO3_1",
+        "HO2_1",
+        "H9_1",
+        "H10_1",
+        "H11_1",
+        "H12_1"
+      ],
+      "special_types": [
+        {
+          "label": "N6_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "C6_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C7_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C8_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "N1_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "PB_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1B_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PA_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1A_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "N9_2",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N7_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C5_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C9_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C10_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        }
+      ],
+      "video": "molecules/videos/mol/NADH.mp4",
+      "aka": [
+        "NADH",
+        "Reduced nicotinamide adenine dinucleotide"
+      ],
+      "phyp": "pale yellow solid; soluble in water; absorbs at 340 nm",
+      "chmp": "1,4-dihydronicotinamide form of NAD; neutral, written like NADPH",
+      "jpg": "molecules/images/mol/NADH.jpg"
     },
     {
       "id": "mol/NADP",

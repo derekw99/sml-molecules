@@ -1084,3 +1084,10 @@ nav.credit a:focus-visible, .landing a:focus-visible {
   .landing-terms, .landing-subsections { grid-template-columns: 1fr; }
   .landing-hbonds { padding-left: 18px; }
 }
+
+/* Reactions index: composite reactions listed apart from single-step reactions */
+.rxn-subtitle { margin: 22px 0 6px; font-size: 1.15em; }
+.rxn-step-list { margin: 0; padding-left: 1.4em; }
+.rxn-step-list li { margin: 1px 0; }
+.rxn-mult { color: var(--muted); }
+.rxn-composites td.rxn-step-links { min-width: 220px; }

@@ -1,0 +1,64 @@
+{
+ "id": "glycolysis/phosphofructokinase",
+ "kind": "reaction",
+ "title": "Step 3, phosphofructokinase-1, F6P to F1,6BP",
+ "description": "phosphofructokinase-1: fructose 6-phosphate + ATP to fructose 1,6-bisphosphate + ADP",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "F6P",
+   "coefficient": 1.0,
+   "id": "mol/fructose_6-phosphate",
+   "source": "mol/fructose_6-phosphate",
+   "name": "D-Fructose 6-phosphate"
+  },
+  {
+   "role": "reactant",
+   "text": "ATP",
+   "coefficient": 1.0,
+   "id": "mol/ATP",
+   "source": "mol/ATP",
+   "name": "Adenosine triphosphate"
+  },
+  {
+   "role": "product",
+   "text": "F1,6BP",
+   "coefficient": 1.0,
+   "id": "mol/fructose_1_6-bisphosphate",
+   "source": "mol/fructose_1_6-bisphosphate",
+   "name": "D-Fructose 1,6-bisphosphate"
+  },
+  {
+   "role": "product",
+   "text": "ADP",
+   "coefficient": 1.0,
+   "id": "mol/ADP",
+   "source": "mol/ADP",
+   "name": "Adenosine diphosphate"
+  },
+  {
+   "role": "catalyst",
+   "text": "phosphofructokinase-1",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "F6P + ATP -> F1,6BP + ADP",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 11.075,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, D-fructose 6-phosphate + ATP -> D-fructose 1,6-bisphosphate + ADP, pH 7.5, 25 C; +/- 2.1",
+ "energy_g": -21.6,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/glycolysis",
+   "title": "Glycolysis (glucose to 2 pyruvate)"
+  }
+ ]
+}

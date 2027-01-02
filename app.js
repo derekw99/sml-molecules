@@ -1314,27 +1314,71 @@ async function showReactionIndex() {
   }
   const list = index.reactions || [];
   view.append(el("p", "rxn-note", list.length + " reactions exported from the SML reaction files. Composite reactions are made of steps."));
-  const table = el("table", "rxn-table rxn-index");
-  const head = document.createElement("thead");
-  const hr = document.createElement("tr");
-  for (const h of ["Reaction", "Equation", "Type", "Group"]) hr.append(el("th", null, h));
-  head.append(hr);
-  table.append(head);
-  const body = document.createElement("tbody");
-  for (const r of list) {
-    const tr = document.createElement("tr");
-    const td = el("td");
-    td.append(link(rxnHash(r.id), r.title));
-    tr.append(td);
-    tr.append(el("td", "rxn-eq-cell", (r.equation || "").replace("->", "\u2192").replace(/e-(?=\s|$| \+)/g, "e\u207b")));
-    tr.append(el("td", null, r.kind === "composite" ? "composite" : r.energy_form || "heat"));
-    tr.append(el("td", null, r.group || ""));
-    body.append(tr);
+  const composites = list.filter((r) => r.kind === "composite");
+  const singles = list.filter((r) => r.kind !== "composite");
+  const eqText = (r) => (r.equation || "").replace("->", "\u2192").replace(/e-(?=\s|$| \+)/g, "e\u207b");
+  function indexTable(rows, withType) {
+    const table = el("table", "rxn-table rxn-index");
+    const head = document.createElement("thead");
+    const hr = document.createElement("tr");
+    for (const h of withType ? ["Reaction", "Equation", "Type", "Group"] : ["Reaction", "Equation", "Group"]) hr.append(el("th", null, h));
+    head.append(hr);
+    table.append(head);
+    const body = document.createElement("tbody");
+    for (const r of rows) {
+      const tr = document.createElement("tr");
+      const td = el("td");
+      td.append(link(rxnHash(r.id), r.title));
+      tr.append(td);
+      tr.append(el("td", "rxn-eq-cell", eqText(r)));
+      if (withType) tr.append(el("td", null, r.energy_form || "heat"));
+      tr.append(el("td", null, r.group || ""));
+      body.append(tr);
+    }
+    table.append(body);
+    const wrap = el("div", "rxn-scroll");
+    wrap.append(table);
+    return wrap;
   }
-  table.append(body);
-  const wrap = el("div", "rxn-scroll");
-  wrap.append(table);
-  view.append(wrap);
+  if (composites.length) {
+    view.append(el("h3", "rxn-subtitle", "Composite reactions (" + composites.length + ")"));
+    view.append(el("p", "rxn-note", "Each composite is built from sub-steps; its steps are listed with it and stay in the single-step list below."));
+    const ctable = el("table", "rxn-table rxn-index rxn-composites");
+    const chead = document.createElement("thead");
+    const chr = document.createElement("tr");
+    for (const h of ["Composite reaction", "Net equation", "Steps", "Group"]) chr.append(el("th", null, h));
+    chead.append(chr);
+    ctable.append(chead);
+    const cbody = document.createElement("tbody");
+    for (const r of composites) {
+      const tr = document.createElement("tr");
+      const td = el("td");
+      td.append(link(rxnHash(r.id), r.title));
+      tr.append(td);
+      tr.append(el("td", "rxn-eq-cell", eqText(r)));
+      const std = el("td", "rxn-step-links");
+      const ol = el("ol", "rxn-step-list");
+      for (const st of r.steps || []) {
+        const li = el("li");
+        li.append(link(rxnHash(st.id), st.title));
+        const mult = Number(st.multiplier || 1);
+        if (mult !== 1) li.append(el("span", "rxn-mult", " \u00d7 " + coeffText(mult).trim()));
+        if (st.kind === "composite") li.append(el("span", "rxn-tag", " composite"));
+        ol.append(li);
+      }
+      if (!(r.steps || []).length) std.append(link(rxnHash(r.id), "see steps"));
+      std.append(ol);
+      tr.append(std);
+      tr.append(el("td", null, r.group || ""));
+      cbody.append(tr);
+    }
+    ctable.append(cbody);
+    const cwrap = el("div", "rxn-scroll");
+    cwrap.append(ctable);
+    view.append(cwrap);
+  }
+  view.append(el("h3", "rxn-subtitle", "Single-step reactions (" + singles.length + ")"));
+  view.append(indexTable(singles, true));
   window.scrollTo(0, 0);
 }
 

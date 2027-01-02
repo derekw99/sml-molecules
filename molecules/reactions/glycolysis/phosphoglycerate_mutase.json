@@ -1,0 +1,48 @@
+{
+ "id": "glycolysis/phosphoglycerate_mutase",
+ "kind": "reaction",
+ "title": "Step 8, phosphoglycerate mutase, 3PG to 2PG",
+ "description": "phosphoglycerate mutase: 3-phosphoglycerate to 2-phosphoglycerate",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "3PG",
+   "coefficient": 1.0,
+   "id": "mol/3-phosphoglyceric_acid",
+   "source": "mol/3-phosphoglyceric_acid",
+   "name": "3-Phosphoglyceric acid"
+  },
+  {
+   "role": "product",
+   "text": "2PG",
+   "coefficient": 1.0,
+   "id": "mol/2-phosphoglyceric_acid",
+   "source": "mol/2-phosphoglyceric_acid",
+   "name": "2-Phosphoglyceric acid"
+  },
+  {
+   "role": "catalyst",
+   "text": "phosphoglycerate mutase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "3PG -> 2PG",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -0.096,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, 3-phospho-D-glycerate -> 2-phospho-D-glycerate, pH 7.5, 25 C; +/- 1.7",
+ "energy_g": 3.9,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/glycolysis",
+   "title": "Glycolysis (glucose to 2 pyruvate)"
+  }
+ ]
+}

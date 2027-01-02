@@ -1,0 +1,64 @@
+{
+ "id": "glycolysis/hexokinase",
+ "kind": "reaction",
+ "title": "Step 1, hexokinase, glucose to G6P",
+ "description": "hexokinase: glucose + ATP to glucose 6-phosphate + ADP",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "glucose",
+   "coefficient": 1.0,
+   "id": "mol/glucose",
+   "source": "mol/glucose",
+   "name": "alpha D-Glucose"
+  },
+  {
+   "role": "reactant",
+   "text": "ATP",
+   "coefficient": 1.0,
+   "id": "mol/ATP",
+   "source": "mol/ATP",
+   "name": "Adenosine triphosphate"
+  },
+  {
+   "role": "product",
+   "text": "G6P",
+   "coefficient": 1.0,
+   "id": "mol/glucose_6-phosphate",
+   "source": "mol/glucose_6-phosphate",
+   "name": "D-Glucose 6-phosphate"
+  },
+  {
+   "role": "product",
+   "text": "ADP",
+   "coefficient": 1.0,
+   "id": "mol/ADP",
+   "source": "mol/ADP",
+   "name": "Adenosine diphosphate"
+  },
+  {
+   "role": "catalyst",
+   "text": "hexokinase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "glucose + ATP -> G6P + ADP",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 65.111,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, D-glucose + ATP -> D-glucose 6-phosphate + ADP, pH 7.5, 25 C; +/- 2.0",
+ "energy_g": -19.4,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/glycolysis",
+   "title": "Glycolysis (glucose to 2 pyruvate)"
+  }
+ ]
+}

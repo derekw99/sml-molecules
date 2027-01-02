@@ -1,5 +1,5 @@
 {
- "count": 80,
+ "count": 91,
  "reactions": [
   {
    "id": "photosynthesis/calvin/bpg_reduction",
@@ -111,7 +111,28 @@
    "kind": "composite",
    "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
    "energy_form": "composite",
-   "group": "photosynthesis"
+   "group": "photosynthesis",
+   "steps": [
+    {
+     "id": "photosynthesis/light_reactions",
+     "title": "Light reactions",
+     "kind": "composite",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/calvin_cycle",
+     "title": "Calvin cycle (3 CO2 to G3P)",
+     "kind": "composite",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/calvin/glucose_formation",
+     "title": "Glucose formation from 2 G3P (lumped)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    }
+   ],
+   "energy_calc": 2882.287
   },
   {
    "id": "photosynthesis/photosynthesis_C4",
@@ -119,7 +140,40 @@
    "kind": "composite",
    "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
    "energy_form": "composite",
-   "group": "photosynthesis"
+   "group": "photosynthesis",
+   "steps": [
+    {
+     "id": "photosynthesis/light_reactions",
+     "title": "Light reactions",
+     "kind": "composite",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/light/cyclic_photophosphorylation",
+     "title": "Cyclic photophosphorylation (ATP only)",
+     "kind": "reaction",
+     "multiplier": 12.0
+    },
+    {
+     "id": "photosynthesis/c4/c4_shuttle",
+     "title": "C4 shuttle (mesophyll and bundle sheath)",
+     "kind": "composite",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin_cycle",
+     "title": "Calvin cycle (3 CO2 to G3P)",
+     "kind": "composite",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/calvin/glucose_formation",
+     "title": "Glucose formation from 2 G3P (lumped)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    }
+   ],
+   "energy_calc": 2882.287
   },
   {
    "id": "photosynthesis/c4/c4_shuttle",
@@ -127,7 +181,58 @@
    "kind": "composite",
    "equation": "12 Adenosine triphosphate + 12 water -> 12 Adenosine diphosphate + 12 Phosphoric acid",
    "energy_form": "composite",
-   "group": "photosynthesis/c4"
+   "group": "photosynthesis/c4",
+   "steps": [
+    {
+     "id": "photosynthesis/c4/co2_hydration",
+     "title": "CO2 hydration to bicarbonate",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/pep_carboxylase",
+     "title": "PEP carboxylase",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/phosphate_protonation",
+     "title": "H2PO4- protonation",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/oaa_to_malate",
+     "title": "OAA reduction to malate (NADPH)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/malate_decarboxylation",
+     "title": "Malate decarboxylation (NADP-malic enzyme)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/ppdk",
+     "title": "PPDK, pyruvate to PEP",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/ppi_hydrolysis",
+     "title": "Pyrophosphate hydrolysis",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/adenylate_kinase",
+     "title": "Adenylate kinase",
+     "kind": "reaction",
+     "multiplier": 6.0
+    }
+   ],
+   "energy_calc": 176.806
   },
   {
    "id": "photosynthesis/calvin_cycle",
@@ -135,7 +240,88 @@
    "kind": "composite",
    "equation": "9 Adenosine triphosphate + 3 Carbon dioxide + 6 Hydronium + 6 NADPH -> 9 Adenosine diphosphate + D-Glyceraldehyde 3-phosphate + 6 NADP+ + 8 Phosphoric acid + water",
    "energy_form": "composite",
-   "group": "photosynthesis"
+   "group": "photosynthesis",
+   "steps": [
+    {
+     "id": "photosynthesis/calvin/rubisco",
+     "title": "RuBisCO carboxylation",
+     "kind": "reaction",
+     "multiplier": 3.0
+    },
+    {
+     "id": "photosynthesis/calvin/pga_kinase",
+     "title": "3-PGA kinase (ATP)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/calvin/bpg_reduction",
+     "title": "1,3-BPG reduction to G3P (NADPH)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/calvin/triose_phosphate_isomerase",
+     "title": "TPI, G3P to DHAP",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/calvin/aldolase_fbp",
+     "title": "Aldolase, DHAP + G3P to F1,6BP",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin/fructose_bisphosphatase",
+     "title": "FBPase, F1,6BP to F6P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin/transketolase_f6p",
+     "title": "Transketolase, F6P + G3P to E4P + Xu5P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin/aldolase_sbp",
+     "title": "Aldolase, DHAP + E4P to S1,7BP",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin/sedoheptulose_bisphosphatase",
+     "title": "SBPase, S1,7BP to S7P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin/transketolase_s7p",
+     "title": "Transketolase, S7P + G3P to Xu5P + R5P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin/ribulose_phosphate_epimerase",
+     "title": "Epimerase, Xu5P to Ru5P",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/calvin/ribose_phosphate_isomerase",
+     "title": "Isomerase, R5P to Ru5P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin/phosphoribulokinase",
+     "title": "PRK, Ru5P + ATP to RuBP",
+     "kind": "reaction",
+     "multiplier": 3.0
+    }
+   ],
+   "energy_calc": 2111.09
   },
   {
    "id": "photosynthesis/cam/day_decarboxylation",
@@ -143,7 +329,34 @@
    "kind": "composite",
    "equation": "12 Adenosine triphosphate + 6 Malic Acid + 6 NADP+ + 12 water -> 12 Adenosine diphosphate + 6 Carbon dioxide + 6 Hydronium + 6 NADPH + 6 Phosphoenolpyruvate + 6 Phosphoric acid",
    "energy_form": "composite",
-   "group": "photosynthesis/cam"
+   "group": "photosynthesis/cam",
+   "steps": [
+    {
+     "id": "photosynthesis/c4/malate_decarboxylation",
+     "title": "Malate decarboxylation (NADP-malic enzyme)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/ppdk",
+     "title": "PPDK, pyruvate to PEP",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/ppi_hydrolysis",
+     "title": "Pyrophosphate hydrolysis",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/adenylate_kinase",
+     "title": "Adenylate kinase",
+     "kind": "reaction",
+     "multiplier": 6.0
+    }
+   ],
+   "energy_calc": -2072.881
   },
   {
    "id": "photosynthesis/cam/night_fixation",
@@ -151,7 +364,34 @@
    "kind": "composite",
    "equation": "6 Carbon dioxide + 6 Hydronium + 6 NADPH + 6 Phosphoenolpyruvate -> 6 Malic Acid + 6 NADP+ + 6 Phosphoric acid",
    "energy_form": "composite",
-   "group": "photosynthesis/cam"
+   "group": "photosynthesis/cam",
+   "steps": [
+    {
+     "id": "photosynthesis/c4/co2_hydration",
+     "title": "CO2 hydration to bicarbonate",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/pep_carboxylase",
+     "title": "PEP carboxylase",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/phosphate_protonation",
+     "title": "H2PO4- protonation",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/c4/oaa_to_malate",
+     "title": "OAA reduction to malate (NADPH)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    }
+   ],
+   "energy_calc": 2249.686
   },
   {
    "id": "photosynthesis/photosynthesis_CAM",
@@ -159,7 +399,46 @@
    "kind": "composite",
    "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
    "energy_form": "composite",
-   "group": "photosynthesis"
+   "group": "photosynthesis",
+   "steps": [
+    {
+     "id": "photosynthesis/light_reactions",
+     "title": "Light reactions",
+     "kind": "composite",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/light/cyclic_photophosphorylation",
+     "title": "Cyclic photophosphorylation (ATP only)",
+     "kind": "reaction",
+     "multiplier": 12.0
+    },
+    {
+     "id": "photosynthesis/cam/night_fixation",
+     "title": "CAM night CO2 fixation",
+     "kind": "composite",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/cam/day_decarboxylation",
+     "title": "CAM day decarboxylation",
+     "kind": "composite",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/calvin_cycle",
+     "title": "Calvin cycle (3 CO2 to G3P)",
+     "kind": "composite",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/calvin/glucose_formation",
+     "title": "Glucose formation from 2 G3P (lumped)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    }
+   ],
+   "energy_calc": 2882.287
   },
   {
    "id": "carbon_monoxide_combustion",
@@ -330,6 +609,77 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "glycolysis/glycolysis",
+   "title": "Glycolysis (glucose to 2 pyruvate)",
+   "kind": "composite",
+   "equation": "2 Adenosine diphosphate + alpha D-Glucose + 2 NAD+ + 2 Phosphoric acid -> 2 Adenosine triphosphate + 2 Hydronium + 2 NADH + 2 Pyruvic Acid",
+   "energy_form": "composite",
+   "group": "glycolysis",
+   "steps": [
+    {
+     "id": "glycolysis/hexokinase",
+     "title": "Step 1, hexokinase, glucose to G6P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/phosphoglucose_isomerase",
+     "title": "Step 2, phosphoglucose isomerase, G6P to F6P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/phosphofructokinase",
+     "title": "Step 3, phosphofructokinase-1, F6P to F1,6BP",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/aldolase",
+     "title": "Step 4, aldolase, F1,6BP to DHAP + G3P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/triose_phosphate_isomerase",
+     "title": "Step 5, triose-phosphate isomerase, DHAP to G3P",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/gapdh",
+     "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "glycolysis/phosphoglycerate_kinase",
+     "title": "Step 7, phosphoglycerate kinase, 1,3-BPG to 3PG",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "glycolysis/phosphoglycerate_mutase",
+     "title": "Step 8, phosphoglycerate mutase, 3PG to 2PG",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "glycolysis/enolase",
+     "title": "Step 9, enolase, 2PG to PEP",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "glycolysis/pyruvate_kinase",
+     "title": "Step 10, pyruvate kinase, PEP to pyruvate",
+     "kind": "reaction",
+     "multiplier": 2.0
+    }
+   ],
+   "energy_calc": -722.106
+  },
+  {
    "id": "photosynthesis/c4/phosphate_protonation",
    "title": "H2PO4- protonation",
    "kind": "reaction",
@@ -391,7 +741,28 @@
    "kind": "composite",
    "equation": "3 Adenosine diphosphate + 2 NADP+ + 3 Phosphoric acid + water -> 3 Adenosine triphosphate + 2 Hydronium + 2 NADPH + Oxygen",
    "energy_form": "composite",
-   "group": "photosynthesis"
+   "group": "photosynthesis",
+   "steps": [
+    {
+     "id": "photosynthesis/light/psii_water_oxidation",
+     "title": "PSII water oxidation (680 nm)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/light/psi_nadp_reduction",
+     "title": "PSI NADP+ reduction (700 nm)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/light/photophosphorylation",
+     "title": "Photophosphorylation (ATP synthase)",
+     "kind": "reaction",
+     "multiplier": 3.0
+    }
+   ],
+   "energy_calc": -213.596
   },
   {
    "id": "photosynthesis/c4/malate_decarboxylation",
@@ -602,6 +973,86 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "glycolysis/hexokinase",
+   "title": "Step 1, hexokinase, glucose to G6P",
+   "kind": "reaction",
+   "equation": "glucose + ATP -> G6P + ADP",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/pyruvate_kinase",
+   "title": "Step 10, pyruvate kinase, PEP to pyruvate",
+   "kind": "reaction",
+   "equation": "PEP + ADP -> pyruvic acid + ATP",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/phosphoglucose_isomerase",
+   "title": "Step 2, phosphoglucose isomerase, G6P to F6P",
+   "kind": "reaction",
+   "equation": "G6P -> F6P",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/phosphofructokinase",
+   "title": "Step 3, phosphofructokinase-1, F6P to F1,6BP",
+   "kind": "reaction",
+   "equation": "F6P + ATP -> F1,6BP + ADP",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/aldolase",
+   "title": "Step 4, aldolase, F1,6BP to DHAP + G3P",
+   "kind": "reaction",
+   "equation": "F1,6BP -> DHAP + G3P",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/triose_phosphate_isomerase",
+   "title": "Step 5, triose-phosphate isomerase, DHAP to G3P",
+   "kind": "reaction",
+   "equation": "DHAP -> G3P",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/gapdh",
+   "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+   "kind": "reaction",
+   "equation": "G3P + NAD+ + phosphoric acid + water -> 1,3-BPG + NADH + hydronium",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/phosphoglycerate_kinase",
+   "title": "Step 7, phosphoglycerate kinase, 1,3-BPG to 3PG",
+   "kind": "reaction",
+   "equation": "1,3-BPG + ADP -> 3PG + ATP",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/phosphoglycerate_mutase",
+   "title": "Step 8, phosphoglycerate mutase, 3PG to 2PG",
+   "kind": "reaction",
+   "equation": "3PG -> 2PG",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/enolase",
+   "title": "Step 9, enolase, 2PG to PEP",
+   "kind": "reaction",
+   "equation": "2PG -> PEP + water",
+   "energy_form": "heat",
+   "group": "glycolysis"
+  },
+  {
    "id": "photosynthesis/calvin/triose_phosphate_isomerase",
    "title": "TPI, G3P to DHAP",
    "kind": "reaction",
@@ -657,6 +1108,18 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/gapdh",
+    "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphoglycerate_kinase",
+    "title": "Step 7, phosphoglycerate kinase, 1,3-BPG to 3PG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C3",
     "title": "C3 photosynthesis",
     "kind": "composite",
@@ -679,6 +1142,12 @@
     "title": "CAM photosynthesis",
     "kind": "composite",
     "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
    }
   ],
   "mol/2-butane": [
@@ -687,6 +1156,26 @@
     "title": "1-Butene isomerization to trans-2-butene",
     "kind": "reaction",
     "via": "direct"
+   }
+  ],
+  "mol/2-phosphoglyceric_acid": [
+   {
+    "id": "glycolysis/phosphoglycerate_mutase",
+    "title": "Step 8, phosphoglycerate mutase, 3PG to 2PG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/enolase",
+    "title": "Step 9, enolase, 2PG to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
    }
   ],
   "mol/3-phosphoglyceric_acid": [
@@ -703,6 +1192,18 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/phosphoglycerate_kinase",
+    "title": "Step 7, phosphoglycerate kinase, 1,3-BPG to 3PG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphoglycerate_mutase",
+    "title": "Step 8, phosphoglycerate mutase, 3PG to 2PG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C3",
     "title": "C3 photosynthesis",
     "kind": "composite",
@@ -723,6 +1224,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    }
@@ -765,6 +1272,30 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/hexokinase",
+    "title": "Step 1, hexokinase, glucose to G6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/pyruvate_kinase",
+    "title": "Step 10, pyruvate kinase, PEP to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphofructokinase",
+    "title": "Step 3, phosphofructokinase-1, F6P to F1,6BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphoglycerate_kinase",
+    "title": "Step 7, phosphoglycerate kinase, 1,3-BPG to 3PG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C3",
     "title": "C3 photosynthesis",
     "kind": "composite",
@@ -797,6 +1328,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    },
@@ -889,6 +1426,30 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/hexokinase",
+    "title": "Step 1, hexokinase, glucose to G6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/pyruvate_kinase",
+    "title": "Step 10, pyruvate kinase, PEP to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphofructokinase",
+    "title": "Step 3, phosphofructokinase-1, F6P to F1,6BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphoglycerate_kinase",
+    "title": "Step 7, phosphoglycerate kinase, 1,3-BPG to 3PG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C3",
     "title": "C3 photosynthesis",
     "kind": "composite",
@@ -921,6 +1482,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    },
@@ -1079,6 +1646,34 @@
     "title": "Water-gas shift",
     "kind": "reaction",
     "via": "direct"
+   }
+  ],
+  "mol/NAD": [
+   {
+    "id": "glycolysis/gapdh",
+    "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/NADH": [
+   {
+    "id": "glycolysis/gapdh",
+    "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
    }
   ],
   "mol/NADP": [
@@ -1809,6 +2404,18 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/aldolase",
+    "title": "Step 4, aldolase, F1,6BP to DHAP + G3P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/triose_phosphate_isomerase",
+    "title": "Step 5, triose-phosphate isomerase, DHAP to G3P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/calvin/triose_phosphate_isomerase",
     "title": "TPI, G3P to DHAP",
     "kind": "reaction",
@@ -1835,6 +2442,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    }
@@ -1935,6 +2548,18 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/phosphofructokinase",
+    "title": "Step 3, phosphofructokinase-1, F6P to F1,6BP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/aldolase",
+    "title": "Step 4, aldolase, F1,6BP to DHAP + G3P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C3",
     "title": "C3 photosynthesis",
     "kind": "composite",
@@ -1957,12 +2582,30 @@
     "title": "CAM photosynthesis",
     "kind": "composite",
     "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
    }
   ],
   "mol/fructose_6-phosphate": [
    {
     "id": "photosynthesis/calvin/fructose_bisphosphatase",
     "title": "FBPase, F1,6BP to F6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphoglucose_isomerase",
+    "title": "Step 2, phosphoglucose isomerase, G6P to F6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphofructokinase",
+    "title": "Step 3, phosphofructokinase-1, F6P to F1,6BP",
     "kind": "reaction",
     "via": "direct"
    },
@@ -1995,12 +2638,24 @@
     "title": "CAM photosynthesis",
     "kind": "composite",
     "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
    }
   ],
   "mol/glucose": [
    {
     "id": "photosynthesis/calvin/glucose_formation",
     "title": "Glucose formation from 2 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/hexokinase",
+    "title": "Step 1, hexokinase, glucose to G6P",
     "kind": "reaction",
     "via": "direct"
    },
@@ -2019,6 +2674,32 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/glucose_6-phosphate": [
+   {
+    "id": "glycolysis/hexokinase",
+    "title": "Step 1, hexokinase, glucose to G6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/phosphoglucose_isomerase",
+    "title": "Step 2, phosphoglucose isomerase, G6P to F6P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2045,6 +2726,24 @@
    {
     "id": "photosynthesis/calvin/rubp_regeneration",
     "title": "RuBP regeneration from 10 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/aldolase",
+    "title": "Step 4, aldolase, F1,6BP to DHAP + G3P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/triose_phosphate_isomerase",
+    "title": "Step 5, triose-phosphate isomerase, DHAP to G3P",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/gapdh",
+    "title": "Step 6, GAPDH, G3P to 1,3-BPG",
     "kind": "reaction",
     "via": "direct"
    },
@@ -2087,6 +2786,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2143,6 +2848,12 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/gapdh",
+    "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C3",
     "title": "C3 photosynthesis",
     "kind": "composite",
@@ -2181,6 +2892,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2411,6 +3128,18 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/pyruvate_kinase",
+    "title": "Step 10, pyruvate kinase, PEP to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/enolase",
+    "title": "Step 9, enolase, 2PG to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C4",
     "title": "C4 photosynthesis",
     "kind": "composite",
@@ -2437,6 +3166,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2503,6 +3238,12 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/gapdh",
+    "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C3",
     "title": "C3 photosynthesis",
     "kind": "composite",
@@ -2541,6 +3282,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2647,6 +3394,12 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/pyruvate_kinase",
+    "title": "Step 10, pyruvate kinase, PEP to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C4",
     "title": "C4 photosynthesis",
     "kind": "composite",
@@ -2667,6 +3420,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    }
@@ -3031,6 +3790,18 @@
     "via": "direct"
    },
    {
+    "id": "glycolysis/gapdh",
+    "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/enolase",
+    "title": "Step 9, enolase, 2PG to PEP",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "water_electrolysis",
     "title": "Water electrolysis",
     "kind": "reaction",
@@ -3081,6 +3852,12 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/glycolysis",
+    "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    },
