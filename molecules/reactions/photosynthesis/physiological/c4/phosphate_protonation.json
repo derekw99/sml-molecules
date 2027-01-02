@@ -40,7 +40,7 @@
  "equation": "dihydrogen_phosphate + water -> phosphoric_acid-2 + hydronium",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -0.055,
+ "energy_calc": -0.159,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

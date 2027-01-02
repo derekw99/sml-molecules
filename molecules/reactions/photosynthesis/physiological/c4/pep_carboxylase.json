@@ -56,7 +56,7 @@
  "equation": "phosphoenolpyruvate-3 + bicarbonate + hydronium -> oxaloacetic_acid-2 + dihydrogen_phosphate + water",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": 204.494,
+ "energy_calc": 203.734,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

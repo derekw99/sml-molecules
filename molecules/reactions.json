@@ -342,7 +342,7 @@
      "multiplier": 6.0
     }
    ],
-   "energy_calc": 176.806
+   "energy_calc": 177.517
   },
   {
    "id": "photosynthesis/physiological/c4/c4_shuttle",
@@ -401,7 +401,7 @@
      "multiplier": 6.0
     }
    ],
-   "energy_calc": 183.198
+   "energy_calc": 180.847
   },
   {
    "id": "photosynthesis/calvin_cycle",
@@ -490,7 +490,7 @@
      "multiplier": 3.0
     }
    ],
-   "energy_calc": 2111.09
+   "energy_calc": 2111.473
   },
   {
    "id": "photosynthesis/physiological/calvin_cycle",
@@ -579,7 +579,7 @@
      "multiplier": 3.0
     }
    ],
-   "energy_calc": 2419.714
+   "energy_calc": 2412.632
   },
   {
    "id": "photosynthesis/cam/day_decarboxylation",
@@ -614,7 +614,7 @@
      "multiplier": 6.0
     }
    ],
-   "energy_calc": -2072.881
+   "energy_calc": -2072.02
   },
   {
    "id": "photosynthesis/physiological/cam/day_decarboxylation",
@@ -649,7 +649,7 @@
      "multiplier": 6.0
     }
    ],
-   "energy_calc": -2358.461
+   "energy_calc": -2349.841
   },
   {
    "id": "photosynthesis/cam/night_fixation",
@@ -684,7 +684,7 @@
      "multiplier": 6.0
     }
    ],
-   "energy_calc": 2249.686
+   "energy_calc": 2249.536
   },
   {
    "id": "photosynthesis/physiological/cam/night_fixation",
@@ -719,7 +719,7 @@
      "multiplier": 6.0
     }
    ],
-   "energy_calc": 2541.659
+   "energy_calc": 2530.688
   },
   {
    "id": "photosynthesis/photosynthesis_CAM",
@@ -1092,7 +1092,7 @@
      "multiplier": 2.0
     }
    ],
-   "energy_calc": -722.106
+   "energy_calc": -717.097
   },
   {
    "id": "glycolysis/physiological/glycolysis_ionic",
@@ -1163,7 +1163,7 @@
      "multiplier": 2.0
     }
    ],
-   "energy_calc": -737.208
+   "energy_calc": -736.049
   },
   {
    "id": "photosynthesis/physiological/c4/phosphate_protonation",
@@ -1264,7 +1264,7 @@
      "multiplier": 3.0
     }
    ],
-   "energy_calc": -213.596
+   "energy_calc": -213.723
   },
   {
    "id": "photosynthesis/physiological/light_reactions",
@@ -1293,7 +1293,7 @@
      "multiplier": 3.0
     }
    ],
-   "energy_calc": -316.33
+   "energy_calc": -313.815
   },
   {
    "id": "photosynthesis/c4/malate_decarboxylation",

@@ -40,7 +40,7 @@
  "equation": "sedoheptulose_1_7-bisphosphate-4 + water -> sedoheptulose_7-phosphate-2 + phosphoric_acid-2",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": 4.676,
+ "energy_calc": 4.286,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

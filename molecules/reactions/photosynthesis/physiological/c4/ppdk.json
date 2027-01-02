@@ -72,7 +72,7 @@
  "equation": "pyruvic-acid-1 + ATP-4 + phosphoric_acid-2 + water -> phosphoenolpyruvate-3 + AMP-2 + pyrophosphoric_acid-3 + hydronium",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -64.924,
+ "energy_calc": -63.934,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

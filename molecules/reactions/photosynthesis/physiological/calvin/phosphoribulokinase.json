@@ -56,7 +56,7 @@
  "equation": "ribulose_5-phosphate-2 + ATP-4 + water -> ribulose_1_5_bisphosphate-4 + ADP-3 + hydronium",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": 12.346,
+ "energy_calc": 12.579,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

@@ -64,7 +64,7 @@
  "equation": "1_3-bisphosphoglyceric_acid-4 + NADPH-4 + hydronium -> glyceraldehyde_3-phosphate-2 + NADP-3 + phosphoric_acid-2 + water",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": 424.962,
+ "energy_calc": 423.737,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

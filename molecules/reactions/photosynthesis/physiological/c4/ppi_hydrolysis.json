@@ -40,7 +40,7 @@
  "equation": "pyrophosphoric_acid-3 + 2 water -> 2 phosphoric_acid-2 + hydronium",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": 2.223,
+ "energy_calc": 0.813,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

@@ -12,7 +12,7 @@
    "multiplier": 6.0,
    "energy_form": "composite",
    "energy_chg": null,
-   "energy_calc": -213.596,
+   "energy_calc": -213.723,
    "energy_nonheat": 1387.266,
    "electrons": 0.0
   },
@@ -24,7 +24,7 @@
    "multiplier": 12.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": -14.734,
+   "energy_calc": -14.793,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "phase": "day",
@@ -38,7 +38,7 @@
    "multiplier": 1.0,
    "energy_form": "composite",
    "energy_chg": null,
-   "energy_calc": 176.806,
+   "energy_calc": 177.517,
    "energy_nonheat": 0.0,
    "electrons": 0.0
   },
@@ -50,7 +50,7 @@
    "multiplier": 2.0,
    "energy_form": "composite",
    "energy_chg": null,
-   "energy_calc": 2111.09,
+   "energy_calc": 2111.473,
    "energy_nonheat": 0.0,
    "electrons": 0.0
   },
@@ -128,7 +128,7 @@
     "steps": 3,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": -3432.414,
+    "energy_calc": -3434.191,
     "energy_calc_partial": false,
     "energy_nonheat": 4222.114,
     "electrons": -24.0
@@ -138,7 +138,7 @@
     "steps": 15,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": 6137.896,
+    "energy_calc": 6138.962,
     "energy_calc_partial": false,
     "energy_nonheat": 4101.482,
     "electrons": 24.0
@@ -148,7 +148,7 @@
     "steps": 7,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": 1838.901,
+    "energy_calc": 1839.462,
     "energy_calc_partial": false,
     "energy_nonheat": 0.0,
     "electrons": 0.0
@@ -158,7 +158,7 @@
     "steps": 1,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": -1662.096,
+    "energy_calc": -1661.946,
     "energy_calc_partial": false,
     "energy_nonheat": 0.0,
     "electrons": 0.0

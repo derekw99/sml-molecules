@@ -38,7 +38,7 @@
  "equation": "2-phosphoglyceric_acid-3 -> phosphoenolpyruvate-3 + water",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -79.18,
+ "energy_calc": -79.505,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

@@ -64,7 +64,7 @@
  "equation": "10 glyceraldehyde_3-phosphate-2 + 6 ATP-4 + 10 water -> 6 ribulose_1_5_bisphosphate-4 + 6 ADP-3 + 4 phosphoric_acid-2 + 6 hydronium",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -63.127,
+ "energy_calc": -63.735,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

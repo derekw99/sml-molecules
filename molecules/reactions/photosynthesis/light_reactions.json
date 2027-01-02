@@ -26,7 +26,7 @@
    "multiplier": 1.0,
    "energy_form": "light",
    "energy_chg": null,
-   "energy_calc": 329.006,
+   "energy_calc": 329.056,
    "energy_nonheat": 683.58,
    "electrons": 4.0,
    "phase": "day",
@@ -40,7 +40,7 @@
    "multiplier": 3.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": -14.734,
+   "energy_calc": -14.793,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "phase": "day",
@@ -107,7 +107,7 @@
  ],
  "equation": "3 Adenosine diphosphate + 2 NADP+ + 3 Phosphoric acid + water -> 3 Adenosine triphosphate + 2 Hydronium + 2 NADPH + Oxygen",
  "energy_chg": null,
- "energy_calc": -213.596,
+ "energy_calc": -213.723,
  "energy_nonheat": 1387.266,
  "nonheat_by_form": {
   "light": 1387.266
@@ -122,7 +122,7 @@
     "steps": 3,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": -213.596,
+    "energy_calc": -213.723,
     "energy_calc_partial": false,
     "energy_nonheat": 1387.266,
     "electrons": 0.0
@@ -134,7 +134,7 @@
     "steps": 2,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": -542.601,
+    "energy_calc": -542.779,
     "energy_calc_partial": false,
     "energy_nonheat": 703.686,
     "electrons": -4.0
@@ -144,7 +144,7 @@
     "steps": 1,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": 329.006,
+    "energy_calc": 329.056,
     "energy_calc_partial": false,
     "energy_nonheat": 683.58,
     "electrons": 4.0

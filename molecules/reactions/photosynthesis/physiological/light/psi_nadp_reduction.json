@@ -47,7 +47,7 @@
  "equation": "2 NADP-3 + 2 hydronium + 4 e- -> 2 NADPH-4 + 2 water",
  "energy_form": "light",
  "energy_chg": null,
- "energy_calc": 227.87,
+ "energy_calc": 229.797,
  "energy_nonheat": 683.58,
  "electrons": 4.0,
  "balanced": true,

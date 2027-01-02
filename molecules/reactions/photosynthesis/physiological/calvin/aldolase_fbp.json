@@ -32,7 +32,7 @@
  "equation": "dihydroxyacetone_phosphate-2 + glyceraldehyde_3-phosphate-2 -> fructose_1_6-bisphosphate-4",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -25.074,
+ "energy_calc": -24.978,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

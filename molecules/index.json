@@ -1960,11 +1960,11 @@
         },
         {
           "level": "WARN",
-          "text": "bond P1-O4  1.586  1.506  +5.3%  [calc]"
+          "text": "bond P1-O4  1.586  1.505  +5.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "bond P1-O5  1.586  1.505  +5.4%  [calc]"
+          "text": "bond P1-O5  1.586  1.506  +5.3%  [calc]"
         },
         {
           "level": "WARN",
@@ -1979,28 +1979,12 @@
           "text": "angle C1-O2-P1  133.7  114.5  +16.8%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle O2-P1-O3  113.2  102.9  +10.1%  [calc]"
-        },
-        {
           "level": "WARN",
-          "text": "angle O2-P1-O4  105.4  98.8  +6.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O4-P1-O5  105.4  115.2  -8.4%  [calc]"
+          "text": "angle O2-P1-O5  105.1  98.8  +6.4%  [calc]"
         },
         {
           "level": "WARN",
           "text": "angle C1-C2-C3  109.5  104.1  +5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O7-P2-O8  113.2  105.5  +7.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O9-P2-O10  105.4  113.6  -7.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/1_3-bisphosphoglyceric_acid-4.sdf",
@@ -2947,11 +2931,11 @@
       "aromatic_rings": 1,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.2%, max angle diff 8.7%; first issue: angle H42-N4-H41  110.0  120.5  -8.7%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.2%, max angle diff 7.0%; first issue: angle H42-N4-H41  112.0  120.5  -7.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H42-N4-H41  110.0  120.5  -8.7%  [calc]"
+          "text": "angle H42-N4-H41  112.0  120.5  -7.0%  [calc]"
         },
         {
           "level": "WARN",
@@ -4688,7 +4672,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.9%, max angle diff 8.4%; first issue: bond C1-O2  1.347  1.248  +7.9%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.9%, max angle diff 4.8%; first issue: bond C1-O2  1.347  1.248  +7.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -4697,14 +4681,6 @@
         {
           "level": "WARN",
           "text": "bond O4-P1  1.586  1.690  -6.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O4-P1-O5  113.2  104.9  +8.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O6-P1-O7  105.4  115.1  -8.4%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/2-phosphoglyceric_acid-3.sdf",
@@ -5164,7 +5140,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 8.6%, max angle diff 8.6%; first issue: bond C1-O2  1.347  1.240  +8.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 8.6%, max angle diff 6.9%; first issue: bond C1-O2  1.347  1.240  +8.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -5181,14 +5157,6 @@
         {
           "level": "WARN",
           "text": "angle O1-C1-C2  123.6  115.6  +6.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O4-P1-O5  113.2  105.4  +7.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O6-P1-O7  105.4  115.3  -8.6%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/3-phosphoglyceric_acid-3.sdf",
@@ -6246,7 +6214,7 @@
       "aromatic_rings": 1,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.1%, max angle diff 8.4%; first issue: angle O2-C2-N3  118.9  125.8  -5.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.1%, max angle diff 6.7%; first issue: angle O2-C2-N3  118.9  125.8  -5.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -6258,7 +6226,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H41-N4-H42  110.0  120.0  -8.4%  [calc]"
+          "text": "angle H41-N4-H42  112.0  120.0  -6.7%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/5-methylcytosine.sdf",
@@ -7837,11 +7805,11 @@
       "aromatic_rings": 2,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 9.4%; first issue: angle H62-N6-H61  110.0  121.3  -9.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 7.7%; first issue: angle H62-N6-H61  112.0  121.3  -7.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H62-N6-H61  110.0  121.3  -9.4%  [calc]"
+          "text": "angle H62-N6-H61  112.0  121.3  -7.7%  [calc]"
         },
         {
           "level": "WARN",
@@ -7947,7 +7915,7 @@
       "aromatic_rings": 2,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.3%, max angle diff 9.4%; first issue: angle C2-N3-C4  119.0  112.7  +5.7%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.3%, max angle diff 7.7%; first issue: angle C2-N3-C4  119.0  112.7  +5.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -7959,7 +7927,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H61-N6-H62  110.0  121.3  -9.4%  [calc]"
+          "text": "angle H61-N6-H62  112.0  121.3  -7.7%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/Adenosine.sdf",
@@ -8076,11 +8044,11 @@
       "aromatic_rings": 2,
       "chiral_centers": 5,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.9%, max angle diff 9.4%; first issue: angle H61-N6-H62  110.0  121.4  -9.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.9%, max angle diff 7.9%; first issue: angle H61-N6-H62  112.0  121.4  -7.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H61-N6-H62  110.0  121.4  -9.4%  [calc]"
+          "text": "angle H61-N6-H62  112.0  121.4  -7.7%  [calc]"
         },
         {
           "level": "WARN",
@@ -8269,7 +8237,7 @@
       "aromatic_rings": 2,
       "chiral_centers": 5,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 8.2%; first issue: bond P-OP2  1.586  1.499  +5.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.8%, max angle diff 9.2%; first issue: bond P-OP2  1.586  1.499  +5.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -8277,7 +8245,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle OP1-P-OP2  113.3  123.4  -8.2%  [calc]"
+          "text": "angle OP1-P-OP2  113.2  123.4  -8.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -8289,15 +8257,19 @@
         },
         {
           "level": "WARN",
-          "text": "angle C5'-C4'-C3'  109.5  116.1  -5.6%  [calc]"
+          "text": "angle C5'-C4'-C3'  109.6  116.1  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-N3-C4  119.0  110.9  +7.4%  [calc]"
+          "text": "angle N1-C2-N3  121.3  128.6  -5.6%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C5-C4-N3  120.2  127.1  -5.5%  [calc]"
+          "text": "angle C2-N3-C4  121.0  110.9  +9.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5-C4-N3  119.1  127.1  -6.3%  [calc]"
         },
         {
           "level": "WARN",
@@ -8305,7 +8277,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H61-N6-H62  110.0  118.0  -6.8%  [calc]"
+          "text": "angle H61-N6-H62  112.0  118.0  -5.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -8317,7 +8289,7 @@
         },
         {
           "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4' O4' C1' C2' C3']: max out-of-plane 0.000 A (ref 0.248); conformation sml planar, ref envelope; max ring-bond diff 1.6%"
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4' O4' C1' C2' C3']: max out-of-plane 0.003 A (ref 0.248); conformation sml planar, ref envelope; max ring-bond diff 1.6%"
         }
       ],
       "file": "molecules/structures/mol/A.sdf",
@@ -8452,11 +8424,11 @@
       "aromatic_rings": 2,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.2%, max angle diff 9.2%; first issue: angle H61-N6-H62  110.0  121.1  -9.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.2%, max angle diff 7.5%; first issue: angle H61-N6-H62  112.0  121.1  -7.5%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H61-N6-H62  110.0  121.1  -9.2%  [calc]"
+          "text": "angle H61-N6-H62  112.0  121.1  -7.5%  [calc]"
         },
         {
           "level": "WARN",
@@ -8468,11 +8440,11 @@
         },
         {
           "level": "WARN",
-          "text": "angle O4'-C1'-C2'  112.4  104.6  +7.5%  [calc]"
+          "text": "angle O4'-C1'-C2'  112.4  104.6  +7.4%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C4'-C3'-C2'  108.6  102.2  +6.2%  [calc]"
+          "text": "angle C4'-C3'-C2'  108.5  102.2  +6.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/AMP-neutral.sdf",
@@ -8612,11 +8584,11 @@
       "aromatic_rings": 2,
       "chiral_centers": 6,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 9.4%; first issue: angle H61-N6-H62  110.0  121.4  -9.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.4%, max angle diff 7.8%; first issue: angle H61-N6-H62  112.0  121.4  -7.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H61-N6-H62  110.0  121.4  -9.4%  [calc]"
+          "text": "angle H61-N6-H62  112.0  121.4  -7.8%  [calc]"
         },
         {
           "level": "WARN",
@@ -8888,8 +8860,8 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 5,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 7.5%, max angle diff 10.2%; first issue: angle H61-N6-H62  110.0  122.4  -10.2%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.5%, max angle diff 8.9%; first issue: bond PA-O2A  1.586  1.492  +6.3%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -8904,8 +8876,8 @@
           "text": "bond PB-O3B  1.586  1.506  +5.3%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle H61-N6-H62  110.0  122.4  -10.2%  [calc]"
+          "level": "WARN",
+          "text": "angle H61-N6-H62  112.0  122.4  -8.5%  [calc]"
         },
         {
           "level": "WARN",
@@ -8921,7 +8893,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle O1A-PA-O2A  113.2  119.6  -5.3%  [calc]"
+          "text": "angle O1A-PA-O2A  113.3  119.6  -5.3%  [calc]"
         },
         {
           "level": "WARN",
@@ -8930,14 +8902,6 @@
         {
           "level": "WARN",
           "text": "angle O2A-PA-O3A  105.4  112.9  -6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O3A-PB-O1B  113.2  107.4  +5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O2B-PB-O3B  105.4  113.8  -7.4%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/ADP-3.sdf",
@@ -10316,16 +10280,16 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 4,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 7.8%, max angle diff 10.5%; first issue: angle H61-N6-H62  110.0  122.2  -10.0%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.8%, max angle diff 8.4%; first issue: bond O5'-P  1.586  1.720  -7.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
           "text": "bond O5'-P  1.586  1.720  -7.8%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle H61-N6-H62  110.0  122.2  -10.0%  [calc]"
+          "level": "WARN",
+          "text": "angle H61-N6-H62  112.0  122.2  -8.4%  [calc]"
         },
         {
           "level": "WARN",
@@ -10338,14 +10302,6 @@
         {
           "level": "WARN",
           "text": "angle O4'-C1'-C2'  112.4  105.6  +6.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O5'-P-OP1  113.2  102.5  +10.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle OP2-P-OP3  105.4  113.6  -7.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/AMP-2.sdf",
@@ -11186,7 +11142,7 @@
       "aromatic_rings": 2,
       "chiral_centers": 6,
       "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 9.4%, max angle diff 11.9%; first issue: angle H61-N6-H62  110.0  122.6  -10.3%  [calc]",
+      "eval_summary": "ERROR; max bond diff 9.4%, max angle diff 11.9%; first issue: angle O3A-PB-O3B  105.5  94.2  +11.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -11205,8 +11161,8 @@
           "text": "bond PG-O3G  1.586  1.510  +5.1%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle H61-N6-H62  110.0  122.6  -10.3%  [calc]"
+          "level": "WARN",
+          "text": "angle H61-N6-H62  112.0  122.6  -8.7%  [calc]"
         },
         {
           "level": "WARN",
@@ -11218,19 +11174,19 @@
         },
         {
           "level": "WARN",
-          "text": "angle O4'-C1'-C2'  112.4  106.8  +5.3%  [calc]"
+          "text": "angle O4'-C1'-C2'  112.2  106.8  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O1A-PA-O2A  113.2  119.5  -5.2%  [calc]"
+          "text": "angle O1A-PA-O2A  113.3  119.5  -5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O3A-PB-O1B  113.2  107.4  +5.4%  [calc]"
+          "text": "angle O3A-PB-O1B  113.3  107.4  +5.4%  [calc]"
         },
         {
           "level": "ERROR",
-          "text": "angle O3A-PB-O3B  105.4  94.2  +11.9%  [calc]"
+          "text": "angle O3A-PB-O3B  105.5  94.2  +11.9%  [calc]"
         },
         {
           "level": "WARN",
@@ -11239,14 +11195,6 @@
         {
           "level": "ERROR",
           "text": "angle PB-O3B-PG  126.2  114.6  +10.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O3B-PG-O1G  113.2  103.2  +9.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O2G-PG-O3G  105.4  114.9  -8.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/ATP-4.sdf",
@@ -21001,11 +20949,11 @@
       "aromatic_rings": 1,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 8.5%; first issue: angle H41-N4-H42  110.0  120.2  -8.5%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 6.8%; first issue: angle H41-N4-H42  112.0  120.2  -6.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H41-N4-H42  110.0  120.2  -8.5%  [calc]"
+          "text": "angle H41-N4-H42  112.0  120.2  -6.8%  [calc]"
         },
         {
           "level": "WARN",
@@ -21276,7 +21224,7 @@
       "aromatic_rings": 1,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.5%, max angle diff 8.6%; first issue: angle O2-C2-N3  118.9  125.8  -5.5%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.5%, max angle diff 6.9%; first issue: angle O2-C2-N3  118.9  125.8  -5.5%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -21288,7 +21236,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H42-N4-H41  110.0  120.4  -8.6%  [calc]"
+          "text": "angle H42-N4-H41  112.0  120.4  -6.9%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/cytosine.sdf",
@@ -21684,7 +21632,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 2,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 9.2%; first issue: bond O4-P1  1.586  1.713  -7.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 3.9%; first issue: bond O4-P1  1.586  1.713  -7.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -21692,15 +21640,7 @@
         },
         {
           "level": "WARN",
-          "text": "bond P1-O6  1.586  1.507  +5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O4-P1-O5  113.2  104.6  +8.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O6-P1-O7  105.4  116.1  -9.2%  [calc]"
+          "text": "bond P1-O7  1.586  1.507  +5.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/erythrose_4-phosphate-2.sdf",
@@ -21890,7 +21830,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 3,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.2%, max angle diff 8.2%; first issue: bond O2-P1  1.586  1.701  -6.7%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.2%, max angle diff 5.2%; first issue: bond O2-P1  1.586  1.701  -6.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -21898,7 +21838,7 @@
         },
         {
           "level": "WARN",
-          "text": "bond P1-O4  1.586  1.509  +5.1%  [calc]"
+          "text": "bond P1-O5  1.586  1.509  +5.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -21915,22 +21855,6 @@
         {
           "level": "WARN",
           "text": "angle C1-C2-O2  109.5  115.5  -5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O2-P1-O3  113.2  106.1  +6.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O4-P1-O5  105.4  113.5  -7.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O9-P2-O10  113.2  105.0  +7.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O11-P2-O12  105.4  114.8  -8.2%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/fructose_1_6-bisphosphate-4.sdf",
@@ -22120,8 +22044,8 @@
       "ring_sizes": [],
       "aromatic_rings": 0,
       "chiral_centers": 3,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 6.3%, max angle diff 10.2%; first issue: angle O6-P1-O7  113.2  102.8  +10.2%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 6.3%, max angle diff 5.1%; first issue: bond O6-P1  1.586  1.693  -6.3%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -22130,14 +22054,6 @@
         {
           "level": "WARN",
           "text": "angle O6-C6-H10  109.5  104.2  +5.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O6-P1-O7  113.2  102.8  +10.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O8-P1-O9  105.4  113.5  -7.1%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/fructose_6-phosphate-2.sdf",
@@ -22468,7 +22384,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 7.6%; first issue: bond O6-P1  1.586  1.713  -7.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 4.4%; first issue: bond O6-P1  1.586  1.713  -7.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -22477,14 +22393,6 @@
         {
           "level": "WARN",
           "text": "bond P1-O8  1.586  1.509  +5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O6-P1-O7  113.2  105.2  +7.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O8-P1-O9  105.4  114.1  -7.6%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/glucose_6-phosphate-2.sdf",
@@ -22787,36 +22695,16 @@
       "ring_sizes": [],
       "aromatic_rings": 0,
       "chiral_centers": 1,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 5.9%, max angle diff 10.9%; first issue: angle C2-C1-H1  118.2  106.5  +10.9%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.7%, max angle diff 5.4%; first issue: bond O3-P1  1.586  1.718  -7.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond O1-C1  1.211  1.286  -5.9%  [calc]"
+          "text": "bond O3-P1  1.586  1.718  -7.7%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "bond P1-O5  1.586  1.509  +5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O1-C1-C2  120.9  114.7  +5.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O1-C1-H1  120.9  114.7  +5.4%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle C2-C1-H1  118.2  106.5  +10.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O3-P1-O4  113.2  107.6  +5.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O5-P1-O6  105.4  111.4  -5.4%  [calc]"
+          "text": "angle C2-C1-H1  118.2  112.2  +5.4%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/glyceraldehyde_3-phosphate-2.sdf",
@@ -23179,8 +23067,8 @@
       "ring_sizes": [],
       "aromatic_rings": 0,
       "chiral_centers": 3,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 7.4%, max angle diff 10.6%; first issue: angle O5-P1-O6  113.2  102.4  +10.6%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 6.1%; first issue: bond O5-P1  1.586  1.713  -7.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -23189,14 +23077,6 @@
         {
           "level": "WARN",
           "text": "angle C1-C2-H2  109.5  103.1  +6.1%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O5-P1-O6  113.2  102.4  +10.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O7-P1-O8  105.4  112.8  -6.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/ribose_5-phosphate-2.sdf",
@@ -23474,27 +23354,11 @@
         },
         {
           "level": "WARN",
-          "text": "bond P2-O10  1.586  1.508  +5.2%  [calc]"
+          "text": "bond P2-O11  1.586  1.508  +5.2%  [calc]"
         },
         {
           "level": "WARN",
           "text": "angle C2-O2-P1  118.6  109.2  +8.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O2-P1-O3  113.2  106.2  +6.6%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O4-P1-O5  105.4  114.3  -7.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O8-P2-O9  113.2  105.0  +7.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O10-P2-O11  105.4  114.0  -7.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/ribulose_1_5_bisphosphate-4.sdf",
@@ -23676,19 +23540,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 2,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.0%, max angle diff 7.7%; first issue: bond O5-P1  1.586  1.706  -7.0%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.0%, max angle diff 4.2%; first issue: bond O5-P1  1.586  1.706  -7.0%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
           "text": "bond O5-P1  1.586  1.706  -7.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O5-P1-O6  113.2  105.1  +7.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O7-P1-O8  105.4  114.0  -7.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/ribulose_5-phosphate-2.sdf",
@@ -23890,7 +23746,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 4,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.2%, max angle diff 7.5%; first issue: bond O2-P1  1.586  1.708  -7.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.2%, max angle diff 4.4%; first issue: bond O2-P1  1.586  1.708  -7.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -23898,7 +23754,7 @@
         },
         {
           "level": "WARN",
-          "text": "bond P1-O5  1.586  1.508  +5.2%  [calc]"
+          "text": "bond P1-O4  1.586  1.508  +5.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -23906,23 +23762,7 @@
         },
         {
           "level": "WARN",
-          "text": "bond P2-O13  1.586  1.508  +5.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O2-P1-O3  113.2  105.4  +7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O4-P1-O5  105.4  113.0  -6.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O10-P2-O11  113.2  105.6  +7.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O12-P2-O13  105.4  113.3  -6.9%  [calc]"
+          "text": "bond P2-O12  1.586  1.508  +5.1%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/sedoheptulose_1_7-bisphosphate-4.sdf",
@@ -24120,8 +23960,8 @@
       "ring_sizes": [],
       "aromatic_rings": 0,
       "chiral_centers": 4,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 6.9%, max angle diff 10.2%; first issue: angle O7-P1-O8  113.2  102.7  +10.2%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 6.9%, max angle diff 5.0%; first issue: bond O7-P1  1.586  1.704  -6.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -24130,14 +23970,6 @@
         {
           "level": "WARN",
           "text": "angle O5-C5-C6  109.5  115.3  -5.0%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O7-P1-O8  113.2  102.7  +10.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O9-P1-O10  105.4  112.0  -5.9%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/sedoheptulose_7-phosphate-2.sdf",
@@ -24386,7 +24218,7 @@
         },
         {
           "level": "WARN",
-          "text": "bond P1-O7  1.586  1.508  +5.1%  [calc]"
+          "text": "bond P1-O8  1.586  1.508  +5.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -24395,14 +24227,6 @@
         {
           "level": "WARN",
           "text": "angle C1-C3-O3  109.5  118.4  -7.5%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O5-P1-O6  113.2  105.4  +7.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O7-P1-O8  105.4  113.9  -7.4%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/xylulose_5-phosphate-2.sdf",
@@ -24684,7 +24508,7 @@
       "aromatic_rings": 2,
       "chiral_centers": 3,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.5%, max angle diff 9.4%; first issue: angle C2-N3-C4  119.0  113.1  +5.2%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.5%, max angle diff 7.7%; first issue: angle C2-N3-C4  119.0  113.1  +5.2%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -24692,7 +24516,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H62-N6-H61  110.0  121.4  -9.4%  [calc]"
+          "text": "angle H62-N6-H61  112.0  121.4  -7.7%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/deoxyadenosine.sdf",
@@ -24851,10 +24675,6 @@
         {
           "level": "WARN",
           "text": "angle C6-N6-H61  118.0  112.3  +5.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle H62-N6-H61  110.0  117.8  -6.6%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/dA.sdf",
@@ -24982,11 +24802,11 @@
       "aromatic_rings": 1,
       "chiral_centers": 3,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.2%, max angle diff 8.6%; first issue: angle H41-N4-H42  110.0  120.3  -8.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 4.2%, max angle diff 6.9%; first issue: angle H41-N4-H42  112.0  120.3  -6.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "angle H41-N4-H42  110.0  120.3  -8.6%  [calc]"
+          "text": "angle H41-N4-H42  112.0  120.3  -6.9%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/deoxycytidine.sdf",
@@ -25247,14 +25067,9 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 3,
-      "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 4.6%, max angle diff 5.9%; first issue: angle H22-N2-H21  110.0  116.8  -5.9%  [calc]",
-      "eval_issues": [
-        {
-          "level": "WARN",
-          "text": "angle H22-N2-H21  110.0  116.8  -5.9%  [calc]"
-        }
-      ],
+      "verdict": "OK",
+      "eval_summary": "OK; max bond diff 4.6%, max angle diff 5.0%; no issues",
+      "eval_issues": [],
       "file": "molecules/structures/mol/deoxyguanosine.sdf",
       "structure_atoms": 32,
       "fragment_count": 1,
@@ -25385,6 +25200,10 @@
         {
           "level": "WARN",
           "text": "angle C2-N2-H22  118.0  111.4  +6.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H22-N2-H21  112.0  104.9  +6.8%  [calc]"
         },
         {
           "level": "WARN",
@@ -26974,31 +26793,27 @@
       "aromatic_rings": 0,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.0%, max angle diff 9.2%; first issue: bond O1-C1  1.211  1.286  -5.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.9%, max angle diff 7.9%; first issue: bond O3-P1  1.586  1.721  -7.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
-          "text": "bond O1-C1  1.211  1.286  -5.8%  [calc]"
+          "text": "bond O3-P1  1.586  1.721  -7.9%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "bond P1-O6  1.586  1.496  +6.0%  [calc]"
+          "text": "bond P1-O6  1.586  1.509  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C2-C1-C3  118.2  108.2  +9.2%  [calc]"
+          "text": "angle C1-C2-O2  109.5  118.3  -7.5%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle C3-O3-P1  118.6  108.8  +9.0%  [calc]"
+          "text": "angle C1-C2-H2  109.5  104.1  +5.2%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle O3-P1-O5  105.4  97.6  +8.1%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O5-P1-O6  105.4  112.2  -6.0%  [calc]"
+          "text": "angle C1-C3-O3  109.5  118.9  -7.9%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/dihydroxyacetone_phosphate-2.sdf",
@@ -34593,7 +34408,7 @@
       "aromatic_rings": 2,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.8%, max angle diff 8.1%; first issue: angle C4-N3-C2  119.0  112.9  +5.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.8%, max angle diff 6.4%; first issue: angle C4-N3-C2  119.0  112.9  +5.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -34601,7 +34416,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H21-N2-H22  110.0  119.6  -8.1%  [calc]"
+          "text": "angle H21-N2-H22  112.0  119.6  -6.4%  [calc]"
         },
         {
           "level": "WARN",
@@ -34855,10 +34670,6 @@
         },
         {
           "level": "WARN",
-          "text": "angle H22-N2-H21  110.0  117.3  -6.3%  [calc]"
-        },
-        {
-          "level": "WARN",
           "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C1' C2' C3' C4' O4']: max out-of-plane 0.228 A (ref 0.195); conformation sml twist, ref envelope; max ring-bond diff 2.4%"
         }
       ],
@@ -34996,11 +34807,15 @@
         },
         {
           "level": "WARN",
-          "text": "angle C2-N3-C4  120.5  113.3  +6.4%  [calc]"
+          "text": "angle C2-N3-C4  119.0  113.3  +5.1%  [calc]"
         },
         {
           "level": "WARN",
-          "text": "angle N3-C4-C5  120.3  128.3  -6.3%  [calc]"
+          "text": "angle N3-C4-C5  120.2  128.3  -6.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5-C6-N1  118.3  112.2  +5.5%  [calc]"
         },
         {
           "level": "WARN",
@@ -35008,7 +34823,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle OP2-P-OP1  113.2  123.2  -8.1%  [calc]"
+          "text": "angle OP2-P-OP1  113.3  123.2  -8.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -35016,7 +34831,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle C4'-C3'-C2'  108.5  101.7  +6.7%  [calc]"
+          "text": "angle C4'-C3'-C2'  108.6  101.7  +6.8%  [calc]"
         },
         {
           "level": "WARN",
@@ -36083,7 +35898,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 1,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 6.6%, max angle diff 8.3%; first issue: bond P1-O2  1.586  1.509  +5.1%  [calc]",
+      "eval_summary": "MINOR; max bond diff 6.6%, max angle diff 6.5%; first issue: bond P1-O2  1.586  1.509  +5.1%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -36100,14 +35915,6 @@
         {
           "level": "WARN",
           "text": "bond P2-O6  1.586  1.499  +5.8%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O1-P1-O4  113.2  104.8  +8.0%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O2-P1-O3  105.4  115.0  -8.3%  [calc]"
         },
         {
           "level": "WARN",
@@ -36305,19 +36112,11 @@
       "aromatic_rings": 0,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 9.3%; first issue: bond P1-O4  1.586  1.712  -7.4%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 1.3%; first issue: bond P1-O4  1.586  1.712  -7.4%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
           "text": "bond P1-O4  1.586  1.712  -7.4%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O1-P1-O4  113.2  103.6  +9.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O2-P1-O3  105.4  113.5  -7.1%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/phosphoric_acid-2.sdf",
@@ -46886,7 +46685,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H61_2-N6_2-H62_2  110.0  122.1  -9.9%  [calc]"
+          "text": "angle H61_2-N6_2-H62_2  112.0  122.1  -8.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -47145,7 +46944,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H61_2-N6_2-H62_2  110.0  119.4  -7.9%  [calc]"
+          "text": "angle H61_2-N6_2-H62_2  112.0  119.4  -6.2%  [calc]"
         },
         {
           "level": "WARN",
@@ -47393,7 +47192,7 @@
       "aromatic_rings": 2,
       "chiral_centers": 10,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 5.7%, max angle diff 9.3%; first issue: bond O2A_2-HOA2_2  0.963  1.022  -5.7%  [calc]",
+      "eval_summary": "MINOR; max bond diff 5.7%, max angle diff 7.6%; first issue: bond O2A_2-HOA2_2  0.963  1.022  -5.7%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -47401,7 +47200,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H62_2-N6_2-H61_2  110.0  121.2  -9.3%  [calc]"
+          "text": "angle H62_2-N6_2-H61_2  112.0  121.2  -7.6%  [calc]"
         },
         {
           "level": "WARN",
@@ -47636,8 +47435,8 @@
       ],
       "aromatic_rings": 2,
       "chiral_centers": 10,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 6.9%, max angle diff 10.1%; first issue: angle H61_2-N6_2-H62_2  110.0  122.3  -10.1%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 6.9%, max angle diff 8.4%; first issue: bond PB_2-O2B_2  1.586  1.483  +6.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -47672,8 +47471,8 @@
           "text": "angle O4'_2-C4'_2-C3'_2  112.5  106.8  +5.4%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle H61_2-N6_2-H62_2  110.0  122.3  -10.1%  [calc]"
+          "level": "WARN",
+          "text": "angle H61_2-N6_2-H62_2  112.0  122.3  -8.4%  [calc]"
         },
         {
           "level": "WARN",
@@ -47908,8 +47707,8 @@
       ],
       "aromatic_rings": 3,
       "chiral_centers": 10,
-      "verdict": "ERROR",
-      "eval_summary": "ERROR; max bond diff 7.1%, max angle diff 10.9%; first issue: angle H61_2-N6_2-H62_2  110.0  122.5  -10.2%  [calc]",
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.1%, max angle diff 9.7%; first issue: bond PB_2-O2B_2  1.586  1.483  +6.9%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -47933,7 +47732,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle C5_1-C4_1-C3_1  109.6  116.5  -5.9%  [calc]"
+          "text": "angle C5_1-C4_1-C3_1  109.5  116.5  -5.9%  [calc]"
         },
         {
           "level": "WARN",
@@ -47941,7 +47740,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle PB_2-O3A_2-PA_2  126.3  115.0  +9.8%  [calc]"
+          "text": "angle PB_2-O3A_2-PA_2  126.2  115.0  +9.7%  [calc]"
         },
         {
           "level": "WARN",
@@ -47953,15 +47752,15 @@
         },
         {
           "level": "WARN",
-          "text": "angle C5'_2-C4'_2-C3'_2  107.9  114.7  -5.9%  [calc]"
+          "text": "angle C5'_2-C4'_2-C3'_2  108.0  114.7  -5.9%  [calc]"
         },
         {
           "level": "WARN",
           "text": "angle O4'_2-C4'_2-C3'_2  112.7  104.1  +8.3%  [calc]"
         },
         {
-          "level": "ERROR",
-          "text": "angle H61_2-N6_2-H62_2  110.0  122.5  -10.2%  [calc]"
+          "level": "WARN",
+          "text": "angle H62_2-N6_2-H61_2  112.0  122.5  -8.5%  [calc]"
         },
         {
           "level": "WARN",
@@ -47969,15 +47768,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle C1'_2-C2'_2-C3'_2  108.8  101.9  +6.7%  [calc]"
-        },
-        {
-          "level": "ERROR",
-          "text": "angle O2'_2-P10_2-O10_2  113.2  102.1  +10.9%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O11_2-P10_2-O12_2  105.4  114.1  -7.6%  [calc]"
+          "text": "angle C1'_2-C2'_2-C3'_2  108.7  101.9  +6.7%  [calc]"
         },
         {
           "level": "WARN",
@@ -47985,11 +47776,7 @@
         },
         {
           "level": "WARN",
-          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.052 A (ref 0.261); conformation sml planar, ref envelope; max ring-bond diff 1.7%"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C1_1 O4_1 C4_1 C3_1 C2_1]: max out-of-plane 0.007 A (ref 0.252); conformation sml planar, ref envelope; max ring-bond diff 2.9%"
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C1_1 O4_1 C4_1 C3_1 C2_1]: max out-of-plane 0.001 A (ref 0.252); conformation sml planar, ref envelope; max ring-bond diff 2.9%"
         }
       ],
       "file": "molecules/structures/mol/NADP-3.sdf",
@@ -48063,8 +47850,8 @@
         "H5'_2",
         "H5''_2",
         "H8_2",
-        "H61_2",
         "H62_2",
+        "H61_2",
         "H2_2",
         "HO3'_2",
         "HO3_1",
@@ -48228,7 +48015,7 @@
       "aromatic_rings": 3,
       "chiral_centers": 10,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 9.7%; first issue: angle PB_2-O2B_2-HOB2_2  108.9  115.4  -5.6%  [calc]",
+      "eval_summary": "MINOR; max bond diff 3.6%, max angle diff 8.5%; first issue: angle PB_2-O2B_2-HOB2_2  108.9  115.4  -5.6%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -48244,7 +48031,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H61_2-N6_2-H62_2  110.0  121.7  -9.7%  [calc]"
+          "text": "angle H61_2-N6_2-H62_2  112.0  121.7  -8.0%  [calc]"
         },
         {
           "level": "WARN",
@@ -48480,6 +48267,7 @@
           "desc": "planar C, 2 aromatic + 1 single bonds"
         }
       ],
+      "video": "molecules/videos/mol/NADP.mp4",
       "aka": [
         "NADP+",
         "NADP",
@@ -48543,7 +48331,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H61_2-N6_2-H62_2  110.0  118.0  -6.8%  [calc]"
+          "text": "angle H61_2-N6_2-H62_2  112.0  118.0  -5.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -48767,6 +48555,7 @@
           "desc": "planar C, 1 double + 2 single bonds"
         }
       ],
+      "video": "molecules/videos/mol/NADPH.mp4",
       "aka": [
         "NADPH",
         "Reduced nicotinamide adenine dinucleotide phosphate"
@@ -48819,7 +48608,7 @@
         },
         {
           "level": "WARN",
-          "text": "bond P10_2-O12_2  1.586  1.509  +5.1%  [calc]"
+          "text": "bond P10_2-O11_2  1.586  1.509  +5.1%  [calc]"
         },
         {
           "level": "WARN",
@@ -48851,7 +48640,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle H61_2-N6_2-H62_2  110.0  118.7  -7.4%  [calc]"
+          "text": "angle H61_2-N6_2-H62_2  112.0  118.7  -5.6%  [calc]"
         },
         {
           "level": "WARN",
@@ -48859,15 +48648,7 @@
         },
         {
           "level": "WARN",
-          "text": "angle O2'_2-P10_2-O10_2  113.2  105.6  +7.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O11_2-P10_2-O12_2  105.4  113.8  -7.3%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.035 A (ref 0.187); conformation sml planar, ref envelope; max ring-bond diff 2.3%"
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.037 A (ref 0.187); conformation sml planar, ref envelope; max ring-bond diff 2.3%"
         },
         {
           "level": "WARN",
@@ -55433,7 +55214,7 @@
       "aromatic_rings": 1,
       "chiral_centers": 0,
       "verdict": "OK",
-      "eval_summary": "OK; max bond diff 1.4%, max angle diff 3.9%; no issues",
+      "eval_summary": "OK; max bond diff 1.4%, max angle diff 2.1%; no issues",
       "eval_issues": [],
       "file": "molecules/structures/mol/phenylamine.sdf",
       "structure_atoms": 14,
@@ -55696,7 +55477,7 @@
       "aromatic_rings": 0,
       "chiral_centers": 0,
       "verdict": "MINOR",
-      "eval_summary": "MINOR; max bond diff 7.8%, max angle diff 7.5%; first issue: bond C3-O2  1.347  1.250  +7.8%  [calc]",
+      "eval_summary": "MINOR; max bond diff 7.8%, max angle diff 4.6%; first issue: bond C3-O2  1.347  1.250  +7.8%  [calc]",
       "eval_issues": [
         {
           "level": "WARN",
@@ -55705,14 +55486,6 @@
         {
           "level": "WARN",
           "text": "bond O3-P1  1.586  1.709  -7.2%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O3-P1-O4  113.2  106.1  +6.7%  [calc]"
-        },
-        {
-          "level": "WARN",
-          "text": "angle O5-P1-O6  105.4  113.9  -7.5%  [calc]"
         }
       ],
       "file": "molecules/structures/mol/phosphoenolpyruvate-3.sdf",

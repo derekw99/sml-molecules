@@ -12,7 +12,7 @@
    "multiplier": 1.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 65.911,
+   "energy_calc": 66.143,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -25,7 +25,7 @@
    "multiplier": 1.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": -17.216,
+   "energy_calc": -17.167,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -38,7 +38,7 @@
    "multiplier": 1.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 12.599,
+   "energy_calc": 12.945,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -51,7 +51,7 @@
    "multiplier": 1.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 25.074,
+   "energy_calc": 24.978,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -64,7 +64,7 @@
    "multiplier": 1.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 3.329,
+   "energy_calc": 3.331,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -77,7 +77,7 @@
    "multiplier": 2.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": -404.717,
+   "energy_calc": -404.072,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -90,7 +90,7 @@
    "multiplier": 2.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": -9.93,
+   "energy_calc": -9.707,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -103,7 +103,7 @@
    "multiplier": 2.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 0.024,
+   "energy_calc": 0.461,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -116,7 +116,7 @@
    "multiplier": 2.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": -79.18,
+   "energy_calc": -79.505,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -129,7 +129,7 @@
    "multiplier": 2.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 80.353,
+   "energy_calc": 79.684,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -195,7 +195,7 @@
  ],
  "equation": "2 ADP(3-) + alpha D-Glucose + 2 Hydrogen phosphate + 2 NAD(1-) -> 2 ATP(4-) + 2 Hydronium + 2 NADH(2-) + 2 Pyruvate",
  "energy_chg": null,
- "energy_calc": -737.208,
+ "energy_calc": -736.049,
  "energy_nonheat": 0.0,
  "nonheat_by_form": {},
  "electrons": 0.0,
@@ -208,7 +208,7 @@
     "steps": 10,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": -737.208,
+    "energy_calc": -736.049,
     "energy_calc_partial": false,
     "energy_nonheat": 0.0,
     "electrons": 0.0

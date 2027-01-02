@@ -48,7 +48,7 @@
  "equation": "malic-acid-2 + NADP-3 -> pyruvic-acid-1 + CO2 + NADPH-4",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -327.991,
+ "energy_calc": -327.027,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

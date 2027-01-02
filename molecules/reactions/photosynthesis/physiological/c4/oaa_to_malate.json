@@ -56,7 +56,7 @@
  "equation": "oxaloacetic_acid-2 + NADPH-4 + hydronium -> malic-acid-2 + NADP-3 + water",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": 270.57,
+ "energy_calc": 269.607,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

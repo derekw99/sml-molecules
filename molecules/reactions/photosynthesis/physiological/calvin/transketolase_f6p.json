@@ -40,7 +40,7 @@
  "equation": "fructose_6-phosphate-2 + glyceraldehyde_3-phosphate-2 -> erythrose_4-phosphate-2 + xylulose_5-phosphate-2",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -1.302,
+ "energy_calc": -1.359,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

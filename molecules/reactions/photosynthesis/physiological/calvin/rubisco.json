@@ -48,7 +48,7 @@
  "equation": "ribulose_1_5_bisphosphate-4 + CO2 + 3 water -> 2 3-phosphoglyceric_acid-3 + 2 hydronium",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -52.693,
+ "energy_calc": -52.055,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

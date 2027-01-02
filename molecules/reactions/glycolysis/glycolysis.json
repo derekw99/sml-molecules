@@ -12,7 +12,7 @@
    "multiplier": 1.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 65.111,
+   "energy_calc": 65.17,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -38,7 +38,7 @@
    "multiplier": 1.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 11.075,
+   "energy_calc": 11.135,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -77,7 +77,7 @@
    "multiplier": 2.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": -402.463,
+   "energy_calc": -399.9,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -90,7 +90,7 @@
    "multiplier": 2.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": -6.161,
+   "energy_calc": -6.221,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -129,7 +129,7 @@
    "multiplier": 2.0,
    "energy_form": "heat",
    "energy_chg": null,
-   "energy_calc": 83.198,
+   "energy_calc": 83.139,
    "energy_nonheat": 0.0,
    "electrons": 0.0,
    "location": "cytosol"
@@ -195,7 +195,7 @@
  ],
  "equation": "2 Adenosine diphosphate + alpha D-Glucose + 2 NAD+ + 2 Phosphoric acid -> 2 Adenosine triphosphate + 2 Hydronium + 2 NADH + 2 Pyruvic Acid",
  "energy_chg": null,
- "energy_calc": -722.106,
+ "energy_calc": -717.097,
  "energy_nonheat": 0.0,
  "nonheat_by_form": {},
  "electrons": 0.0,
@@ -208,7 +208,7 @@
     "steps": 10,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": -722.106,
+    "energy_calc": -717.097,
     "energy_calc_partial": false,
     "energy_nonheat": 0.0,
     "electrons": 0.0

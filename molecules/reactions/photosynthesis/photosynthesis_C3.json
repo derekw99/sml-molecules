@@ -12,7 +12,7 @@
    "multiplier": 6.0,
    "energy_form": "composite",
    "energy_chg": null,
-   "energy_calc": -213.596,
+   "energy_calc": -213.723,
    "energy_nonheat": 1387.266,
    "electrons": 0.0
   },
@@ -24,7 +24,7 @@
    "multiplier": 2.0,
    "energy_form": "composite",
    "energy_chg": null,
-   "energy_calc": 2111.09,
+   "energy_calc": 2111.473,
    "energy_nonheat": 0.0,
    "electrons": 0.0
   },
@@ -102,7 +102,7 @@
     "steps": 2,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": -3255.608,
+    "energy_calc": -3256.675,
     "energy_calc_partial": false,
     "energy_nonheat": 4222.114,
     "electrons": -24.0
@@ -112,7 +112,7 @@
     "steps": 15,
     "energy_chg": null,
     "energy_chg_partial": false,
-    "energy_calc": 6137.896,
+    "energy_calc": 6138.962,
     "energy_calc_partial": false,
     "energy_nonheat": 4101.482,
     "electrons": 24.0

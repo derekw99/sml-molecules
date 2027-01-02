@@ -56,7 +56,7 @@
  "equation": "OAA + NADPH + hydronium -> malic acid + NADP+ + water",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": 221.576,
+ "energy_calc": 221.551,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,

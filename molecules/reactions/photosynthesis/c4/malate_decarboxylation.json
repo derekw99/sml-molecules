@@ -64,7 +64,7 @@
  "equation": "malic acid + NADP+ + water -> pyruvic acid + CO2 + NADPH + hydronium",
  "energy_form": "heat",
  "energy_chg": null,
- "energy_calc": -277.016,
+ "energy_calc": -276.991,
  "energy_nonheat": null,
  "electrons": 0.0,
  "balanced": true,
