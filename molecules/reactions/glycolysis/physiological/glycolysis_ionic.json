@@ -1,0 +1,218 @@
+{
+ "id": "glycolysis/physiological/glycolysis_ionic",
+ "kind": "composite",
+ "title": "Glycolysis at pH 7 (ionic forms)",
+ "description": "glycolysis at pH 7: glucose to 2 pyruvate (composite, physiological ionic forms)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "glycolysis/physiological/hexokinase",
+   "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 65.911,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 2,
+   "id": "glycolysis/physiological/phosphoglucose_isomerase",
+   "title": "Step 2 (pH 7), phosphoglucose isomerase, G6P(2-) to F6P(2-)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -17.216,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 3,
+   "id": "glycolysis/physiological/phosphofructokinase",
+   "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 12.599,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 4,
+   "id": "glycolysis/physiological/aldolase",
+   "title": "Step 4 (pH 7), aldolase, F1,6BP(4-) to DHAP(2-) + G3P(2-)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 25.074,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 5,
+   "id": "glycolysis/physiological/triose_phosphate_isomerase",
+   "title": "Step 5 (pH 7), triose-phosphate isomerase, DHAP(2-) to G3P(2-)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 3.329,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 6,
+   "id": "glycolysis/physiological/gapdh",
+   "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -404.717,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 7,
+   "id": "glycolysis/physiological/phosphoglycerate_kinase",
+   "title": "Step 7 (pH 7), phosphoglycerate kinase, 1,3-BPG(4-) to 3PG(3-)",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -9.93,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 8,
+   "id": "glycolysis/physiological/phosphoglycerate_mutase",
+   "title": "Step 8 (pH 7), phosphoglycerate mutase, 3PG(3-) to 2PG(3-)",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 0.024,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 9,
+   "id": "glycolysis/physiological/enolase",
+   "title": "Step 9 (pH 7), enolase, 2PG(3-) to PEP(3-)",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -79.18,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  },
+  {
+   "index": 10,
+   "id": "glycolysis/physiological/pyruvate_kinase",
+   "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 80.353,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "location": "cytosol"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "ADP(3-)",
+   "coefficient": 2.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3"
+  },
+  {
+   "role": "reactant",
+   "text": "alpha D-Glucose",
+   "coefficient": 1.0,
+   "id": "mol/glucose",
+   "source": "mol/glucose"
+  },
+  {
+   "role": "reactant",
+   "text": "Hydrogen phosphate",
+   "coefficient": 2.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2"
+  },
+  {
+   "role": "reactant",
+   "text": "NAD(1-)",
+   "coefficient": 2.0,
+   "id": "mol/NAD-1",
+   "source": "mol/NAD-1"
+  },
+  {
+   "role": "product",
+   "text": "ATP(4-)",
+   "coefficient": 2.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4"
+  },
+  {
+   "role": "product",
+   "text": "Hydronium",
+   "coefficient": 2.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium"
+  },
+  {
+   "role": "product",
+   "text": "NADH(2-)",
+   "coefficient": 2.0,
+   "id": "mol/NADH-2",
+   "source": "mol/NADH-2"
+  },
+  {
+   "role": "product",
+   "text": "Pyruvate",
+   "coefficient": 2.0,
+   "id": "mol/pyruvic-acid-1",
+   "source": "mol/pyruvic-acid-1"
+  }
+ ],
+ "equation": "2 ADP(3-) + alpha D-Glucose + 2 Hydrogen phosphate + 2 NAD(1-) -> 2 ATP(4-) + 2 Hydronium + 2 NADH(2-) + 2 Pyruvate",
+ "energy_chg": null,
+ "energy_calc": -737.208,
+ "energy_nonheat": 0.0,
+ "nonheat_by_form": {},
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "subtotals": {
+  "location": [
+   {
+    "group": "cytosol",
+    "steps": 10,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -737.208,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ]
+ }
+}

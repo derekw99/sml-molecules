@@ -1,0 +1,48 @@
+{
+ "id": "glycolysis/physiological/triose_phosphate_isomerase",
+ "kind": "reaction",
+ "title": "Step 5 (pH 7), triose-phosphate isomerase, DHAP(2-) to G3P(2-)",
+ "description": "triose-phosphate isomerase at pH 7: DHAP(2-) to G3P(2-)",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "dihydroxyacetone_phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/dihydroxyacetone_phosphate-2",
+   "source": "mol/dihydroxyacetone_phosphate-2",
+   "name": "Dihydroxyacetone phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "glyceraldehyde_3-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/glyceraldehyde_3-phosphate-2",
+   "source": "mol/glyceraldehyde_3-phosphate-2",
+   "name": "D-Glyceraldehyde 3-phosphate(2-)"
+  },
+  {
+   "role": "catalyst",
+   "text": "triose-phosphate isomerase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "dihydroxyacetone_phosphate-2 -> glyceraldehyde_3-phosphate-2",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 3.329,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, dihydroxyacetone phosphate -> D-glyceraldehyde 3-phosphate, pH 7.5, 25 C; +/- 1.8",
+ "energy_g": 8.1,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/physiological/glycolysis_ionic",
+   "title": "Glycolysis at pH 7 (ionic forms)"
+  }
+ ]
+}

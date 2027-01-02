@@ -1,0 +1,48 @@
+{
+ "id": "glycolysis/physiological/phosphoglycerate_mutase",
+ "kind": "reaction",
+ "title": "Step 8 (pH 7), phosphoglycerate mutase, 3PG(3-) to 2PG(3-)",
+ "description": "phosphoglycerate mutase at pH 7: 3-phosphoglycerate(3-) to 2-phosphoglycerate(3-)",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "3-phosphoglyceric_acid-3",
+   "coefficient": 1.0,
+   "id": "mol/3-phosphoglyceric_acid-3",
+   "source": "mol/3-phosphoglyceric_acid-3",
+   "name": "3-Phospho-D-glycerate(3-)"
+  },
+  {
+   "role": "product",
+   "text": "2-phosphoglyceric_acid-3",
+   "coefficient": 1.0,
+   "id": "mol/2-phosphoglyceric_acid-3",
+   "source": "mol/2-phosphoglyceric_acid-3",
+   "name": "2-Phospho-D-glycerate(3-)"
+  },
+  {
+   "role": "catalyst",
+   "text": "phosphoglycerate mutase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "3-phosphoglyceric_acid-3 -> 2-phosphoglyceric_acid-3",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 0.024,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, 3-phospho-D-glycerate -> 2-phospho-D-glycerate, pH 7.5, 25 C; +/- 1.7",
+ "energy_g": 3.9,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/physiological/glycolysis_ionic",
+   "title": "Glycolysis at pH 7 (ionic forms)"
+  }
+ ]
+}

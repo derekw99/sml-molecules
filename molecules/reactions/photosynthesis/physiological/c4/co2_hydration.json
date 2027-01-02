@@ -1,0 +1,60 @@
+{
+ "id": "photosynthesis/physiological/c4/co2_hydration",
+ "kind": "reaction",
+ "title": "CO2 hydration to bicarbonate (pH 7)",
+ "description": "carbonic anhydrase: CO2 to bicarbonate",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "CO2",
+   "coefficient": 1.0,
+   "id": "mol/co2",
+   "source": "mol/co2",
+   "name": "Carbon dioxide"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 2.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "bicarbonate",
+   "coefficient": 1.0,
+   "id": "mol/bicarbonate",
+   "source": "mol/bicarbonate",
+   "name": "Bicarbonate"
+  },
+  {
+   "role": "product",
+   "text": "hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  }
+ ],
+ "equation": "CO2 + 2 water -> bicarbonate + hydronium",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -51.4,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "no literature enthalpy assigned for this form written with H3O+",
+ "energy_chg_unavailable": true,
+ "location": "mesophyll",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/cam/night_fixation",
+   "title": "CAM night CO2 fixation (pH 7)"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "photosynthesis/physiological/calvin/ribulose_phosphate_epimerase",
+ "kind": "reaction",
+ "title": "Epimerase, Xu5P to Ru5P (pH 7)",
+ "description": "ribulose-phosphate 3-epimerase: Xu5P to Ru5P",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "xylulose_5-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/xylulose_5-phosphate-2",
+   "source": "mol/xylulose_5-phosphate-2",
+   "name": "D-Xylulose 5-phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "ribulose_5-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/ribulose_5-phosphate-2",
+   "source": "mol/ribulose_5-phosphate-2",
+   "name": "D-Ribulose 5-phosphate(2-)"
+  }
+ ],
+ "equation": "xylulose_5-phosphate-2 -> ribulose_5-phosphate-2",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -3.209,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator 3.0 estimate of dG'0, pH 7.5, 25 C; +/- 2.0",
+ "energy_g": 1.6,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P) (pH 7)"
+  }
+ ]
+}

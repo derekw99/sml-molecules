@@ -1,0 +1,78 @@
+{
+ "id": "photosynthesis/physiological/c4/oaa_to_malate",
+ "kind": "reaction",
+ "title": "OAA reduction to malate (NADPH) (pH 7)",
+ "description": "NADP-malate dehydrogenase",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "oxaloacetic_acid-2",
+   "coefficient": 1.0,
+   "id": "mol/oxaloacetic_acid-2",
+   "source": "mol/oxaloacetic_acid-2",
+   "name": "Oxaloacetate(2-)"
+  },
+  {
+   "role": "reactant",
+   "text": "NADPH-4",
+   "coefficient": 1.0,
+   "id": "mol/NADPH-4",
+   "source": "mol/NADPH-4",
+   "name": "NADPH(4-)"
+  },
+  {
+   "role": "reactant",
+   "text": "hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  },
+  {
+   "role": "product",
+   "text": "malic-acid-2",
+   "coefficient": 1.0,
+   "id": "mol/malic-acid-2",
+   "source": "mol/malic-acid-2",
+   "name": "Malate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "NADP-3",
+   "coefficient": 1.0,
+   "id": "mol/NADP-3",
+   "source": "mol/NADP-3",
+   "name": "NADP(3-)"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  }
+ ],
+ "equation": "oxaloacetic_acid-2 + NADPH-4 + hydronium -> malic-acid-2 + NADP-3 + water",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 270.57,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, oxaloacetate + NADPH -> malate + NADP+, pH 7.5, 25 C; +/- 1.8",
+ "energy_g": -27.9,
+ "energy_chg_unavailable": true,
+ "location": "mesophyll",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/cam/night_fixation",
+   "title": "CAM night CO2 fixation (pH 7)"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "glycolysis/physiological/hexokinase",
+ "kind": "reaction",
+ "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+ "description": "hexokinase at pH 7: glucose + ATP(4-) to glucose 6-phosphate(2-) + ADP(3-) + H+",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "glucose",
+   "coefficient": 1.0,
+   "id": "mol/glucose",
+   "source": "mol/glucose",
+   "name": "alpha D-Glucose"
+  },
+  {
+   "role": "reactant",
+   "text": "ATP-4",
+   "coefficient": 1.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4",
+   "name": "ATP(4-)"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "glucose_6-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/glucose_6-phosphate-2",
+   "source": "mol/glucose_6-phosphate-2",
+   "name": "D-Glucose 6-phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "ADP-3",
+   "coefficient": 1.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3",
+   "name": "ADP(3-)"
+  },
+  {
+   "role": "product",
+   "text": "hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  },
+  {
+   "role": "catalyst",
+   "text": "hexokinase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "glucose + ATP-4 + water -> glucose_6-phosphate-2 + ADP-3 + hydronium",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 65.911,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, D-glucose + ATP -> D-glucose 6-phosphate + ADP, pH 7.5, 25 C; +/- 2.0",
+ "energy_g": -19.4,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/physiological/glycolysis_ionic",
+   "title": "Glycolysis at pH 7 (ionic forms)"
+  }
+ ]
+}

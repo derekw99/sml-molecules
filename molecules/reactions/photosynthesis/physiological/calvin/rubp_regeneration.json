@@ -1,0 +1,75 @@
+{
+ "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+ "kind": "reaction",
+ "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
+ "description": "RuBP regeneration from 10 G3P (lumped)",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "glyceraldehyde_3-phosphate-2",
+   "coefficient": 10.0,
+   "id": "mol/glyceraldehyde_3-phosphate-2",
+   "source": "mol/glyceraldehyde_3-phosphate-2",
+   "name": "D-Glyceraldehyde 3-phosphate(2-)"
+  },
+  {
+   "role": "reactant",
+   "text": "ATP-4",
+   "coefficient": 6.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4",
+   "name": "ATP(4-)"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 10.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "ribulose_1_5_bisphosphate-4",
+   "coefficient": 6.0,
+   "id": "mol/ribulose_1_5_bisphosphate-4",
+   "source": "mol/ribulose_1_5_bisphosphate-4",
+   "name": "D-Ribulose 1,5-bisphosphate(4-)"
+  },
+  {
+   "role": "product",
+   "text": "ADP-3",
+   "coefficient": 6.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3",
+   "name": "ADP(3-)"
+  },
+  {
+   "role": "product",
+   "text": "phosphoric_acid-2",
+   "coefficient": 4.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2",
+   "name": "Hydrogen phosphate"
+  },
+  {
+   "role": "product",
+   "text": "hydronium",
+   "coefficient": 6.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  }
+ ],
+ "equation": "10 glyceraldehyde_3-phosphate-2 + 6 ATP-4 + 10 water -> 6 ribulose_1_5_bisphosphate-4 + 6 ADP-3 + 4 phosphoric_acid-2 + 6 hydronium",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -63.127,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "lumped regeneration; no single literature value is assigned",
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "glycolysis/physiological/aldolase",
+ "kind": "reaction",
+ "title": "Step 4 (pH 7), aldolase, F1,6BP(4-) to DHAP(2-) + G3P(2-)",
+ "description": "aldolase at pH 7: F1,6BP(4-) to DHAP(2-) + G3P(2-)",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "fructose_1_6-bisphosphate-4",
+   "coefficient": 1.0,
+   "id": "mol/fructose_1_6-bisphosphate-4",
+   "source": "mol/fructose_1_6-bisphosphate-4",
+   "name": "D-Fructose 1,6-bisphosphate(4-)"
+  },
+  {
+   "role": "product",
+   "text": "dihydroxyacetone_phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/dihydroxyacetone_phosphate-2",
+   "source": "mol/dihydroxyacetone_phosphate-2",
+   "name": "Dihydroxyacetone phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "glyceraldehyde_3-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/glyceraldehyde_3-phosphate-2",
+   "source": "mol/glyceraldehyde_3-phosphate-2",
+   "name": "D-Glyceraldehyde 3-phosphate(2-)"
+  },
+  {
+   "role": "catalyst",
+   "text": "fructose-bisphosphate aldolase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "fructose_1_6-bisphosphate-4 -> dihydroxyacetone_phosphate-2 + glyceraldehyde_3-phosphate-2",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 25.074,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, D-fructose 1,6-bisphosphate -> DHAP + D-glyceraldehyde 3-phosphate, pH 7.5, 25 C; +/- 1.9",
+ "energy_g": 24.7,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/physiological/glycolysis_ionic",
+   "title": "Glycolysis at pH 7 (ionic forms)"
+  }
+ ]
+}

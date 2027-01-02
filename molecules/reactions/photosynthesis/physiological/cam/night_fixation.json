@@ -1,0 +1,156 @@
+{
+ "id": "photosynthesis/physiological/cam/night_fixation",
+ "kind": "composite",
+ "title": "CAM night CO2 fixation (pH 7)",
+ "description": "CAM night fixation of CO2 into malic acid (composite)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "photosynthesis/physiological/c4/co2_hydration",
+   "title": "CO2 hydration to bicarbonate (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -51.4,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "night",
+   "location": "cytosol"
+  },
+  {
+   "index": 2,
+   "id": "photosynthesis/physiological/c4/pep_carboxylase",
+   "title": "PEP carboxylase (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 204.494,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "night",
+   "location": "cytosol"
+  },
+  {
+   "index": 3,
+   "id": "photosynthesis/physiological/c4/phosphate_protonation",
+   "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -0.055,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "night",
+   "location": "cytosol"
+  },
+  {
+   "index": 4,
+   "id": "photosynthesis/physiological/c4/oaa_to_malate",
+   "title": "OAA reduction to malate (NADPH) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 270.57,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "night",
+   "location": "cytosol"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "Carbon dioxide",
+   "coefficient": 6.0,
+   "id": "mol/co2",
+   "source": "mol/co2"
+  },
+  {
+   "role": "reactant",
+   "text": "NADPH(4-)",
+   "coefficient": 6.0,
+   "id": "mol/NADPH-4",
+   "source": "mol/NADPH-4"
+  },
+  {
+   "role": "reactant",
+   "text": "Phosphoenolpyruvate(3-)",
+   "coefficient": 6.0,
+   "id": "mol/phosphoenolpyruvate-3",
+   "source": "mol/phosphoenolpyruvate-3"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 6.0,
+   "id": "mol/water",
+   "source": "mol/water"
+  },
+  {
+   "role": "product",
+   "text": "Hydrogen phosphate",
+   "coefficient": 6.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2"
+  },
+  {
+   "role": "product",
+   "text": "Malate(2-)",
+   "coefficient": 6.0,
+   "id": "mol/malic-acid-2",
+   "source": "mol/malic-acid-2"
+  },
+  {
+   "role": "product",
+   "text": "NADP(3-)",
+   "coefficient": 6.0,
+   "id": "mol/NADP-3",
+   "source": "mol/NADP-3"
+  }
+ ],
+ "equation": "6 Carbon dioxide + 6 NADPH(4-) + 6 Phosphoenolpyruvate(3-) + 6 water -> 6 Hydrogen phosphate + 6 Malate(2-) + 6 NADP(3-)",
+ "energy_chg": null,
+ "energy_calc": 2541.659,
+ "energy_nonheat": 0.0,
+ "nonheat_by_form": {},
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "phase": "night",
+ "subtotals": {
+  "phase": [
+   {
+    "group": "night",
+    "steps": 4,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 2541.659,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ],
+  "location": [
+   {
+    "group": "cytosol",
+    "steps": 4,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 2541.659,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ]
+ },
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/photosynthesis_CAM",
+   "title": "CAM photosynthesis (pH 7)"
+  }
+ ]
+}

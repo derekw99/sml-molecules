@@ -1,0 +1,67 @@
+{
+ "id": "photosynthesis/physiological/calvin/rubisco",
+ "kind": "reaction",
+ "title": "RuBisCO carboxylation (pH 7)",
+ "description": "RuBisCO carboxylation",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "ribulose_1_5_bisphosphate-4",
+   "coefficient": 1.0,
+   "id": "mol/ribulose_1_5_bisphosphate-4",
+   "source": "mol/ribulose_1_5_bisphosphate-4",
+   "name": "D-Ribulose 1,5-bisphosphate(4-)"
+  },
+  {
+   "role": "reactant",
+   "text": "CO2",
+   "coefficient": 1.0,
+   "id": "mol/co2",
+   "source": "mol/co2",
+   "name": "Carbon dioxide"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 3.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "3-phosphoglyceric_acid-3",
+   "coefficient": 2.0,
+   "id": "mol/3-phosphoglyceric_acid-3",
+   "source": "mol/3-phosphoglyceric_acid-3",
+   "name": "3-Phospho-D-glycerate(3-)"
+  },
+  {
+   "role": "product",
+   "text": "hydronium",
+   "coefficient": 2.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  }
+ ],
+ "equation": "ribulose_1_5_bisphosphate-4 + CO2 + 3 water -> 2 3-phosphoglyceric_acid-3 + 2 hydronium",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -52.693,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, RuBP + CO2 + H2O -> 2 3-phosphoglycerate, pH 7.5, 25 C; +/- 15.0",
+ "energy_g": -33.1,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P) (pH 7)"
+  }
+ ]
+}

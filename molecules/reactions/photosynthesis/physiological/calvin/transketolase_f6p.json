@@ -1,0 +1,59 @@
+{
+ "id": "photosynthesis/physiological/calvin/transketolase_f6p",
+ "kind": "reaction",
+ "title": "Transketolase, F6P + G3P to E4P + Xu5P (pH 7)",
+ "description": "transketolase: F6P + G3P to E4P + Xu5P",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "fructose_6-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/fructose_6-phosphate-2",
+   "source": "mol/fructose_6-phosphate-2",
+   "name": "D-Fructose 6-phosphate(2-)"
+  },
+  {
+   "role": "reactant",
+   "text": "glyceraldehyde_3-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/glyceraldehyde_3-phosphate-2",
+   "source": "mol/glyceraldehyde_3-phosphate-2",
+   "name": "D-Glyceraldehyde 3-phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "erythrose_4-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/erythrose_4-phosphate-2",
+   "source": "mol/erythrose_4-phosphate-2",
+   "name": "D-Erythrose 4-phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "xylulose_5-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/xylulose_5-phosphate-2",
+   "source": "mol/xylulose_5-phosphate-2",
+   "name": "D-Xylulose 5-phosphate(2-)"
+  }
+ ],
+ "equation": "fructose_6-phosphate-2 + glyceraldehyde_3-phosphate-2 -> erythrose_4-phosphate-2 + xylulose_5-phosphate-2",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -1.302,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator 3.0 estimate of dG'0, pH 7.5, 25 C; +/- 4.1",
+ "energy_g": 9.6,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P) (pH 7)"
+  }
+ ]
+}

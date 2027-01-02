@@ -1,0 +1,88 @@
+{
+ "id": "glycolysis/physiological/gapdh",
+ "kind": "reaction",
+ "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+ "description": "GAPDH at pH 7: G3P(2-) + NAD(1-) + HPO4(2-) to 1,3-BPG(4-) + NADH(2-) + H+",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "glyceraldehyde_3-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/glyceraldehyde_3-phosphate-2",
+   "source": "mol/glyceraldehyde_3-phosphate-2",
+   "name": "D-Glyceraldehyde 3-phosphate(2-)"
+  },
+  {
+   "role": "reactant",
+   "text": "NAD-1",
+   "coefficient": 1.0,
+   "id": "mol/NAD-1",
+   "source": "mol/NAD-1",
+   "name": "NAD(1-)"
+  },
+  {
+   "role": "reactant",
+   "text": "phosphoric_acid-2",
+   "coefficient": 1.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2",
+   "name": "Hydrogen phosphate"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "1_3-bisphosphoglyceric_acid-4",
+   "coefficient": 1.0,
+   "id": "mol/1_3-bisphosphoglyceric_acid-4",
+   "source": "mol/1_3-bisphosphoglyceric_acid-4",
+   "name": "1,3-Bisphosphoglycerate(4-)"
+  },
+  {
+   "role": "product",
+   "text": "NADH-2",
+   "coefficient": 1.0,
+   "id": "mol/NADH-2",
+   "source": "mol/NADH-2",
+   "name": "NADH(2-)"
+  },
+  {
+   "role": "product",
+   "text": "hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  },
+  {
+   "role": "catalyst",
+   "text": "glyceraldehyde-3-phosphate dehydrogenase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "glyceraldehyde_3-phosphate-2 + NAD-1 + phosphoric_acid-2 + water -> 1_3-bisphosphoglyceric_acid-4 + NADH-2 + hydronium",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -404.717,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, G3P + NAD+ + Pi -> 1,3-bisphosphoglycerate + NADH, pH 7.5, 25 C; +/- 2.2",
+ "energy_g": -0.3,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/physiological/glycolysis_ionic",
+   "title": "Glycolysis at pH 7 (ionic forms)"
+  }
+ ]
+}

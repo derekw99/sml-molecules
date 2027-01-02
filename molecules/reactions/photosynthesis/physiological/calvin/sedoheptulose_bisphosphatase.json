@@ -1,0 +1,59 @@
+{
+ "id": "photosynthesis/physiological/calvin/sedoheptulose_bisphosphatase",
+ "kind": "reaction",
+ "title": "SBPase, S1,7BP to S7P (pH 7)",
+ "description": "sedoheptulose-1,7-bisphosphatase",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "sedoheptulose_1_7-bisphosphate-4",
+   "coefficient": 1.0,
+   "id": "mol/sedoheptulose_1_7-bisphosphate-4",
+   "source": "mol/sedoheptulose_1_7-bisphosphate-4",
+   "name": "D-Sedoheptulose 1,7-bisphosphate(4-)"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "sedoheptulose_7-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/sedoheptulose_7-phosphate-2",
+   "source": "mol/sedoheptulose_7-phosphate-2",
+   "name": "D-Sedoheptulose 7-phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "phosphoric_acid-2",
+   "coefficient": 1.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2",
+   "name": "Hydrogen phosphate"
+  }
+ ],
+ "equation": "sedoheptulose_1_7-bisphosphate-4 + water -> sedoheptulose_7-phosphate-2 + phosphoric_acid-2",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 4.676,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator 3.0 estimate of dG'0, pH 7.5, 25 C; +/- 13.6",
+ "energy_g": -13.1,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P) (pH 7)"
+  }
+ ]
+}

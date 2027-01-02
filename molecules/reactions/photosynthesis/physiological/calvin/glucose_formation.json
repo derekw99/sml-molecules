@@ -1,0 +1,67 @@
+{
+ "id": "photosynthesis/physiological/calvin/glucose_formation",
+ "kind": "reaction",
+ "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+ "description": "glucose formation from two G3P (lumped)",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "glyceraldehyde_3-phosphate-2",
+   "coefficient": 2.0,
+   "id": "mol/glyceraldehyde_3-phosphate-2",
+   "source": "mol/glyceraldehyde_3-phosphate-2",
+   "name": "D-Glyceraldehyde 3-phosphate(2-)"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 2.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "glucose",
+   "coefficient": 1.0,
+   "id": "mol/glucose",
+   "source": "mol/glucose",
+   "name": "alpha D-Glucose"
+  },
+  {
+   "role": "product",
+   "text": "phosphoric_acid-2",
+   "coefficient": 2.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2",
+   "name": "Hydrogen phosphate"
+  }
+ ],
+ "equation": "2 glyceraldehyde_3-phosphate-2 + 2 water -> glucose + 2 phosphoric_acid-2",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -59.163,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, 2 G3P + 2 H2O -> D-glucose + 2 Pi, pH 7.5, 25 C; +/- 3.9",
+ "energy_g": -54.5,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/photosynthesis_C3",
+   "title": "C3 photosynthesis (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/photosynthesis_C4",
+   "title": "C4 photosynthesis (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/photosynthesis_CAM",
+   "title": "CAM photosynthesis (pH 7)"
+  }
+ ]
+}

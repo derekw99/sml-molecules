@@ -1,0 +1,51 @@
+{
+ "id": "photosynthesis/physiological/calvin/aldolase_fbp",
+ "kind": "reaction",
+ "title": "Aldolase, DHAP + G3P to F1,6BP (pH 7)",
+ "description": "aldolase: DHAP + G3P to fructose 1,6-bisphosphate",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "dihydroxyacetone_phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/dihydroxyacetone_phosphate-2",
+   "source": "mol/dihydroxyacetone_phosphate-2",
+   "name": "Dihydroxyacetone phosphate(2-)"
+  },
+  {
+   "role": "reactant",
+   "text": "glyceraldehyde_3-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/glyceraldehyde_3-phosphate-2",
+   "source": "mol/glyceraldehyde_3-phosphate-2",
+   "name": "D-Glyceraldehyde 3-phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "fructose_1_6-bisphosphate-4",
+   "coefficient": 1.0,
+   "id": "mol/fructose_1_6-bisphosphate-4",
+   "source": "mol/fructose_1_6-bisphosphate-4",
+   "name": "D-Fructose 1,6-bisphosphate(4-)"
+  }
+ ],
+ "equation": "dihydroxyacetone_phosphate-2 + glyceraldehyde_3-phosphate-2 -> fructose_1_6-bisphosphate-4",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -25.074,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator 3.0 estimate of dG'0, pH 7.5, 25 C; +/- 1.9",
+ "energy_g": -24.7,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P) (pH 7)"
+  }
+ ]
+}

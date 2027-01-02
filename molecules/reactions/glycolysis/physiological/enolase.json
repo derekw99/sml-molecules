@@ -1,0 +1,56 @@
+{
+ "id": "glycolysis/physiological/enolase",
+ "kind": "reaction",
+ "title": "Step 9 (pH 7), enolase, 2PG(3-) to PEP(3-)",
+ "description": "enolase at pH 7: 2-phosphoglycerate(3-) to phosphoenolpyruvate(3-) + water",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "2-phosphoglyceric_acid-3",
+   "coefficient": 1.0,
+   "id": "mol/2-phosphoglyceric_acid-3",
+   "source": "mol/2-phosphoglyceric_acid-3",
+   "name": "2-Phospho-D-glycerate(3-)"
+  },
+  {
+   "role": "product",
+   "text": "phosphoenolpyruvate-3",
+   "coefficient": 1.0,
+   "id": "mol/phosphoenolpyruvate-3",
+   "source": "mol/phosphoenolpyruvate-3",
+   "name": "Phosphoenolpyruvate(3-)"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "catalyst",
+   "text": "enolase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "2-phosphoglyceric_acid-3 -> phosphoenolpyruvate-3 + water",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -79.18,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, 2-phospho-D-glycerate -> phosphoenolpyruvate + H2O, pH 7.5, 25 C; +/- 2.8",
+ "energy_g": -6.8,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/physiological/glycolysis_ionic",
+   "title": "Glycolysis at pH 7 (ionic forms)"
+  }
+ ]
+}

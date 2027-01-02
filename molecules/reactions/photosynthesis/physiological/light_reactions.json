@@ -1,0 +1,168 @@
+{
+ "id": "photosynthesis/physiological/light_reactions",
+ "kind": "composite",
+ "title": "Light reactions (pH 7)",
+ "description": "Light reactions of photosynthesis (composite)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "photosynthesis/physiological/light/psii_water_oxidation",
+   "title": "PSII water oxidation (680 nm) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "light",
+   "energy_chg": null,
+   "energy_calc": -498.4,
+   "energy_nonheat": 703.686,
+   "electrons": -4.0,
+   "phase": "day",
+   "location": "thylakoid"
+  },
+  {
+   "index": 2,
+   "id": "photosynthesis/physiological/light/psi_nadp_reduction",
+   "title": "PSI NADP+ reduction (700 nm) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "light",
+   "energy_chg": null,
+   "energy_calc": 227.87,
+   "energy_nonheat": 683.58,
+   "electrons": 4.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 3,
+   "id": "photosynthesis/physiological/light/photophosphorylation",
+   "title": "Photophosphorylation (ATP synthase) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 3.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -15.266,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "thylakoid"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "ADP(3-)",
+   "coefficient": 3.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3"
+  },
+  {
+   "role": "reactant",
+   "text": "Hydrogen phosphate",
+   "coefficient": 3.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2"
+  },
+  {
+   "role": "reactant",
+   "text": "Hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium"
+  },
+  {
+   "role": "reactant",
+   "text": "NADP(3-)",
+   "coefficient": 2.0,
+   "id": "mol/NADP-3",
+   "source": "mol/NADP-3"
+  },
+  {
+   "role": "product",
+   "text": "ATP(4-)",
+   "coefficient": 3.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4"
+  },
+  {
+   "role": "product",
+   "text": "NADPH(4-)",
+   "coefficient": 2.0,
+   "id": "mol/NADPH-4",
+   "source": "mol/NADPH-4"
+  },
+  {
+   "role": "product",
+   "text": "Oxygen",
+   "coefficient": 1.0,
+   "id": "mol/O2",
+   "source": "mol/O2"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 2.0,
+   "id": "mol/water",
+   "source": "mol/water"
+  }
+ ],
+ "equation": "3 ADP(3-) + 3 Hydrogen phosphate + Hydronium + 2 NADP(3-) -> 3 ATP(4-) + 2 NADPH(4-) + Oxygen + 2 water",
+ "energy_chg": null,
+ "energy_calc": -316.33,
+ "energy_nonheat": 1387.266,
+ "nonheat_by_form": {
+  "light": 1387.266
+ },
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "subtotals": {
+  "phase": [
+   {
+    "group": "day",
+    "steps": 3,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -316.33,
+    "energy_calc_partial": false,
+    "energy_nonheat": 1387.266,
+    "electrons": 0.0
+   }
+  ],
+  "location": [
+   {
+    "group": "thylakoid",
+    "steps": 2,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -544.199,
+    "energy_calc_partial": false,
+    "energy_nonheat": 703.686,
+    "electrons": -4.0
+   },
+   {
+    "group": "stroma",
+    "steps": 1,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 227.87,
+    "energy_calc_partial": false,
+    "energy_nonheat": 683.58,
+    "electrons": 4.0
+   }
+  ]
+ },
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/photosynthesis_C3",
+   "title": "C3 photosynthesis (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/photosynthesis_C4",
+   "title": "C4 photosynthesis (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/photosynthesis_CAM",
+   "title": "CAM photosynthesis (pH 7)"
+  }
+ ]
+}

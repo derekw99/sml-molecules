@@ -1,0 +1,207 @@
+{
+ "id": "photosynthesis/physiological/c4/c4_shuttle",
+ "kind": "composite",
+ "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+ "description": "C4 carbon shuttle, NADP-malic enzyme type (composite)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "photosynthesis/physiological/c4/co2_hydration",
+   "title": "CO2 hydration to bicarbonate (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -51.4,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "mesophyll"
+  },
+  {
+   "index": 2,
+   "id": "photosynthesis/physiological/c4/pep_carboxylase",
+   "title": "PEP carboxylase (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 204.494,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "mesophyll"
+  },
+  {
+   "index": 3,
+   "id": "photosynthesis/physiological/c4/phosphate_protonation",
+   "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -0.055,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "mesophyll"
+  },
+  {
+   "index": 4,
+   "id": "photosynthesis/physiological/c4/oaa_to_malate",
+   "title": "OAA reduction to malate (NADPH) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 270.57,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "mesophyll"
+  },
+  {
+   "index": 5,
+   "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+   "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -327.991,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "bundle-sheath"
+  },
+  {
+   "index": 6,
+   "id": "photosynthesis/physiological/c4/ppdk",
+   "title": "PPDK, pyruvate to PEP (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -64.924,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "mesophyll"
+  },
+  {
+   "index": 7,
+   "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+   "title": "Pyrophosphate hydrolysis (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 2.223,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "mesophyll"
+  },
+  {
+   "index": 8,
+   "id": "photosynthesis/physiological/c4/adenylate_kinase",
+   "title": "Adenylate kinase (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -2.385,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "mesophyll"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "ATP(4-)",
+   "coefficient": 12.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 24.0,
+   "id": "mol/water",
+   "source": "mol/water"
+  },
+  {
+   "role": "product",
+   "text": "ADP(3-)",
+   "coefficient": 12.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3"
+  },
+  {
+   "role": "product",
+   "text": "Hydrogen phosphate",
+   "coefficient": 12.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2"
+  },
+  {
+   "role": "product",
+   "text": "Hydronium",
+   "coefficient": 12.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium"
+  }
+ ],
+ "equation": "12 ATP(4-) + 24 water -> 12 ADP(3-) + 12 Hydrogen phosphate + 12 Hydronium",
+ "energy_chg": null,
+ "energy_calc": 183.198,
+ "energy_nonheat": 0.0,
+ "nonheat_by_form": {},
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "subtotals": {
+  "phase": [
+   {
+    "group": "day",
+    "steps": 8,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 183.198,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ],
+  "location": [
+   {
+    "group": "mesophyll",
+    "steps": 7,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 2151.143,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   },
+   {
+    "group": "bundle-sheath",
+    "steps": 1,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -1967.945,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ]
+ },
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/photosynthesis_C4",
+   "title": "C4 photosynthesis (pH 7)"
+  }
+ ]
+}

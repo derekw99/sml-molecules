@@ -1,0 +1,59 @@
+{
+ "id": "photosynthesis/physiological/calvin/fructose_bisphosphatase",
+ "kind": "reaction",
+ "title": "FBPase, F1,6BP to F6P (pH 7)",
+ "description": "fructose-1,6-bisphosphatase",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "fructose_1_6-bisphosphate-4",
+   "coefficient": 1.0,
+   "id": "mol/fructose_1_6-bisphosphate-4",
+   "source": "mol/fructose_1_6-bisphosphate-4",
+   "name": "D-Fructose 1,6-bisphosphate(4-)"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "fructose_6-phosphate-2",
+   "coefficient": 1.0,
+   "id": "mol/fructose_6-phosphate-2",
+   "source": "mol/fructose_6-phosphate-2",
+   "name": "D-Fructose 6-phosphate(2-)"
+  },
+  {
+   "role": "product",
+   "text": "phosphoric_acid-2",
+   "coefficient": 1.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2",
+   "name": "Hydrogen phosphate"
+  }
+ ],
+ "equation": "fructose_1_6-bisphosphate-4 + water -> fructose_6-phosphate-2 + phosphoric_acid-2",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 2.668,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator 3.0 estimate of dG'0, pH 7.5, 25 C; +/- 2.1",
+ "energy_g": -8.6,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "location": "stroma",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P) (pH 7)"
+  }
+ ]
+}

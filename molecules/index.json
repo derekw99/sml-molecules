@@ -1935,6 +1935,145 @@
       "jpg": "molecules/images/mol/trioxane.jpg"
     },
     {
+      "id": "mol/1_3-bisphosphoglyceric_acid-4",
+      "name": "1,3-Bisphosphoglycerate(4-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(OP(=O)([O-])[O-])[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C3H4O10P2-4",
+      "molecular_weight": 262.0,
+      "heavy_atoms": 15,
+      "atom_count": 19,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 12.2%, max angle diff 16.8%; first issue: bond O2-P1  1.586  1.806  -12.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "ERROR",
+          "text": "bond O2-P1  1.586  1.806  -12.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O4  1.586  1.506  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O5  1.586  1.505  +5.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O7-P2  1.586  1.717  -7.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P2-O9  1.586  1.507  +5.3%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C1-O2-P1  133.7  114.5  +16.8%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle O2-P1-O3  113.2  102.9  +10.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-P1-O4  105.4  98.8  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  105.4  115.2  -8.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1-C2-C3  109.5  104.1  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O7-P2-O8  113.2  105.5  +7.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O9-P2-O10  105.4  113.6  -7.2%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/1_3-bisphosphoglyceric_acid-4.sdf",
+      "structure_atoms": 19,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "P1",
+        "O3",
+        "O4",
+        "O5",
+        "C2",
+        "H1",
+        "O6",
+        "C3",
+        "O7",
+        "P2",
+        "O8",
+        "O9",
+        "O10",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O3",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "P2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O8",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/1_3-bisphosphoglyceric_acid-4.mp4",
+      "aka": [
+        "1,3-BPG(4-)",
+        "3-phosphonato-D-glyceroyl phosphate(4-)",
+        "1,3-bisphosphoglycerate tetraanion"
+      ],
+      "chmp": "both phosphate groups deprotonated; ChEBI:57604 3-phosphonato-D-glyceroyl phosphate(4-)",
+      "jpg": "molecules/images/mol/1_3-bisphosphoglyceric_acid-4.jpg",
+      "parent": {
+        "id": "mol/1_3-bisphosphoglyceric_acid",
+        "name": "1,3-Bisphosphoglyceric acid"
+      }
+    },
+    {
       "id": "mol/1_3-bisphosphoglyceric_acid",
       "name": "1,3-Bisphosphoglyceric acid",
       "category": "CHOPNS",
@@ -2030,6 +2169,12 @@
         "1,3-BPG",
         "1,3-Bisphosphoglycerate",
         "3-Phospho-D-glyceroyl phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/1_3-bisphosphoglyceric_acid-4",
+          "name": "1,3-Bisphosphoglycerate(4-)"
+        }
       ]
     },
     {
@@ -4526,6 +4671,99 @@
       "jpg": "molecules/images/mol/2-nitrotoluene.jpg"
     },
     {
+      "id": "mol/2-phosphoglyceric_acid-3",
+      "name": "2-Phospho-D-glycerate(3-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C([O-])[C@@H](CO)OP(=O)([O-])[O-]",
+      "formula": "C3H4O7P-3",
+      "molecular_weight": 183.03,
+      "heavy_atoms": 11,
+      "atom_count": 15,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.9%, max angle diff 8.4%; first issue: bond C1-O2  1.347  1.248  +7.9%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond C1-O2  1.347  1.248  +7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O4-P1  1.586  1.690  -6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  113.2  104.9  +8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O6-P1-O7  105.4  115.1  -8.4%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/2-phosphoglyceric_acid-3.sdf",
+      "structure_atoms": 15,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "C2",
+        "H1",
+        "C3",
+        "O3",
+        "O4",
+        "P1",
+        "O5",
+        "O6",
+        "O7",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O5",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/2-phosphoglyceric_acid-3.mp4",
+      "aka": [
+        "2-PG(3-)",
+        "2-PGA(3-)",
+        "2-phosphonato-D-glycerate(3-)"
+      ],
+      "chmp": "carboxylate and phosphate deprotonated; ChEBI:58289 2-phosphonato-D-glycerate(3-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/2-phosphoglyceric_acid-3.jpg",
+      "parent": {
+        "id": "mol/2-phosphoglyceric_acid",
+        "name": "2-Phosphoglyceric acid"
+      }
+    },
+    {
       "id": "mol/2-phosphoglyceric_acid",
       "name": "2-Phosphoglyceric acid",
       "category": "CHOPNS",
@@ -4606,7 +4844,13 @@
         "D-2-Phosphoglyceric acid"
       ],
       "chmp": "2-phospho-D-glycerate, isomer of 3-phosphoglyceric acid; written in the neutral acid form like 3-phosphoglyceric acid",
-      "jpg": "molecules/images/mol/2-phosphoglyceric_acid.jpg"
+      "jpg": "molecules/images/mol/2-phosphoglyceric_acid.jpg",
+      "ions": [
+        {
+          "id": "mol/2-phosphoglyceric_acid-3",
+          "name": "2-Phospho-D-glycerate(3-)"
+        }
+      ]
     },
     {
       "id": "mol/2-pyridone",
@@ -4903,6 +5147,107 @@
       "jpg": "molecules/images/mol/3-methylhex-5-en-2-ol.jpg"
     },
     {
+      "id": "mol/3-phosphoglyceric_acid-3",
+      "name": "3-Phospho-D-glycerate(3-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C([O-])[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C3H4O7P-3",
+      "molecular_weight": 183.03,
+      "heavy_atoms": 11,
+      "atom_count": 15,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 8.6%, max angle diff 8.6%; first issue: bond C1-O2  1.347  1.240  +8.6%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond C1-O2  1.347  1.240  +8.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O4-P1  1.586  1.707  -7.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O6  1.586  1.509  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1-C1-C2  123.6  115.6  +6.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  113.2  105.4  +7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O6-P1-O7  105.4  115.3  -8.6%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/3-phosphoglyceric_acid-3.sdf",
+      "structure_atoms": 15,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "C2",
+        "H1",
+        "O3",
+        "C3",
+        "O4",
+        "P1",
+        "O5",
+        "O6",
+        "O7",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O5",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/3-phosphoglyceric_acid-3.mp4",
+      "aka": [
+        "3-PG(3-)",
+        "3-PGA(3-)",
+        "3-phosphonato-D-glycerate(3-)"
+      ],
+      "chmp": "carboxylate (pKa ~3.5) and phosphate (pKa2 ~6.2) deprotonated; ChEBI:58272 3-phosphonato-D-glycerate(3-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/3-phosphoglyceric_acid-3.jpg",
+      "parent": {
+        "id": "mol/3-phosphoglyceric_acid",
+        "name": "3-Phosphoglyceric acid"
+      }
+    },
+    {
       "id": "mol/3-phosphoglyceric_acid",
       "name": "3-Phosphoglyceric acid",
       "category": "CHOPNS",
@@ -4971,6 +5316,12 @@
         "3-Phosphoglycerate",
         "3-Phosphoglyceric acid",
         "PGA"
+      ],
+      "ions": [
+        {
+          "id": "mol/3-phosphoglyceric_acid-3",
+          "name": "3-Phospho-D-glycerate(3-)"
+        }
       ]
     },
     {
@@ -7888,13 +8239,21 @@
         "ADP",
         "Adenosine 5'-diphosphate"
       ],
-      "jpg": "molecules/images/mol/ADP.jpg"
+      "jpg": "molecules/images/mol/ADP.jpg",
+      "ions": [
+        {
+          "id": "mol/ADP-3",
+          "name": "ADP(3-)"
+        }
+      ]
     },
     {
       "id": "mol/A",
       "name": "Adenosine monophosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "O=P([O-])(O)OC[C@H]3O[C@@H](n2cnc1c(ncnc12)N)[C@H](O)[C@@H]3O",
       "formula": "C10H13N5O7P-",
@@ -8067,7 +8426,11 @@
       ],
       "phyp": "white crystalline solid; decomposes ~195-200 \u00b0C; slightly soluble in cold water (~10 g/L, 20 \u00b0C), readily in boiling water",
       "chmp": "adenosine 5'-monophosphate; phosphomonoester monoanion, charge -1 on one non-bridging oxygen, pKa ~1 and 6.2, adenine N1 pKa 3.8; hydrolyzed to adenosine by 5'-nucleotidase; deaminated to IMP",
-      "jpg": "molecules/images/mol/A.jpg"
+      "jpg": "molecules/images/mol/A.jpg",
+      "parent": {
+        "id": "mol/AMP-neutral",
+        "name": "Adenosine monophosphate (neutral)"
+      }
     },
     {
       "id": "mol/AMP-neutral",
@@ -8217,7 +8580,17 @@
         "AMP",
         "Adenosine 5'-monophosphate"
       ],
-      "jpg": "molecules/images/mol/AMP-neutral.jpg"
+      "jpg": "molecules/images/mol/AMP-neutral.jpg",
+      "ions": [
+        {
+          "id": "mol/A",
+          "name": "Adenosine monophosphate"
+        },
+        {
+          "id": "mol/AMP-2",
+          "name": "AMP(2-)"
+        }
+      ]
     },
     {
       "id": "mol/ATP",
@@ -8415,7 +8788,13 @@
       ],
       "phyp": "white powder (usually as the disodium salt); very soluble in water; hydrolyses slowly in water, fast in acid",
       "chmp": "adenosine 5'-triphosphate; four acidic P-OH (pKa ~1, ~1.5, ~4 and 6.5); the two phosphoanhydride bonds release ~30.5 kJ/mol (ATP -> ADP) under standard biochemical conditions; binds Mg2+",
-      "jpg": "molecules/images/mol/ATP.jpg"
+      "jpg": "molecules/images/mol/ATP.jpg",
+      "ions": [
+        {
+          "id": "mol/ATP-4",
+          "name": "ATP(4-)"
+        }
+      ]
     },
     {
       "id": "mol/adipic-acid",
@@ -8487,6 +8866,204 @@
       "phyp": "white crystalline solid; mp 152 \u00b0C; slightly soluble in cold water",
       "chmp": "1,6-dicarboxylic acid; a nylon-6,6 monomer; made by oxidation of cyclohexanone",
       "jpg": "molecules/images/mol/adipic-acid.jpg"
+    },
+    {
+      "id": "mol/ADP-3",
+      "name": "ADP(3-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O",
+      "formula": "C10H12N5O10P2-3",
+      "molecular_weight": 424.18,
+      "heavy_atoms": 27,
+      "atom_count": 39,
+      "ring_count": 3,
+      "ring_sizes": [
+        5,
+        5,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 5,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 7.5%, max angle diff 10.2%; first issue: angle H61-N6-H62  110.0  122.4  -10.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond PA-O2A  1.586  1.492  +6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O3A-PB  1.586  1.715  -7.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond PB-O3B  1.586  1.506  +5.3%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle H61-N6-H62  110.0  122.4  -10.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N1-C2-N3  121.3  129.1  -6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-N3-C4  121.1  112.2  +8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5'-PA-O1A  113.2  104.0  +8.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1A-PA-O2A  113.2  119.6  -5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1A-PA-O3A  113.2  106.4  +6.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2A-PA-O3A  105.4  112.9  -6.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3A-PB-O1B  113.2  107.4  +5.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2B-PB-O3B  105.4  113.8  -7.4%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/ADP-3.sdf",
+      "structure_atoms": 39,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6",
+        "C6",
+        "N1",
+        "C2",
+        "N3",
+        "C4",
+        "C5",
+        "N7",
+        "C8",
+        "N9",
+        "C1'",
+        "H1'",
+        "O4'",
+        "C4'",
+        "H4'",
+        "C5'",
+        "O5'",
+        "PA",
+        "O1A",
+        "O2A",
+        "O3A",
+        "PB",
+        "O1B",
+        "O2B",
+        "O3B",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C2'",
+        "H2'",
+        "O2'",
+        "H61",
+        "H62",
+        "H2",
+        "H8",
+        "H5''",
+        "H5'",
+        "HO3'",
+        "HO2'"
+      ],
+      "special_types": [
+        {
+          "label": "C6",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C5",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "N7",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C8",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N9",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "PA",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1A",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PB",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1B",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/ADP-3.mp4",
+      "aka": [
+        "ADP3-",
+        "ADP(3-)",
+        "adenosine 5'-diphosphate trianion"
+      ],
+      "chmp": "all three diphosphate OH groups deprotonated; ChEBI:456216 ADP(3-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/ADP-3.jpg",
+      "parent": {
+        "id": "mol/ADP",
+        "name": "Adenosine diphosphate"
+      }
     },
     {
       "id": "mol/allene",
@@ -9719,6 +10296,170 @@
       "jpg": "molecules/images/mol/ammonia.jpg"
     },
     {
+      "id": "mol/AMP-2",
+      "name": "AMP(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])[O-])[C@@H](O)[C@H]1O",
+      "formula": "C10H12N5O7P-2",
+      "molecular_weight": 345.21,
+      "heavy_atoms": 23,
+      "atom_count": 35,
+      "ring_count": 3,
+      "ring_sizes": [
+        5,
+        5,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 4,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 7.8%, max angle diff 10.5%; first issue: angle H61-N6-H62  110.0  122.2  -10.0%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O5'-P  1.586  1.720  -7.8%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle H61-N6-H62  110.0  122.2  -10.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N1-C2-N3  121.3  129.1  -6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-N3-C4  121.1  112.2  +7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4'-C1'-C2'  112.4  105.6  +6.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle O5'-P-OP1  113.2  102.5  +10.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle OP2-P-OP3  105.4  113.6  -7.2%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/AMP-2.sdf",
+      "structure_atoms": 35,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6",
+        "C6",
+        "N1",
+        "C2",
+        "N3",
+        "C4",
+        "C5",
+        "N7",
+        "C8",
+        "N9",
+        "C1'",
+        "H1'",
+        "O4'",
+        "C4'",
+        "H4'",
+        "C5'",
+        "O5'",
+        "P",
+        "OP1",
+        "OP2",
+        "OP3",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C2'",
+        "H2'",
+        "O2'",
+        "H61",
+        "H62",
+        "H2",
+        "H8",
+        "H5''",
+        "H5'",
+        "HO3'",
+        "HO2'"
+      ],
+      "special_types": [
+        {
+          "label": "C6",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C5",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "N7",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C8",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N9",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "P",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "OP1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/AMP-2.mp4",
+      "aka": [
+        "AMP2-",
+        "AMP(2-)",
+        "adenosine 5'-monophosphate dianion"
+      ],
+      "chmp": "phosphate group fully deprotonated; ChEBI:456215 adenosine 5'-monophosphate(2-)",
+      "jpg": "molecules/images/mol/AMP-2.jpg",
+      "parent": {
+        "id": "mol/AMP-neutral",
+        "name": "Adenosine monophosphate (neutral)"
+      }
+    },
+    {
       "id": "mol/an-inositol",
       "name": "An inositol",
       "category": "CHOPNS",
@@ -10422,6 +11163,230 @@
       "phyp": "mp 135 \u00b0C (rapid heating; PubChem CID 2244 experimental melting point). Free acid.",
       "chmp": "Aromatic ester of salicylic acid (acetate on the phenol, free carboxylic acid). No stereocenter. PubChem CID 2244.",
       "jpg": "molecules/images/mol/aspirin.jpg"
+    },
+    {
+      "id": "mol/ATP-4",
+      "name": "ATP(4-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O",
+      "formula": "C10H12N5O13P3-4",
+      "molecular_weight": 503.15,
+      "heavy_atoms": 31,
+      "atom_count": 43,
+      "ring_count": 3,
+      "ring_sizes": [
+        5,
+        5,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 6,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 9.4%, max angle diff 11.9%; first issue: angle H61-N6-H62  110.0  122.6  -10.3%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond PA-O2A  1.586  1.485  +6.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond PB-O2B  1.586  1.493  +6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O3B-PG  1.586  1.751  -9.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond PG-O3G  1.586  1.510  +5.1%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle H61-N6-H62  110.0  122.6  -10.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle N1-C2-N3  121.3  129.2  -6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-N3-C4  121.1  112.1  +8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4'-C1'-C2'  112.4  106.8  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1A-PA-O2A  113.2  119.5  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3A-PB-O1B  113.2  107.4  +5.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle O3A-PB-O3B  105.4  94.2  +11.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2B-PB-O3B  105.4  112.5  -6.2%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle PB-O3B-PG  126.2  114.6  +10.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3B-PG-O1G  113.2  103.2  +9.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2G-PG-O3G  105.4  114.9  -8.2%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/ATP-4.sdf",
+      "structure_atoms": 43,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6",
+        "C6",
+        "N1",
+        "C2",
+        "N3",
+        "C4",
+        "C5",
+        "N7",
+        "C8",
+        "N9",
+        "C1'",
+        "H1'",
+        "O4'",
+        "C4'",
+        "H4'",
+        "C5'",
+        "O5'",
+        "PA",
+        "O1A",
+        "O2A",
+        "O3A",
+        "PB",
+        "O1B",
+        "O2B",
+        "O3B",
+        "PG",
+        "O1G",
+        "O2G",
+        "O3G",
+        "C3'",
+        "H3'",
+        "O3'",
+        "C2'",
+        "H2'",
+        "O2'",
+        "H61",
+        "H62",
+        "H2",
+        "H8",
+        "H5''",
+        "H5'",
+        "HO3'",
+        "HO2'"
+      ],
+      "special_types": [
+        {
+          "label": "C6",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C5",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "N7",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C8",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N9",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "PA",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1A",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PB",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1B",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PG",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1G",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/ATP-4.mp4",
+      "aka": [
+        "ATP4-",
+        "ATP(4-)",
+        "adenosine 5'-triphosphate tetraanion"
+      ],
+      "chmp": "all four triphosphate OH groups deprotonated; ChEBI:30616 ATP(4-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/ATP-4.jpg",
+      "parent": {
+        "id": "mol/ATP",
+        "name": "Adenosine triphosphate"
+      }
     },
     {
       "id": "mol/atropine",
@@ -13971,7 +14936,9 @@
       "id": "mol/bicarbonate",
       "name": "Bicarbonate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "OC(=O)[O-]",
       "formula": "CHO3-",
@@ -16739,7 +17706,8 @@
       "name": "Choline",
       "category": "CHOPNS",
       "tags": [
-        "Lipid"
+        "Lipid",
+        "Ion"
       ],
       "directory": "mol",
       "smiles": "C[N+](C)(C)CCO",
@@ -20130,7 +21098,9 @@
       "id": "mol/C",
       "name": "Cytidine monophosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "c1cn(c(=O)nc1N)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)([O-])O)O)O",
       "formula": "C9H13N3O8P-",
@@ -20688,7 +21658,109 @@
         "E4P",
         "Erythrose-4-phosphate",
         "D-Erythrose 4-phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/erythrose_4-phosphate-2",
+          "name": "D-Erythrose 4-phosphate(2-)"
+        }
       ]
+    },
+    {
+      "id": "mol/erythrose_4-phosphate-2",
+      "name": "D-Erythrose 4-phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C4H7O7P-2",
+      "molecular_weight": 198.07,
+      "heavy_atoms": 12,
+      "atom_count": 19,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 9.2%; first issue: bond O4-P1  1.586  1.713  -7.4%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O4-P1  1.586  1.713  -7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O6  1.586  1.507  +5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  113.2  104.6  +8.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O6-P1-O7  105.4  116.1  -9.2%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/erythrose_4-phosphate-2.sdf",
+      "structure_atoms": 19,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "H2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "O4",
+        "P1",
+        "O5",
+        "O6",
+        "O7",
+        "H1",
+        "H3",
+        "H5",
+        "H6",
+        "H7"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O5",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/erythrose_4-phosphate-2.mp4",
+      "aka": [
+        "E4P(2-)",
+        "erythrose 4-phosphate dianion"
+      ],
+      "chmp": "phosphate group fully deprotonated; ChEBI:16897 D-erythrose 4-phosphate(2-)",
+      "jpg": "molecules/images/mol/erythrose_4-phosphate-2.jpg",
+      "parent": {
+        "id": "mol/erythrose_4-phosphate",
+        "name": "D-Erythrose 4-phosphate"
+      }
     },
     {
       "id": "mol/fructose_1_6-bisphosphate",
@@ -20792,7 +21864,155 @@
         "FBP",
         "Fructose-1,6-bisphosphate",
         "D-Fructose 1,6-bisphosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/fructose_1_6-bisphosphate-4",
+          "name": "D-Fructose 1,6-bisphosphate(4-)"
+        }
       ]
+    },
+    {
+      "id": "mol/fructose_1_6-bisphosphate-4",
+      "name": "D-Fructose 1,6-bisphosphate(4-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(COP(=O)([O-])[O-])[C@@H](O)[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C6H10O12P2-4",
+      "molecular_weight": 336.08,
+      "heavy_atoms": 20,
+      "atom_count": 30,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 3,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.2%, max angle diff 8.2%; first issue: bond O2-P1  1.586  1.701  -6.7%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O2-P1  1.586  1.701  -6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O4  1.586  1.509  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O8-H8  0.963  1.014  -5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O9-P2  1.586  1.708  -7.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P2-O12  1.586  1.509  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1-C2-O2  109.5  115.5  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-P1-O3  113.2  106.1  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  105.4  113.5  -7.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O9-P2-O10  113.2  105.0  +7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O11-P2-O12  105.4  114.8  -8.2%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/fructose_1_6-bisphosphate-4.sdf",
+      "structure_atoms": 30,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "P1",
+        "O3",
+        "O4",
+        "O5",
+        "C3",
+        "H3",
+        "O6",
+        "C4",
+        "H5",
+        "O7",
+        "C5",
+        "H7",
+        "O8",
+        "C6",
+        "O9",
+        "P2",
+        "O10",
+        "O11",
+        "O12",
+        "H1",
+        "H2",
+        "H4",
+        "H6",
+        "H8",
+        "H9",
+        "H10"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O3",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "P2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O10",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/fructose_1_6-bisphosphate-4.mp4",
+      "aka": [
+        "F1,6BP(4-)",
+        "FBP(4-)",
+        "fructose 1,6-bisphosphate tetraanion"
+      ],
+      "chmp": "both phosphate groups fully deprotonated (phosphate monoester pKa2 ~6.1); ChEBI lists D-fructofuranose 1,6-bisphosphate(4-)",
+      "jpg": "molecules/images/mol/fructose_1_6-bisphosphate-4.jpg",
+      "parent": {
+        "id": "mol/fructose_1_6-bisphosphate",
+        "name": "D-Fructose 1,6-bisphosphate"
+      }
     },
     {
       "id": "mol/fructose_6-phosphate",
@@ -20875,7 +22095,118 @@
         "F6P",
         "Fructose-6-phosphate",
         "D-Fructose 6-phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/fructose_6-phosphate-2",
+          "name": "D-Fructose 6-phosphate(2-)"
+        }
       ]
+    },
+    {
+      "id": "mol/fructose_6-phosphate-2",
+      "name": "D-Fructose 6-phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(CO)[C@@H](O)[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C6H11O9P-2",
+      "molecular_weight": 258.12,
+      "heavy_atoms": 16,
+      "atom_count": 27,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 3,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 6.3%, max angle diff 10.2%; first issue: angle O6-P1-O7  113.2  102.8  +10.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O6-P1  1.586  1.693  -6.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O6-C6-H10  109.5  104.2  +5.1%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle O6-P1-O7  113.2  102.8  +10.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O8-P1-O9  105.4  113.5  -7.1%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/fructose_6-phosphate-2.sdf",
+      "structure_atoms": 27,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "H8",
+        "O5",
+        "C6",
+        "O6",
+        "P1",
+        "O7",
+        "O8",
+        "O9",
+        "H1",
+        "H2",
+        "H3",
+        "H5",
+        "H7",
+        "H9",
+        "H10",
+        "H11"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O7",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/fructose_6-phosphate-2.mp4",
+      "aka": [
+        "F6P(2-)",
+        "fructose 6-phosphate dianion",
+        "D-fructose 6-phosphate(2-)"
+      ],
+      "chmp": "phosphate group fully deprotonated (phosphate monoester pKa2 ~6.1); ChEBI:57579 D-fructose 6-phosphate(2-)",
+      "jpg": "molecules/images/mol/fructose_6-phosphate-2.jpg",
+      "parent": {
+        "id": "mol/fructose_6-phosphate",
+        "name": "D-Fructose 6-phosphate"
+      }
     },
     {
       "id": "mol/fru-d-open",
@@ -21111,7 +22442,118 @@
       ],
       "phyp": "white solid (as salts); very soluble in water",
       "chmp": "aldose phosphate; open-chain aldehydo form, as the other sugar phosphates in mol/; phosphate ester pKa ~1 and ~6",
-      "jpg": "molecules/images/mol/glucose_6-phosphate.jpg"
+      "jpg": "molecules/images/mol/glucose_6-phosphate.jpg",
+      "ions": [
+        {
+          "id": "mol/glucose_6-phosphate-2",
+          "name": "D-Glucose 6-phosphate(2-)"
+        }
+      ]
+    },
+    {
+      "id": "mol/glucose_6-phosphate-2",
+      "name": "D-Glucose 6-phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C6H11O9P-2",
+      "molecular_weight": 258.12,
+      "heavy_atoms": 16,
+      "atom_count": 27,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 4,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 7.6%; first issue: bond O6-P1  1.586  1.713  -7.4%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O6-P1  1.586  1.713  -7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O8  1.586  1.509  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O6-P1-O7  113.2  105.2  +7.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O8-P1-O9  105.4  114.1  -7.6%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/glucose_6-phosphate-2.sdf",
+      "structure_atoms": 27,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "H2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "H8",
+        "O5",
+        "C6",
+        "O6",
+        "P1",
+        "O7",
+        "O8",
+        "O9",
+        "H1",
+        "H3",
+        "H5",
+        "H7",
+        "H9",
+        "H10",
+        "H11"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O7",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/glucose_6-phosphate-2.mp4",
+      "aka": [
+        "G6P(2-)",
+        "glucose 6-phosphate dianion",
+        "aldehydo-D-glucose 6-phosphate(2-)"
+      ],
+      "chmp": "phosphate group fully deprotonated (phosphate monoester pKa2 ~6.1); ChEBI:57584 aldehydo-D-glucose 6-phosphate(2-)",
+      "jpg": "molecules/images/mol/glucose_6-phosphate-2.jpg",
+      "parent": {
+        "id": "mol/glucose_6-phosphate",
+        "name": "D-Glucose 6-phosphate"
+      }
     },
     {
       "id": "mol/glc-d-open",
@@ -21320,7 +22762,118 @@
         "GAP",
         "Glyceraldehyde-3-phosphate",
         "D-Glyceraldehyde 3-phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/glyceraldehyde_3-phosphate-2",
+          "name": "D-Glyceraldehyde 3-phosphate(2-)"
+        }
       ]
+    },
+    {
+      "id": "mol/glyceraldehyde_3-phosphate-2",
+      "name": "D-Glyceraldehyde 3-phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C3H5O6P-2",
+      "molecular_weight": 168.04,
+      "heavy_atoms": 10,
+      "atom_count": 15,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 5.9%, max angle diff 10.9%; first issue: angle C2-C1-H1  118.2  106.5  +10.9%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O1-C1  1.211  1.286  -5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O5  1.586  1.509  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1-C1-C2  120.9  114.7  +5.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1-C1-H1  120.9  114.7  +5.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle C2-C1-H1  118.2  106.5  +10.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3-P1-O4  113.2  107.6  +5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5-P1-O6  105.4  111.4  -5.4%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/glyceraldehyde_3-phosphate-2.sdf",
+      "structure_atoms": 15,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "H2",
+        "O2",
+        "C3",
+        "O3",
+        "P1",
+        "O4",
+        "O5",
+        "O6",
+        "H1",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O4",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/glyceraldehyde_3-phosphate-2.mp4",
+      "aka": [
+        "G3P(2-)",
+        "GAP(2-)",
+        "glyceraldehyde 3-phosphate dianion"
+      ],
+      "chmp": "phosphate group fully deprotonated; ChEBI:59776 D-glyceraldehyde 3-phosphate(2-)",
+      "jpg": "molecules/images/mol/glyceraldehyde_3-phosphate-2.jpg",
+      "parent": {
+        "id": "mol/glyceraldehyde_3-phosphate",
+        "name": "D-Glyceraldehyde 3-phosphate"
+      }
     },
     {
       "id": "mol/man-d-open",
@@ -21601,7 +23154,113 @@
         "R5P",
         "Ribose-5-phosphate",
         "D-Ribose 5-phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/ribose_5-phosphate-2",
+          "name": "D-Ribose 5-phosphate(2-)"
+        }
       ]
+    },
+    {
+      "id": "mol/ribose_5-phosphate-2",
+      "name": "D-Ribose 5-phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C[C@H](O)[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C5H9O8P-2",
+      "molecular_weight": 228.09,
+      "heavy_atoms": 14,
+      "atom_count": 23,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 3,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 7.4%, max angle diff 10.6%; first issue: angle O5-P1-O6  113.2  102.4  +10.6%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O5-P1  1.586  1.713  -7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1-C2-H2  109.5  103.1  +6.1%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle O5-P1-O6  113.2  102.4  +10.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O7-P1-O8  105.4  112.8  -6.5%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/ribose_5-phosphate-2.sdf",
+      "structure_atoms": 23,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "H2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "O5",
+        "P1",
+        "O6",
+        "O7",
+        "O8",
+        "H1",
+        "H3",
+        "H5",
+        "H7",
+        "H8",
+        "H9"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O6",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/ribose_5-phosphate-2.mp4",
+      "aka": [
+        "R5P(2-)",
+        "ribose 5-phosphate dianion"
+      ],
+      "chmp": "phosphate group fully deprotonated; ChEBI:58273 aldehydo-D-ribose 5-phosphate(2-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/ribose_5-phosphate-2.jpg",
+      "parent": {
+        "id": "mol/ribose_5-phosphate",
+        "name": "D-Ribose 5-phosphate"
+      }
     },
     {
       "id": "mol/rib-d-open",
@@ -21777,7 +23436,142 @@
         "RuBP",
         "D-Ribulose-1,5-bisphosphate",
         "Ribulose bisphosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/ribulose_1_5_bisphosphate-4",
+          "name": "D-Ribulose 1,5-bisphosphate(4-)"
+        }
       ]
+    },
+    {
+      "id": "mol/ribulose_1_5_bisphosphate-4",
+      "name": "D-Ribulose 1,5-bisphosphate(4-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(COP(=O)([O-])[O-])[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C5H8O11P2-4",
+      "molecular_weight": 306.06,
+      "heavy_atoms": 18,
+      "atom_count": 26,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.9%, max angle diff 8.6%; first issue: bond O2-P1  1.586  1.722  -7.9%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O2-P1  1.586  1.722  -7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O8-P2  1.586  1.698  -6.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P2-O10  1.586  1.508  +5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-O2-P1  118.6  109.2  +8.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-P1-O3  113.2  106.2  +6.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  105.4  114.3  -7.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O8-P2-O9  113.2  105.0  +7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O10-P2-O11  105.4  114.0  -7.5%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/ribulose_1_5_bisphosphate-4.sdf",
+      "structure_atoms": 26,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "P1",
+        "O3",
+        "O4",
+        "O5",
+        "C3",
+        "H3",
+        "O6",
+        "C4",
+        "H5",
+        "O7",
+        "C5",
+        "O8",
+        "P2",
+        "O9",
+        "O10",
+        "O11",
+        "H1",
+        "H2",
+        "H4",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O3",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "P2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O9",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/ribulose_1_5_bisphosphate-4.mp4",
+      "aka": [
+        "RuBP(4-)",
+        "ribulose 1,5-bisphosphate tetraanion"
+      ],
+      "chmp": "both phosphate groups fully deprotonated; ChEBI:57870 D-ribulose 1,5-bisphosphate(4-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/ribulose_1_5_bisphosphate-4.jpg",
+      "parent": {
+        "id": "mol/ribulose_1_5_bisphosphate",
+        "name": "D-Ribulose 1,5-bisphosphate"
+      }
     },
     {
       "id": "mol/ribulose_5-phosphate",
@@ -21856,7 +23650,109 @@
         "Ru5P",
         "Ribulose-5-phosphate",
         "D-Ribulose 5-phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/ribulose_5-phosphate-2",
+          "name": "D-Ribulose 5-phosphate(2-)"
+        }
       ]
+    },
+    {
+      "id": "mol/ribulose_5-phosphate-2",
+      "name": "D-Ribulose 5-phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(CO)[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C5H9O8P-2",
+      "molecular_weight": 228.09,
+      "heavy_atoms": 14,
+      "atom_count": 23,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.0%, max angle diff 7.7%; first issue: bond O5-P1  1.586  1.706  -7.0%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O5-P1  1.586  1.706  -7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5-P1-O6  113.2  105.1  +7.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O7-P1-O8  105.4  114.0  -7.5%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/ribulose_5-phosphate-2.sdf",
+      "structure_atoms": 23,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "O5",
+        "P1",
+        "O6",
+        "O7",
+        "O8",
+        "H1",
+        "H2",
+        "H3",
+        "H5",
+        "H7",
+        "H8",
+        "H9"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O6",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/ribulose_5-phosphate-2.mp4",
+      "aka": [
+        "Ru5P(2-)",
+        "ribulose 5-phosphate dianion"
+      ],
+      "chmp": "phosphate group fully deprotonated; ChEBI:58121 D-ribulose 5-phosphate(2-)",
+      "jpg": "molecules/images/mol/ribulose_5-phosphate-2.jpg",
+      "parent": {
+        "id": "mol/ribulose_5-phosphate",
+        "name": "D-Ribulose 5-phosphate"
+      }
     },
     {
       "id": "mol/sedoheptulose_1_7-bisphosphate",
@@ -21968,7 +23864,151 @@
         "SBP",
         "Sedoheptulose-1,7-bisphosphate",
         "D-Sedoheptulose 1,7-bisphosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/sedoheptulose_1_7-bisphosphate-4",
+          "name": "D-Sedoheptulose 1,7-bisphosphate(4-)"
+        }
       ]
+    },
+    {
+      "id": "mol/sedoheptulose_1_7-bisphosphate-4",
+      "name": "D-Sedoheptulose 1,7-bisphosphate(4-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(COP(=O)([O-])[O-])[C@@H](O)[C@H](O)[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C7H12O13P2-4",
+      "molecular_weight": 366.11,
+      "heavy_atoms": 22,
+      "atom_count": 34,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 4,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.2%, max angle diff 7.5%; first issue: bond O2-P1  1.586  1.708  -7.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O2-P1  1.586  1.708  -7.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O5  1.586  1.508  +5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O10-P2  1.586  1.709  -7.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P2-O13  1.586  1.508  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-P1-O3  113.2  105.4  +7.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P1-O5  105.4  113.0  -6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O10-P2-O11  113.2  105.6  +7.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O12-P2-O13  105.4  113.3  -6.9%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/sedoheptulose_1_7-bisphosphate-4.sdf",
+      "structure_atoms": 34,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "P1",
+        "O3",
+        "O4",
+        "O5",
+        "C3",
+        "H3",
+        "O6",
+        "C4",
+        "H5",
+        "O7",
+        "C5",
+        "H7",
+        "O8",
+        "C6",
+        "H9",
+        "O9",
+        "C7",
+        "O10",
+        "P2",
+        "O11",
+        "O12",
+        "O13",
+        "H1",
+        "H2",
+        "H4",
+        "H6",
+        "H8",
+        "H10",
+        "H11",
+        "H12"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O3",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "P2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O11",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/sedoheptulose_1_7-bisphosphate-4.mp4",
+      "aka": [
+        "S1,7BP(4-)",
+        "SBP(4-)",
+        "sedoheptulose 1,7-bisphosphate tetraanion"
+      ],
+      "chmp": "both phosphate groups fully deprotonated; ChEBI:58335 sedoheptulose 1,7-bisphosphate(4-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/sedoheptulose_1_7-bisphosphate-4.jpg",
+      "parent": {
+        "id": "mol/sedoheptulose_1_7-bisphosphate",
+        "name": "D-Sedoheptulose 1,7-bisphosphate"
+      }
     },
     {
       "id": "mol/sedoheptulose_7-phosphate",
@@ -22055,7 +24095,121 @@
         "S7P",
         "Sedoheptulose-7-phosphate",
         "D-Sedoheptulose 7-phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/sedoheptulose_7-phosphate-2",
+          "name": "D-Sedoheptulose 7-phosphate(2-)"
+        }
       ]
+    },
+    {
+      "id": "mol/sedoheptulose_7-phosphate-2",
+      "name": "D-Sedoheptulose 7-phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(CO)[C@@H](O)[C@H](O)[C@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C7H13O10P-2",
+      "molecular_weight": 288.15,
+      "heavy_atoms": 18,
+      "atom_count": 31,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 4,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 6.9%, max angle diff 10.2%; first issue: angle O7-P1-O8  113.2  102.7  +10.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O7-P1  1.586  1.704  -6.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5-C5-C6  109.5  115.3  -5.0%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle O7-P1-O8  113.2  102.7  +10.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O9-P1-O10  105.4  112.0  -5.9%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/sedoheptulose_7-phosphate-2.sdf",
+      "structure_atoms": 31,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "H8",
+        "O5",
+        "C6",
+        "H10",
+        "O6",
+        "C7",
+        "O7",
+        "P1",
+        "O8",
+        "O9",
+        "O10",
+        "H1",
+        "H2",
+        "H3",
+        "H5",
+        "H7",
+        "H9",
+        "H11",
+        "H12",
+        "H13"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O8",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/sedoheptulose_7-phosphate-2.mp4",
+      "aka": [
+        "S7P(2-)",
+        "sedoheptulose 7-phosphate dianion"
+      ],
+      "chmp": "phosphate group fully deprotonated; ChEBI:57483 sedoheptulose 7-phosphate(2-)",
+      "jpg": "molecules/images/mol/sedoheptulose_7-phosphate-2.jpg",
+      "parent": {
+        "id": "mol/sedoheptulose_7-phosphate",
+        "name": "D-Sedoheptulose 7-phosphate"
+      }
     },
     {
       "id": "mol/xyl-d-open",
@@ -22198,7 +24352,121 @@
         "Xu5P",
         "Xylulose-5-phosphate",
         "D-Xylulose 5-phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/xylulose_5-phosphate-2",
+          "name": "D-Xylulose 5-phosphate(2-)"
+        }
       ]
+    },
+    {
+      "id": "mol/xylulose_5-phosphate-2",
+      "name": "D-Xylulose 5-phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(CO)[C@@H](O)[C@H](O)COP(=O)([O-])[O-]",
+      "formula": "C5H9O8P-2",
+      "molecular_weight": 228.09,
+      "heavy_atoms": 14,
+      "atom_count": 23,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 2,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 8.0%; first issue: bond O5-P1  1.586  1.712  -7.4%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O5-P1  1.586  1.712  -7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O7  1.586  1.508  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1-C2-O2  109.5  119.0  -8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1-C3-O3  109.5  118.4  -7.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5-P1-O6  113.2  105.4  +7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O7-P1-O8  105.4  113.9  -7.4%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/xylulose_5-phosphate-2.sdf",
+      "structure_atoms": 23,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "H4",
+        "O3",
+        "C4",
+        "H6",
+        "O4",
+        "C5",
+        "O5",
+        "P1",
+        "O6",
+        "O7",
+        "O8",
+        "H1",
+        "H2",
+        "H3",
+        "H5",
+        "H7",
+        "H8",
+        "H9"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O6",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/xylulose_5-phosphate-2.mp4",
+      "aka": [
+        "Xu5P(2-)",
+        "xylulose 5-phosphate dianion"
+      ],
+      "chmp": "phosphate group fully deprotonated; ChEBI:57737 D-xylulose 5-phosphate(2-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/xylulose_5-phosphate-2.jpg",
+      "parent": {
+        "id": "mol/xylulose_5-phosphate",
+        "name": "D-Xylulose 5-phosphate"
+      }
     },
     {
       "id": "mol/dabco",
@@ -22524,7 +24792,9 @@
       "id": "mol/dA",
       "name": "Deoxyadenosine monophosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "c1nc(c2c(n1)n(cn2)[C@H]3C[C@@H]([C@H](O3)COP(=O)([O-])O)O)N",
       "formula": "C10H13N5O6P-",
@@ -22804,7 +25074,9 @@
       "id": "mol/dC",
       "name": "Deoxycytidine monophosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "c1cn(c(=O)nc1N)[C@H]2C[C@@H]([C@H](O2)COP(=O)([O-])O)O",
       "formula": "C9H13N3O7P-",
@@ -23086,7 +25358,9 @@
       "id": "mol/dG",
       "name": "Deoxyguanosine monophosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "Nc1nc2n(cnc2c(=O)[nH]1)[C@H]1C[C@H](O)[C@@H](COP([O-])(O)=O)O1",
       "formula": "C10H13N5O7P-",
@@ -23253,7 +25527,9 @@
       "id": "mol/dT",
       "name": "Deoxythymidine monophosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "Cc1cn(c(=O)[nH]c1=O)[C@H]2C[C@@H]([C@H](O2)COP(=O)([O-])O)O",
       "formula": "C10H14N2O8P-",
@@ -24477,7 +26753,9 @@
       "id": "mol/dihydrogen_phosphate",
       "name": "Dihydrogen phosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "OP(=O)(O)[O-]",
       "formula": "H2O4P-",
@@ -24528,7 +26806,11 @@
       "aka": [
         "H2PO4-",
         "Dihydrogenphosphate"
-      ]
+      ],
+      "parent": {
+        "id": "mol/phosphoric_acid",
+        "name": "Phosphoric acid"
+      }
     },
     {
       "id": "mol/dha",
@@ -24666,7 +26948,114 @@
         "DHAP",
         "Glycerone phosphate",
         "Dihydroxyacetone phosphate"
+      ],
+      "ions": [
+        {
+          "id": "mol/dihydroxyacetone_phosphate-2",
+          "name": "Dihydroxyacetone phosphate(2-)"
+        }
       ]
+    },
+    {
+      "id": "mol/dihydroxyacetone_phosphate-2",
+      "name": "Dihydroxyacetone phosphate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C(CO)COP(=O)([O-])[O-]",
+      "formula": "C3H5O6P-2",
+      "molecular_weight": 168.04,
+      "heavy_atoms": 10,
+      "atom_count": 15,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 6.0%, max angle diff 9.2%; first issue: bond O1-C1  1.211  1.286  -5.8%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond O1-C1  1.211  1.286  -5.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O6  1.586  1.496  +6.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C1-C3  118.2  108.2  +9.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C3-O3-P1  118.6  108.8  +9.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3-P1-O5  105.4  97.6  +8.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5-P1-O6  105.4  112.2  -6.0%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/dihydroxyacetone_phosphate-2.sdf",
+      "structure_atoms": 15,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "C2",
+        "O2",
+        "C3",
+        "O3",
+        "P1",
+        "O4",
+        "O5",
+        "O6",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O4",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/dihydroxyacetone_phosphate-2.mp4",
+      "aka": [
+        "DHAP(2-)",
+        "glycerone phosphate(2-)",
+        "dihydroxyacetone phosphate dianion"
+      ],
+      "chmp": "phosphate group fully deprotonated; ChEBI:57642 glycerone phosphate(2-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/dihydroxyacetone_phosphate-2.jpg",
+      "parent": {
+        "id": "mol/dihydroxyacetone_phosphate",
+        "name": "Dihydroxyacetone phosphate"
+      }
     },
     {
       "id": "mol/dimethyl-carbonate",
@@ -32123,7 +34512,9 @@
       "id": "mol/guanidinium",
       "name": "Guanidinium",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "NC(=[NH2+])N",
       "formula": "CH6N3+",
@@ -32575,7 +34966,9 @@
       "id": "mol/G",
       "name": "Guanosine monophosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "Nc1nc2n(cnc2c(=O)[nH]1)[C@@H]1O[C@H](COP([O-])(O)=O)[C@@H](O)[C@H]1O",
       "formula": "C10H13N5O8P-",
@@ -33673,6 +36066,115 @@
       "jpg": "molecules/images/mol/hcn.jpg"
     },
     {
+      "id": "mol/pyrophosphoric_acid-3",
+      "name": "Hydrogen diphosphate(3-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=P([O-])([O-])OP(=O)([O-])O",
+      "formula": "HO7P2-3",
+      "molecular_weight": 174.95,
+      "heavy_atoms": 9,
+      "atom_count": 10,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 6.6%, max angle diff 8.3%; first issue: bond P1-O2  1.586  1.509  +5.1%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond P1-O2  1.586  1.509  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O3  1.586  1.509  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P1-O4  1.586  1.697  -6.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P2-O6  1.586  1.499  +5.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1-P1-O4  113.2  104.8  +8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-P1-O3  105.4  115.0  -8.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P2-O5  113.2  106.3  +6.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4-P2-O6  105.4  111.0  -5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle P2-O7-H1  108.9  103.2  +5.5%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/pyrophosphoric_acid-3.sdf",
+      "structure_atoms": 10,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "P1",
+        "O2",
+        "O3",
+        "O4",
+        "P2",
+        "O5",
+        "O6",
+        "O7",
+        "H1"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "P2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O5",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/pyrophosphoric_acid-3.mp4",
+      "aka": [
+        "PPi(3-)",
+        "pyrophosphate(3-)",
+        "diphosphate(3-)",
+        "HP2O7(3-)"
+      ],
+      "chmp": "three of the four OH groups deprotonated (pyrophosphoric acid pKa 6.6 and 9.4); ChEBI:33019 diphosphate(3-)",
+      "jpg": "molecules/images/mol/pyrophosphoric_acid-3.jpg",
+      "parent": {
+        "id": "mol/pyrophosphoric_acid",
+        "name": "Pyrophosphoric acid"
+      }
+    },
+    {
       "id": "mol/hf",
       "name": "Hydrogen fluoride",
       "category": "CHOPNS",
@@ -33786,6 +36288,77 @@
       "jpg": "molecules/images/mol/hydrogen_peroxide.jpg"
     },
     {
+      "id": "mol/phosphoric_acid-2",
+      "name": "Hydrogen phosphate",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=P([O-])([O-])O",
+      "formula": "HO4P-2",
+      "molecular_weight": 95.98,
+      "heavy_atoms": 5,
+      "atom_count": 6,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.4%, max angle diff 9.3%; first issue: bond P1-O4  1.586  1.712  -7.4%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond P1-O4  1.586  1.712  -7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1-P1-O4  113.2  103.6  +9.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-P1-O3  105.4  113.5  -7.1%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/phosphoric_acid-2.sdf",
+      "structure_atoms": 6,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "P1",
+        "O2",
+        "O3",
+        "O4",
+        "H1"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        }
+      ],
+      "video": "molecules/videos/mol/phosphoric_acid-2.mp4",
+      "aka": [
+        "HPO4(2-)",
+        "hydrogenphosphate",
+        "hydrogen phosphate",
+        "Pi(2-)"
+      ],
+      "chmp": "two of the three OH groups deprotonated (phosphoric acid pKa2 7.2, so HPO4(2-) and H2PO4- are both present near pH 7); ChEBI:43474 hydrogenphosphate",
+      "jpg": "molecules/images/mol/phosphoric_acid-2.jpg",
+      "parent": {
+        "id": "mol/phosphoric_acid",
+        "name": "Phosphoric acid"
+      }
+    },
+    {
       "id": "mol/h2s",
       "name": "hydrogen sulfide",
       "category": "CHOPNS",
@@ -33825,7 +36398,9 @@
       "id": "mol/hydronium",
       "name": "Hydronium",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "[OH3+]",
       "formula": "H3O+",
@@ -35940,13 +38515,21 @@
       ],
       "phyp": "white crystalline solid; decomposes ~297 \u00b0C; soluble in water (164 g/L, 25 \u00b0C)",
       "chmp": "small chiral alpha-amino acid, nonpolar methyl side chain; pKa 2.34 (COOH), 9.69 (NH3+); neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-ala.jpg"
+      "jpg": "molecules/images/mol/aa-ala.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-ala-zw",
+          "name": "L-Alanine Zwitterion"
+        }
+      ]
     },
     {
       "id": "mol/aa-ala-zw",
       "name": "L-Alanine Zwitterion",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "C[C@@H](C(=O)[O-])[NH3+]",
       "formula": "C3H7NO2",
@@ -36015,7 +38598,11 @@
       ],
       "phyp": "zwitterion is the form in the crystal and in water near pI 6.0; ionic lattice gives high decomposition temperature (~297 \u00b0C)",
       "chmp": "H3N+-CH(CH3)-COO- inner salt; protonated on COO- below pH ~2.3, deprotonated NH3+ above pH ~9.7; pI 6.0",
-      "jpg": "molecules/images/mol/aa-ala-zw.jpg"
+      "jpg": "molecules/images/mol/aa-ala-zw.jpg",
+      "parent": {
+        "id": "mol/aa-ala",
+        "name": "L-Alanine"
+      }
     },
     {
       "id": "mol/ara-l-open",
@@ -36191,7 +38778,13 @@
       ],
       "phyp": "white crystalline solid; decomposes ~244 \u00b0C; soluble in water (182 g/L, 25 \u00b0C)",
       "chmp": "basic amino acid with guanidino side chain; pKa 2.2 (COOH), 9.0 (NH3+), 12.5-13.8 (guanidinium, protonated at physiological pH); neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-arg.jpg"
+      "jpg": "molecules/images/mol/aa-arg.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-arg+1",
+          "name": "L-Argininium (side-chain guanidinium cation)"
+        }
+      ]
     },
     {
       "id": "mol/arginine-l",
@@ -36309,7 +38902,9 @@
       "id": "mol/aa-arg+1",
       "name": "L-Argininium (side-chain guanidinium cation)",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "C(C[C@@H](C(=O)O)N)CNC(=[NH2+])N",
       "formula": "C6H15N4O2+",
@@ -36396,7 +38991,11 @@
       ],
       "phyp": "cation of arginine; exists in water as salts (e.g. L-arginine hydrochloride, soluble ~730 g/L)",
       "chmp": "side-chain guanidinium protonated (pKa 12.5-13.8), resonance-delocalized +1 charge; backbone kept neutral (NH2/COOH) as in aa-arg; form of Arg side chain at physiological pH; forms salt bridges and cation-pi interactions",
-      "jpg": "molecules/images/mol/aa-arg+1.jpg"
+      "jpg": "molecules/images/mol/aa-arg+1.jpg",
+      "parent": {
+        "id": "mol/aa-arg",
+        "name": "L-Arginine"
+      }
     },
     {
       "id": "mol/ascorbic_acid",
@@ -36580,13 +39179,21 @@
       ],
       "phyp": "white crystalline solid; mp 234-235 \u00b0C; moderately soluble in water (29 g/L, 25 \u00b0C)",
       "chmp": "polar amino acid with side-chain carboxamide; pKa 2.02 (COOH), 8.80 (NH3+); amide hydrolyzes to aspartate; deamidates slowly in proteins; neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-asn.jpg"
+      "jpg": "molecules/images/mol/aa-asn.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-asn-zw",
+          "name": "L-Asparagine Zwitterion"
+        }
+      ]
     },
     {
       "id": "mol/aa-asn-zw",
       "name": "L-Asparagine Zwitterion",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "O=C(N)C[C@H]([NH3+])C(=O)[O-]",
       "formula": "C4H8N2O3",
@@ -36674,13 +39281,19 @@
       ],
       "phyp": "zwitterion is the form in the crystal and in water near pI 5.4",
       "chmp": "H3N+/COO- inner salt with neutral side-chain amide; pI 5.4",
-      "jpg": "molecules/images/mol/aa-asn-zw.jpg"
+      "jpg": "molecules/images/mol/aa-asn-zw.jpg",
+      "parent": {
+        "id": "mol/aa-asn",
+        "name": "L-Asparagine"
+      }
     },
     {
       "id": "mol/aa-asp-1",
       "name": "L-Aspartate (side-chain carboxylate anion)",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "C([C@@H](C(=O)O)N)C(=O)[O-]",
       "formula": "C4H6NO4-",
@@ -36758,7 +39371,11 @@
       ],
       "phyp": "anion of aspartic acid; exists in water as salts (e.g. sodium/potassium/magnesium aspartate, soluble)",
       "chmp": "side-chain carboxylate deprotonated (pKa 3.9); backbone kept neutral (NH2/COOH) as in aa-asp; form of Asp side chain at physiological pH; metal (Ca2+, Mg2+) ligand and salt-bridge partner",
-      "jpg": "molecules/images/mol/aa-asp-1.jpg"
+      "jpg": "molecules/images/mol/aa-asp-1.jpg",
+      "parent": {
+        "id": "mol/aa-asp",
+        "name": "L-Aspartic acid"
+      }
     },
     {
       "id": "mol/aa-asp",
@@ -36829,13 +39446,25 @@
       ],
       "phyp": "white crystalline solid; mp ~270 \u00b0C; sparingly soluble in water (5.4 g/L, 25 \u00b0C)",
       "chmp": "acidic amino acid; pKa 1.9 (alpha-COOH), 3.9 (side-chain COOH), 9.9 (NH3+); anionic aspartate at physiological pH; neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-asp.jpg"
+      "jpg": "molecules/images/mol/aa-asp.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-asp-1",
+          "name": "L-Aspartate (side-chain carboxylate anion)"
+        },
+        {
+          "id": "mol/aa-asp-zw",
+          "name": "L-Aspartic acid Zwitterion"
+        }
+      ]
     },
     {
       "id": "mol/aa-asp-zw",
       "name": "L-Aspartic acid Zwitterion",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "C([C@@H](C(=O)[O-])[NH3+])C(=O)O",
       "formula": "C4H7NO4",
@@ -36925,7 +39554,11 @@
       ],
       "phyp": "zwitterion with neutral side-chain COOH: the dominant form in water between pH ~2 and ~4 (pI 2.8)",
       "chmp": "H3N+/alpha-COO- inner salt, side-chain COOH still protonated; loses side-chain proton (pKa 3.9) to give net -1 aspartate",
-      "jpg": "molecules/images/mol/aa-asp-zw.jpg"
+      "jpg": "molecules/images/mol/aa-asp-zw.jpg",
+      "parent": {
+        "id": "mol/aa-asp",
+        "name": "L-Aspartic acid"
+      }
     },
     {
       "id": "mol/aa-cys",
@@ -36989,13 +39622,25 @@
       ],
       "phyp": "white crystalline solid; decomposes ~220-240 \u00b0C; very soluble in water (277 g/L, 25 \u00b0C)",
       "chmp": "thiol amino acid; pKa 1.7 (COOH), 8.3 and 10.8 (thiol and NH3+, overlapping); oxidized to cystine disulfide; strong nucleophile, metal binder; neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-cys.jpg"
+      "jpg": "molecules/images/mol/aa-cys.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-cys-1",
+          "name": "L-Cysteine thiolate (side-chain anion)"
+        },
+        {
+          "id": "mol/aa-cys-zw",
+          "name": "L-Cysteine Zwitterion"
+        }
+      ]
     },
     {
       "id": "mol/aa-cys-1",
       "name": "L-Cysteine thiolate (side-chain anion)",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "C([C@@H](C(=O)O)N)[S-]",
       "formula": "C3H6NO2S-",
@@ -37061,13 +39706,19 @@
       ],
       "phyp": "anion of cysteine; exists only in basic solution (pH > ~8.5) or as metal thiolates",
       "chmp": "thiol deprotonated to thiolate S- (pKa ~8.3); backbone kept neutral (NH2/COOH) as in aa-cys; non-physiological for free Cys at pH 7 (minor), but stabilized in some enzyme active sites; strong nucleophile, readily oxidized to disulfide",
-      "jpg": "molecules/images/mol/aa-cys-1.jpg"
+      "jpg": "molecules/images/mol/aa-cys-1.jpg",
+      "parent": {
+        "id": "mol/aa-cys",
+        "name": "L-Cysteine"
+      }
     },
     {
       "id": "mol/aa-cys-zw",
       "name": "L-Cysteine Zwitterion",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "C([C@@H](C(=O)[O-])[NH3+])S",
       "formula": "C3H7NO2S",
@@ -37137,7 +39788,11 @@
       ],
       "phyp": "zwitterion is the form in the crystal and in water near pI 5.1",
       "chmp": "H3N+/COO- inner salt with neutral SH; thiolate forms above pH ~8.3; air-oxidized to cystine",
-      "jpg": "molecules/images/mol/aa-cys-zw.jpg"
+      "jpg": "molecules/images/mol/aa-cys-zw.jpg",
+      "parent": {
+        "id": "mol/aa-cys",
+        "name": "L-Cysteine"
+      }
     },
     {
       "id": "mol/glc-l-open",
@@ -37224,7 +39879,9 @@
       "id": "mol/aa-glu-1",
       "name": "L-Glutamate (side-chain carboxylate anion)",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "C(CC(=O)[O-])[C@@H](C(=O)O)N",
       "formula": "C5H8NO4-",
@@ -37313,7 +39970,11 @@
       ],
       "phyp": "anion of glutamic acid; exists in water as salts (e.g. monosodium glutamate, MSG, very soluble ~740 g/L)",
       "chmp": "side-chain carboxylate deprotonated (pKa 4.25); backbone kept neutral (NH2/COOH) as in aa-glu; form of Glu side chain at physiological pH; salt-bridge partner and metal ligand",
-      "jpg": "molecules/images/mol/aa-glu-1.jpg"
+      "jpg": "molecules/images/mol/aa-glu-1.jpg",
+      "parent": {
+        "id": "mol/aa-glu",
+        "name": "L-Glutamic acid"
+      }
     },
     {
       "id": "mol/aa-glu",
@@ -37387,7 +40048,13 @@
       ],
       "phyp": "white crystalline solid; decomposes ~213-224 \u00b0C; sparingly soluble in water (8.6 g/L, 25 \u00b0C)",
       "chmp": "acidic amino acid; pKa 2.19 (alpha-COOH), 4.25 (side-chain COOH), 9.67 (NH3+); anionic glutamate at physiological pH; cyclizes to pyroglutamate; neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-glu.jpg"
+      "jpg": "molecules/images/mol/aa-glu.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-glu-1",
+          "name": "L-Glutamate (side-chain carboxylate anion)"
+        }
+      ]
     },
     {
       "id": "mol/aa-gln",
@@ -37467,13 +40134,21 @@
       ],
       "phyp": "white crystalline solid; decomposes ~185 \u00b0C; soluble in water (~41 g/L, 25 \u00b0C)",
       "chmp": "polar amino acid with side-chain carboxamide; pKa 2.17 (COOH), 9.13 (NH3+); cyclizes on heating to pyroglutamate; SMILES has no stereo flag; neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-gln.jpg"
+      "jpg": "molecules/images/mol/aa-gln.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-gln-zw",
+          "name": "L-Glutamine Zwitterion"
+        }
+      ]
     },
     {
       "id": "mol/aa-gln-zw",
       "name": "L-Glutamine Zwitterion",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "O=C(N)CC[C@H]([NH3+])C(=O)[O-]",
       "formula": "C5H10N2O3",
@@ -37560,7 +40235,11 @@
       ],
       "phyp": "zwitterion is the form in the crystal and in water near pI 5.7",
       "chmp": "H3N+/COO- inner salt with neutral side-chain amide; pI 5.7; SMILES has no stereo flag",
-      "jpg": "molecules/images/mol/aa-gln-zw.jpg"
+      "jpg": "molecules/images/mol/aa-gln-zw.jpg",
+      "parent": {
+        "id": "mol/aa-gln",
+        "name": "L-Glutamine"
+      }
     },
     {
       "id": "mol/glyc-l",
@@ -37715,13 +40394,21 @@
       ],
       "phyp": "white crystalline solid; decomposes ~287 \u00b0C; soluble in water (46 g/L, 25 \u00b0C)",
       "chmp": "imidazole side chain (N-tau-H tautomer shown); pKa 1.8 (COOH), 6.0 (imidazolium), 9.0 (NH3+); general acid/base and metal ligand (Zn, Fe, Cu); neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-his.jpg"
+      "jpg": "molecules/images/mol/aa-his.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-his+1",
+          "name": "L-Histidinium (side-chain imidazolium cation)"
+        }
+      ]
     },
     {
       "id": "mol/aa-his+1",
       "name": "L-Histidinium (side-chain imidazolium cation)",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "N[C@@H](Cc1c[nH]c[nH+]1)C(=O)O",
       "formula": "C6H10N3O2+",
@@ -37818,7 +40505,11 @@
       ],
       "phyp": "cation of histidine; present in acidic solution and in salts (L-histidine hydrochloride)",
       "chmp": "imidazolium, both ring N protonated (pKa ~6.0); backbone kept neutral (NH2/COOH) as in aa-his; minor form at pH 7 (~10%), dominant below pH ~6",
-      "jpg": "molecules/images/mol/aa-his+1.jpg"
+      "jpg": "molecules/images/mol/aa-his+1.jpg",
+      "parent": {
+        "id": "mol/aa-his",
+        "name": "L-Histidine"
+      }
     },
     {
       "id": "mol/aa-ile",
@@ -38021,13 +40712,21 @@
       ],
       "phyp": "white crystalline solid; decomposes ~224 \u00b0C; very soluble in water",
       "chmp": "basic amino acid with epsilon-NH2; pKa 2.18 (COOH), 8.95 (alpha-NH3+), 10.53 (epsilon-NH3+); neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-lys.jpg"
+      "jpg": "molecules/images/mol/aa-lys.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-lys+1",
+          "name": "L-Lysinium (side-chain epsilon-ammonium cation)"
+        }
+      ]
     },
     {
       "id": "mol/aa-lys+1",
       "name": "L-Lysinium (side-chain epsilon-ammonium cation)",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "[NH3+]CCCC[C@H](N)C(=O)O",
       "formula": "C6H15N2O2+",
@@ -38096,7 +40795,11 @@
       ],
       "phyp": "cation of lysine; exists in water as salts (e.g. L-lysine hydrochloride, very soluble ~650 g/L)",
       "chmp": "epsilon-NH3+ protonated (pKa 10.5); backbone kept neutral (NH2/COOH) as in aa-lys; form of Lys side chain at physiological pH; forms salt bridges",
-      "jpg": "molecules/images/mol/aa-lys+1.jpg"
+      "jpg": "molecules/images/mol/aa-lys+1.jpg",
+      "parent": {
+        "id": "mol/aa-lys",
+        "name": "L-Lysine"
+      }
     },
     {
       "id": "mol/aa-met",
@@ -38681,13 +41384,21 @@
       ],
       "phyp": "white crystalline solid; decomposes ~343 \u00b0C; poorly soluble in water (0.48 g/L, 25 \u00b0C)",
       "chmp": "phenolic side chain; pKa 2.20 (COOH), 9.11 (NH3+), 10.07 (phenol OH); UV absorber (274 nm); neutral non-ionized form shown (gas-phase form)",
-      "jpg": "molecules/images/mol/aa-tyr.jpg"
+      "jpg": "molecules/images/mol/aa-tyr.jpg",
+      "ions": [
+        {
+          "id": "mol/aa-tyr-1",
+          "name": "L-Tyrosine phenolate (side-chain anion)"
+        }
+      ]
     },
     {
       "id": "mol/aa-tyr-1",
       "name": "L-Tyrosine phenolate (side-chain anion)",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "N[C@@H](Cc1ccc([O-])cc1)C(=O)O",
       "formula": "C9H10NO3-",
@@ -38791,7 +41502,11 @@
       ],
       "phyp": "anion of tyrosine; exists only in strongly basic solution (pH > ~10); UV max shifts from 274 to ~293 nm",
       "chmp": "phenol deprotonated to phenolate O- (pKa ~10.1); backbone kept neutral (NH2/COOH) as in aa-tyr; non-physiological (high-pH) form; stronger nucleophile and more easily oxidized (tyrosyl radical)",
-      "jpg": "molecules/images/mol/aa-tyr-1.jpg"
+      "jpg": "molecules/images/mol/aa-tyr-1.jpg",
+      "parent": {
+        "id": "mol/aa-tyr",
+        "name": "L-Tyrosine"
+      }
     },
     {
       "id": "mol/aa-val",
@@ -40294,6 +43009,97 @@
       "jpg": "molecules/images/mol/m-xylene.jpg"
     },
     {
+      "id": "mol/malic-acid-2",
+      "name": "Malate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "C(C(C(=O)[O-])O)C(=O)[O-]",
+      "formula": "C4H4O5-2",
+      "molecular_weight": 132.07,
+      "heavy_atoms": 9,
+      "atom_count": 13,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 1,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 8.0%, max angle diff 5.7%; first issue: bond C3-O2  1.347  1.252  +7.6%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond C3-O2  1.347  1.252  +7.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond C4-O5  1.347  1.247  +8.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-O3-H4  108.9  103.2  +5.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1-C4-O4  123.6  117.0  +5.7%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/malic-acid-2.sdf",
+      "structure_atoms": 13,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "C3",
+        "O1",
+        "O2",
+        "O3",
+        "C4",
+        "O4",
+        "O5",
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "special_types": [
+        {
+          "label": "C3",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C4",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O4",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/malic-acid-2.mp4",
+      "aka": [
+        "malate",
+        "malate(2-)",
+        "malate dianion"
+      ],
+      "chmp": "both carboxylates deprotonated (malic acid pKa 3.4 and 5.1); ChEBI:15595 malate(2-)",
+      "jpg": "molecules/images/mol/malic-acid-2.jpg",
+      "parent": {
+        "id": "mol/malic-acid",
+        "name": "Malic Acid"
+      }
+    },
+    {
       "id": "mol/maleic-acid",
       "name": "Maleic Acid",
       "category": "CHOPNS",
@@ -40450,7 +43256,13 @@
         }
       ],
       "video": "molecules/videos/mol/malic-acid.mp4",
-      "jpg": "molecules/images/mol/malic-acid.jpg"
+      "jpg": "molecules/images/mol/malic-acid.jpg",
+      "ions": [
+        {
+          "id": "mol/malic-acid-2",
+          "name": "Malate(2-)"
+        }
+      ]
     },
     {
       "id": "mol/malonic-acid",
@@ -44027,6 +46839,275 @@
       "jpg": "molecules/images/mol/N-phenylmethanimine.jpg"
     },
     {
+      "id": "mol/NAD-1",
+      "name": "NAD(1-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)([O-])OP(=O)([O-])OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+      "formula": "C21H26N7O14P2-",
+      "molecular_weight": 662.42,
+      "heavy_atoms": 44,
+      "atom_count": 70,
+      "ring_count": 5,
+      "ring_sizes": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 3,
+      "chiral_centers": 10,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 6.9%, max angle diff 13.6%; first issue: angle O5_1-PB_2-O3A_2  105.4  92.8  +13.6%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond PB_2-O2B_2  1.586  1.485  +6.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond PA_2-O2A_2  1.586  1.483  +6.9%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle O5_1-PB_2-O3A_2  105.4  92.8  +13.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1B_2-PB_2-O2B_2  113.3  120.5  -6.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3A_2-PA_2-O5'_2  105.4  97.4  +8.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H61_2-N6_2-H62_2  110.0  122.1  -9.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_2-N3_2-C4_2  119.0  112.2  +6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1'_2-C2'_2-C3'_2  108.9  103.0  +5.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.029 A (ref 0.156); conformation sml planar, ref envelope; max ring-bond diff 2.1%"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C1_1 O4_1 C4_1 C3_1 C2_1]: max out-of-plane 0.005 A (ref 0.155); conformation sml planar, ref envelope; max ring-bond diff 3.0%"
+        }
+      ],
+      "file": "molecules/structures/mol/NAD-1.sdf",
+      "structure_atoms": 70,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6_1",
+        "C6_1",
+        "O6_1",
+        "C7_1",
+        "C8_1",
+        "C9_1",
+        "C10_1",
+        "N1_1",
+        "C1_1",
+        "H1_1",
+        "O4_1",
+        "C4_1",
+        "H4_1",
+        "C5_1",
+        "O5_1",
+        "PB_2",
+        "O1B_2",
+        "O2B_2",
+        "O3A_2",
+        "PA_2",
+        "O1A_2",
+        "O2A_2",
+        "O5'_2",
+        "C5'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C1'_2",
+        "H1'_2",
+        "N9_2",
+        "C8_2",
+        "N7_2",
+        "C5_2",
+        "C6_2",
+        "N6_2",
+        "N1_2",
+        "C2_2",
+        "N3_2",
+        "C4_2",
+        "C2'_2",
+        "H2'_2",
+        "O2'_2",
+        "C3'_2",
+        "H3'_2",
+        "O3'_2",
+        "C3_1",
+        "H3_1",
+        "O3_1",
+        "C2_1",
+        "H2_1",
+        "O2_1",
+        "C11_1",
+        "H6_1",
+        "H7_1",
+        "H8_1",
+        "H9_1",
+        "H10_1",
+        "H52_1",
+        "H51_1",
+        "H5'_2",
+        "H5''_2",
+        "H8_2",
+        "H61_2",
+        "H62_2",
+        "H2_2",
+        "HO2'_2",
+        "HO3'_2",
+        "HO3_1",
+        "HO2_1",
+        "H11_1"
+      ],
+      "special_types": [
+        {
+          "label": "N6_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "C6_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C7_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C9_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C10_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_1",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "PB_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1B_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PA_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1A_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "N9_2",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N7_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C5_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C11_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        }
+      ],
+      "video": "molecules/videos/mol/NAD-1.mp4",
+      "aka": [
+        "NAD+",
+        "NAD(1-)",
+        "NAD anion",
+        "nicotinamide adenine dinucleotide anion"
+      ],
+      "chmp": "both diphosphate OH groups deprotonated, pyridinium +1, net -1; ChEBI:57540 NAD(1-); PubChem CID 15938971",
+      "jpg": "molecules/images/mol/NAD-1.jpg",
+      "parent": {
+        "id": "mol/NAD",
+        "name": "NAD+"
+      }
+    },
+    {
       "id": "mol/NAD",
       "name": "NAD+",
       "category": "CHOPNS",
@@ -44282,7 +47363,13 @@
       ],
       "phyp": "white powder; very soluble in water; unstable in alkali",
       "chmp": "nicotinamide adenine dinucleotide, oxidized form; pyridinium cation; written with neutral phosphate OH groups and charge +1, like NADP+",
-      "jpg": "molecules/images/mol/NAD.jpg"
+      "jpg": "molecules/images/mol/NAD.jpg",
+      "ions": [
+        {
+          "id": "mol/NAD-1",
+          "name": "NAD(1-)"
+        }
+      ]
     },
     {
       "id": "mol/NADH",
@@ -44518,7 +47605,606 @@
       ],
       "phyp": "pale yellow solid; soluble in water; absorbs at 340 nm",
       "chmp": "1,4-dihydronicotinamide form of NAD; neutral, written like NADPH",
-      "jpg": "molecules/images/mol/NADH.jpg"
+      "jpg": "molecules/images/mol/NADH.jpg",
+      "ions": [
+        {
+          "id": "mol/NADH-2",
+          "name": "NADH(2-)"
+        }
+      ]
+    },
+    {
+      "id": "mol/NADH-2",
+      "name": "NADH(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)([O-])OP(=O)([O-])OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1",
+      "formula": "C21H27N7O14P2-2",
+      "molecular_weight": 663.43,
+      "heavy_atoms": 44,
+      "atom_count": 71,
+      "ring_count": 5,
+      "ring_sizes": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 10,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 6.9%, max angle diff 10.1%; first issue: angle H61_2-N6_2-H62_2  110.0  122.3  -10.1%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond PB_2-O2B_2  1.586  1.483  +6.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond PA_2-O2A_2  1.586  1.495  +6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5_1-PB_2-O1B_2  113.2  105.3  +7.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5_1-PB_2-O2B_2  105.4  111.4  -5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1B_2-PB_2-O2B_2  113.3  121.7  -7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1B_2-PB_2-O3A_2  113.2  105.0  +7.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3A_2-PA_2-O5'_2  105.4  98.8  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4'_2-C4'_2-C3'_2  112.5  106.8  +5.4%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle H61_2-N6_2-H62_2  110.0  122.3  -10.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_2-N3_2-C4_2  119.0  112.1  +6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1'_2-C2'_2-C3'_2  108.7  102.9  +5.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C1_1 O4_1 C4_1 C3_1 C2_1]: max out-of-plane 0.000 A (ref 0.111); conformation sml planar, ref envelope; max ring-bond diff 2.0%"
+        }
+      ],
+      "file": "molecules/structures/mol/NADH-2.sdf",
+      "structure_atoms": 71,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6_1",
+        "C6_1",
+        "O6_1",
+        "C7_1",
+        "C8_1",
+        "N1_1",
+        "C1_1",
+        "H1_1",
+        "O4_1",
+        "C4_1",
+        "H4_1",
+        "C5_1",
+        "O5_1",
+        "PB_2",
+        "O1B_2",
+        "O2B_2",
+        "O3A_2",
+        "PA_2",
+        "O1A_2",
+        "O2A_2",
+        "O5'_2",
+        "C5'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C1'_2",
+        "H1'_2",
+        "N9_2",
+        "C8_2",
+        "N7_2",
+        "C5_2",
+        "C6_2",
+        "N6_2",
+        "N1_2",
+        "C2_2",
+        "N3_2",
+        "C4_2",
+        "C2'_2",
+        "H2'_2",
+        "O2'_2",
+        "C3'_2",
+        "H3'_2",
+        "O3'_2",
+        "C3_1",
+        "H3_1",
+        "O3_1",
+        "C2_1",
+        "H2_1",
+        "O2_1",
+        "C9_1",
+        "C10_1",
+        "C11_1",
+        "H6_1",
+        "H7_1",
+        "H8_1",
+        "H52_1",
+        "H51_1",
+        "H5'_2",
+        "H5''_2",
+        "H8_2",
+        "H61_2",
+        "H62_2",
+        "H2_2",
+        "HO2'_2",
+        "HO3'_2",
+        "HO3_1",
+        "HO2_1",
+        "H9_1",
+        "H10_1",
+        "H11_1",
+        "H12_1"
+      ],
+      "special_types": [
+        {
+          "label": "N6_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "C6_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C7_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C8_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "N1_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "PB_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1B_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PA_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1A_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "N9_2",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N7_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C5_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C9_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C10_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        }
+      ],
+      "video": "molecules/videos/mol/NADH-2.mp4",
+      "aka": [
+        "NADH(2-)",
+        "NADH dianion",
+        "reduced nicotinamide adenine dinucleotide dianion"
+      ],
+      "chmp": "both diphosphate OH groups deprotonated; ChEBI:57945 NADH(2-), major species at pH 7.3",
+      "jpg": "molecules/images/mol/NADH-2.jpg",
+      "parent": {
+        "id": "mol/NADH",
+        "name": "NADH"
+      }
+    },
+    {
+      "id": "mol/NADP-3",
+      "name": "NADP(3-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)([O-])OP(=O)([O-])OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](OP(=O)([O-])[O-])[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+      "formula": "C21H25N7O17P3-3",
+      "molecular_weight": 740.39,
+      "heavy_atoms": 48,
+      "atom_count": 73,
+      "ring_count": 5,
+      "ring_sizes": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 3,
+      "chiral_centers": 10,
+      "verdict": "ERROR",
+      "eval_summary": "ERROR; max bond diff 7.1%, max angle diff 10.9%; first issue: angle H61_2-N6_2-H62_2  110.0  122.5  -10.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond PB_2-O2B_2  1.586  1.483  +6.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond PA_2-O2A_2  1.586  1.482  +7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O2'_2-P10_2  1.586  1.707  -7.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P10_2-O11_2  1.586  1.506  +5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1_1-O4_1-C4_1  110.6  105.3  +5.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5_1-C4_1-C3_1  109.6  116.5  -5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5_1-O5_1-PB_2  118.6  125.2  -5.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle PB_2-O3A_2-PA_2  126.3  115.0  +9.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3A_2-PA_2-O5'_2  105.5  98.6  +7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1A_2-PA_2-O2A_2  113.2  119.9  -5.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C5'_2-C4'_2-C3'_2  107.9  114.7  -5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4'_2-C4'_2-C3'_2  112.7  104.1  +8.3%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle H61_2-N6_2-H62_2  110.0  122.5  -10.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_2-N3_2-C4_2  119.0  112.1  +6.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C1'_2-C2'_2-C3'_2  108.8  101.9  +6.7%  [calc]"
+        },
+        {
+          "level": "ERROR",
+          "text": "angle O2'_2-P10_2-O10_2  113.2  102.1  +10.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O11_2-P10_2-O12_2  105.4  114.1  -7.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2'_2-C3'_2-O3'_2  109.4  117.1  -6.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.052 A (ref 0.261); conformation sml planar, ref envelope; max ring-bond diff 1.7%"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C1_1 O4_1 C4_1 C3_1 C2_1]: max out-of-plane 0.007 A (ref 0.252); conformation sml planar, ref envelope; max ring-bond diff 2.9%"
+        }
+      ],
+      "file": "molecules/structures/mol/NADP-3.sdf",
+      "structure_atoms": 73,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6_1",
+        "C6_1",
+        "O6_1",
+        "C7_1",
+        "C8_1",
+        "C9_1",
+        "C10_1",
+        "N1_1",
+        "C1_1",
+        "H1_1",
+        "O4_1",
+        "C4_1",
+        "H4_1",
+        "C5_1",
+        "O5_1",
+        "PB_2",
+        "O1B_2",
+        "O2B_2",
+        "O3A_2",
+        "PA_2",
+        "O1A_2",
+        "O2A_2",
+        "O5'_2",
+        "C5'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C1'_2",
+        "H1'_2",
+        "N9_2",
+        "C8_2",
+        "N7_2",
+        "C5_2",
+        "C6_2",
+        "N6_2",
+        "N1_2",
+        "C2_2",
+        "N3_2",
+        "C4_2",
+        "C2'_2",
+        "H2'_2",
+        "O2'_2",
+        "P10_2",
+        "O10_2",
+        "O11_2",
+        "O12_2",
+        "C3'_2",
+        "H3'_2",
+        "O3'_2",
+        "C3_1",
+        "H3_1",
+        "O3_1",
+        "C2_1",
+        "H2_1",
+        "O2_1",
+        "C11_1",
+        "H6_1",
+        "H7_1",
+        "H8_1",
+        "H9_1",
+        "H10_1",
+        "H52_1",
+        "H51_1",
+        "H5'_2",
+        "H5''_2",
+        "H8_2",
+        "H61_2",
+        "H62_2",
+        "H2_2",
+        "HO3'_2",
+        "HO3_1",
+        "HO2_1",
+        "H11_1"
+      ],
+      "special_types": [
+        {
+          "label": "N6_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "C6_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C7_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C9_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C10_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_1",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "PB_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1B_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PA_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1A_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "N9_2",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N7_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C5_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "P10_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O10_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C11_1",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        }
+      ],
+      "video": "molecules/videos/mol/NADP-3.mp4",
+      "aka": [
+        "NADP+",
+        "NADP(3-)",
+        "nicotinamide adenine dinucleotide phosphate trianion"
+      ],
+      "chmp": "phosphate and diphosphate OH groups deprotonated, pyridinium +1, net -3; ChEBI:58349 NADP(3-), major species at pH 7.3. Built from the correct PubChem structure (nicotinamide on C1', phosphates on C5')",
+      "jpg": "molecules/images/mol/NADP-3.jpg",
+      "parent": {
+        "id": "mol/NADP",
+        "name": "NADP+"
+      }
     },
     {
       "id": "mol/NADP",
@@ -44799,7 +48485,13 @@
         "NADP",
         "Nicotinamide adenine dinucleotide phosphate"
       ],
-      "jpg": "molecules/images/mol/NADP.jpg"
+      "jpg": "molecules/images/mol/NADP.jpg",
+      "ions": [
+        {
+          "id": "mol/NADP-3",
+          "name": "NADP(3-)"
+        }
+      ]
     },
     {
       "id": "mol/NADPH",
@@ -45079,7 +48771,318 @@
         "NADPH",
         "Reduced nicotinamide adenine dinucleotide phosphate"
       ],
-      "jpg": "molecules/images/mol/NADPH.jpg"
+      "jpg": "molecules/images/mol/NADPH.jpg",
+      "ions": [
+        {
+          "id": "mol/NADPH-4",
+          "name": "NADPH(4-)"
+        }
+      ]
+    },
+    {
+      "id": "mol/NADPH-4",
+      "name": "NADPH(4-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)([O-])OP(=O)([O-])OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](OP(=O)([O-])[O-])[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1",
+      "formula": "C21H26N7O17P3-4",
+      "molecular_weight": 741.39,
+      "heavy_atoms": 48,
+      "atom_count": 74,
+      "ring_count": 5,
+      "ring_sizes": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      "aromatic_rings": 2,
+      "chiral_centers": 10,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.9%, max angle diff 7.5%; first issue: bond PB_2-O2B_2  1.586  1.483  +7.0%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond PB_2-O2B_2  1.586  1.483  +7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond PA_2-O2A_2  1.586  1.484  +6.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O2'_2-P10_2  1.586  1.723  -7.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond P10_2-O12_2  1.586  1.509  +5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H6_1-N6_1-H7_1  120.0  113.3  +5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1B_2-PB_2-O2B_2  113.2  120.6  -6.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3A_2-PA_2-O1A_2  113.2  105.3  +7.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1A_2-PA_2-O2A_2  113.3  122.4  -7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1A_2-PA_2-O5'_2  113.3  107.0  +5.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2A_2-PA_2-O5'_2  105.4  111.6  -5.5%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O4'_2-C4'_2-C3'_2  112.8  105.5  +7.0%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle H61_2-N6_2-H62_2  110.0  118.7  -7.4%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2_2-N3_2-C4_2  119.0  112.4  +5.9%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2'_2-P10_2-O10_2  113.2  105.6  +7.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O11_2-P10_2-O12_2  105.4  113.8  -7.3%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "ring flat in sml but puckered in ref: 5-ring (non-aromatic) [C4'_2 O4'_2 C1'_2 C2'_2 C3'_2]: max out-of-plane 0.035 A (ref 0.187); conformation sml planar, ref envelope; max ring-bond diff 2.3%"
+        },
+        {
+          "level": "WARN",
+          "text": "ring conformation differs from ref: 5-ring (non-aromatic) [C1_1 O4_1 C4_1 C3_1 C2_1]: max out-of-plane 0.003 A (ref 0.067); conformation sml planar, ref envelope; max ring-bond diff 1.9%"
+        }
+      ],
+      "file": "molecules/structures/mol/NADPH-4.sdf",
+      "structure_atoms": 74,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "N6_1",
+        "C6_1",
+        "O6_1",
+        "C7_1",
+        "C8_1",
+        "N1_1",
+        "C1_1",
+        "H1_1",
+        "O4_1",
+        "C4_1",
+        "H4_1",
+        "C5_1",
+        "O5_1",
+        "PB_2",
+        "O1B_2",
+        "O2B_2",
+        "O3A_2",
+        "PA_2",
+        "O1A_2",
+        "O2A_2",
+        "O5'_2",
+        "C5'_2",
+        "C4'_2",
+        "H4'_2",
+        "O4'_2",
+        "C1'_2",
+        "H1'_2",
+        "N9_2",
+        "C8_2",
+        "N7_2",
+        "C5_2",
+        "C6_2",
+        "N6_2",
+        "N1_2",
+        "C2_2",
+        "N3_2",
+        "C4_2",
+        "C2'_2",
+        "H2'_2",
+        "O2'_2",
+        "P10_2",
+        "O10_2",
+        "O11_2",
+        "O12_2",
+        "C3'_2",
+        "H3'_2",
+        "O3'_2",
+        "C3_1",
+        "H3_1",
+        "O3_1",
+        "C2_1",
+        "H2_1",
+        "O2_1",
+        "C9_1",
+        "C10_1",
+        "C11_1",
+        "H6_1",
+        "H7_1",
+        "H8_1",
+        "H52_1",
+        "H51_1",
+        "H5'_2",
+        "H5''_2",
+        "H8_2",
+        "H61_2",
+        "H62_2",
+        "H2_2",
+        "HO3'_2",
+        "HO3_1",
+        "HO2_1",
+        "H9_1",
+        "H10_1",
+        "H11_1",
+        "H12_1"
+      ],
+      "special_types": [
+        {
+          "label": "N6_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "C6_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O6_1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C7_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C8_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "N1_1",
+          "type": "N6",
+          "desc": "planar N, 3 single bonds"
+        },
+        {
+          "label": "PB_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1B_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "PA_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O1A_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "N9_2",
+          "type": "N4",
+          "desc": "planar N, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "C8_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N7_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C5_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "C6_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N1_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C2_2",
+          "type": "C4",
+          "desc": "planar C, 2 aromatic + 1 single bonds"
+        },
+        {
+          "label": "N3_2",
+          "type": "N3",
+          "desc": "bent N, 2 aromatic bonds"
+        },
+        {
+          "label": "C4_2",
+          "type": "C6",
+          "desc": "planar C, 3 aromatic bonds"
+        },
+        {
+          "label": "P10_2",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O10_2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C9_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C10_1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        }
+      ],
+      "video": "molecules/videos/mol/NADPH-4.mp4",
+      "aka": [
+        "NADPH(4-)",
+        "NADPH tetraanion",
+        "reduced nicotinamide adenine dinucleotide phosphate tetraanion"
+      ],
+      "chmp": "phosphate and diphosphate OH groups deprotonated; ChEBI:57783 NADPH(4-), major species at pH 7.3. Built from the correct PubChem structure (nicotinamide on C1', phosphates on C5')",
+      "jpg": "molecules/images/mol/NADPH-4.jpg",
+      "parent": {
+        "id": "mol/NADPH",
+        "name": "NADPH"
+      }
     },
     {
       "id": "mol/naphthalene",
@@ -48344,6 +52347,113 @@
       "jpg": "molecules/images/mol/oxalic-acid.jpg"
     },
     {
+      "id": "mol/oxaloacetic_acid-2",
+      "name": "Oxaloacetate(2-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "O=C([O-])C(=O)CC(=O)[O-]",
+      "formula": "C4H2O5-2",
+      "molecular_weight": 130.05,
+      "heavy_atoms": 9,
+      "atom_count": 11,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 9.1%, max angle diff 6.7%; first issue: bond C1-O2  1.347  1.246  +8.1%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond C1-O2  1.347  1.246  +8.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond C3-C4  1.519  1.602  -5.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond C4-O5  1.347  1.235  +9.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O1-C1-O2  120.9  127.4  -5.1%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C2-C3-C4  109.5  102.7  +6.6%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle C3-C4-O4  123.6  115.9  +6.7%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/oxaloacetic_acid-2.sdf",
+      "structure_atoms": 11,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "O1",
+        "C1",
+        "O2",
+        "C2",
+        "O3",
+        "C3",
+        "C4",
+        "O4",
+        "O5",
+        "H1",
+        "H2"
+      ],
+      "special_types": [
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C2",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O3",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C4",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O4",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/oxaloacetic_acid-2.mp4",
+      "aka": [
+        "OAA(2-)",
+        "oxaloacetate",
+        "oxaloacetate dianion"
+      ],
+      "chmp": "both carboxylates deprotonated (oxaloacetic acid pKa 2.2 and 3.9); ChEBI:16452 oxaloacetate(2-)",
+      "jpg": "molecules/images/mol/oxaloacetic_acid-2.jpg",
+      "parent": {
+        "id": "mol/oxaloacetic_acid",
+        "name": "Oxaloacetic acid"
+      }
+    },
+    {
       "id": "mol/oxaloacetic_acid",
       "name": "Oxaloacetic acid",
       "category": "CHOPNS",
@@ -48425,6 +52535,12 @@
         "OAA",
         "Oxaloacetate",
         "Oxaloacetic acid"
+      ],
+      "ions": [
+        {
+          "id": "mol/oxaloacetic_acid-2",
+          "name": "Oxaloacetate(2-)"
+        }
       ]
     },
     {
@@ -51383,7 +55499,9 @@
       "id": "mol/phosphate",
       "name": "phosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "[O-]P([O-])([O-])=O",
       "formula": "O4P-3",
@@ -51432,7 +55550,11 @@
       ],
       "phyp": "trianion; exists in salts (e.g., Na3PO4) and in strongly basic solution",
       "chmp": "tetrahedral PO4(3-); conjugate base of HPO4(2-) (pKa 12.3); strong ligand; forms insoluble Ca salts",
-      "jpg": "molecules/images/mol/phosphate.jpg"
+      "jpg": "molecules/images/mol/phosphate.jpg",
+      "parent": {
+        "id": "mol/phosphoric_acid",
+        "name": "Phosphoric acid"
+      }
     },
     {
       "id": "mol/phosphine",
@@ -51548,7 +55670,113 @@
         }
       ],
       "video": "molecules/videos/mol/phosphoenolpyruvate.mp4",
-      "jpg": "molecules/images/mol/phosphoenolpyruvate.jpg"
+      "jpg": "molecules/images/mol/phosphoenolpyruvate.jpg",
+      "ions": [
+        {
+          "id": "mol/phosphoenolpyruvate-3",
+          "name": "Phosphoenolpyruvate(3-)"
+        }
+      ]
+    },
+    {
+      "id": "mol/phosphoenolpyruvate-3",
+      "name": "Phosphoenolpyruvate(3-)",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "C=C(C(=O)[O-])OP(=O)([O-])[O-]",
+      "formula": "C3H2O6P-3",
+      "molecular_weight": 165.02,
+      "heavy_atoms": 10,
+      "atom_count": 12,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 7.8%, max angle diff 7.5%; first issue: bond C3-O2  1.347  1.250  +7.8%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond C3-O2  1.347  1.250  +7.8%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "bond O3-P1  1.586  1.709  -7.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O3-P1-O4  113.2  106.1  +6.7%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O5-P1-O6  105.4  113.9  -7.5%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/phosphoenolpyruvate-3.sdf",
+      "structure_atoms": 12,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "C3",
+        "O1",
+        "O2",
+        "O3",
+        "P1",
+        "O4",
+        "O5",
+        "O6",
+        "H1",
+        "H2"
+      ],
+      "special_types": [
+        {
+          "label": "C1",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C2",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "C3",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "P1",
+          "type": "P2",
+          "desc": "tetrahedral P, 1 double + 3 single bonds"
+        },
+        {
+          "label": "O4",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/phosphoenolpyruvate-3.mp4",
+      "aka": [
+        "PEP(3-)",
+        "phosphonatoenolpyruvate",
+        "phosphoenolpyruvate trianion"
+      ],
+      "chmp": "carboxylate and phosphate deprotonated; ChEBI:58702 phosphonatoenolpyruvate(3-)",
+      "jpg": "molecules/images/mol/phosphoenolpyruvate-3.jpg",
+      "parent": {
+        "id": "mol/phosphoenolpyruvate",
+        "name": "Phosphoenolpyruvate"
+      }
     },
     {
       "id": "mol/H3PO4",
@@ -51654,7 +55882,21 @@
       ],
       "phyp": "white deliquescent solid, mp 42 \u00b0C; usually sold as 85% syrupy aqueous solution; very soluble in water",
       "chmp": "triprotic acid, pKa 2.15, 7.2, 12.3; non-oxidizing; condenses to pyro/polyphosphoric acid on heating",
-      "jpg": "molecules/images/mol/phosphoric_acid.jpg"
+      "jpg": "molecules/images/mol/phosphoric_acid.jpg",
+      "ions": [
+        {
+          "id": "mol/dihydrogen_phosphate",
+          "name": "Dihydrogen phosphate"
+        },
+        {
+          "id": "mol/phosphate",
+          "name": "phosphate"
+        },
+        {
+          "id": "mol/phosphoric_acid-2",
+          "name": "Hydrogen phosphate"
+        }
+      ]
     },
     {
       "id": "mol/phosphorous-acid",
@@ -55905,7 +60147,13 @@
         "Diphosphoric acid",
         "H4P2O7"
       ],
-      "jpg": "molecules/images/mol/pyrophosphoric_acid.jpg"
+      "jpg": "molecules/images/mol/pyrophosphoric_acid.jpg",
+      "ions": [
+        {
+          "id": "mol/pyrophosphoric_acid-3",
+          "name": "Hydrogen diphosphate(3-)"
+        }
+      ]
     },
     {
       "id": "mol/pyrrole",
@@ -56172,6 +60420,85 @@
       "jpg": "molecules/images/mol/pyrroline.jpg"
     },
     {
+      "id": "mol/pyruvic-acid-1",
+      "name": "Pyruvate",
+      "category": "CHOPNS",
+      "tags": [
+        "Ion"
+      ],
+      "directory": "mol",
+      "smiles": "CC(=O)C(=O)[O-]",
+      "formula": "C3H3O3-",
+      "molecular_weight": 87.05,
+      "heavy_atoms": 6,
+      "atom_count": 9,
+      "ring_count": 0,
+      "ring_sizes": [],
+      "aromatic_rings": 0,
+      "chiral_centers": 0,
+      "verdict": "MINOR",
+      "eval_summary": "MINOR; max bond diff 8.2%, max angle diff 5.9%; first issue: bond C3-O3  1.347  1.245  +8.2%  [calc]",
+      "eval_issues": [
+        {
+          "level": "WARN",
+          "text": "bond C3-O3  1.347  1.245  +8.2%  [calc]"
+        },
+        {
+          "level": "WARN",
+          "text": "angle O2-C3-O3  120.9  128.4  -5.9%  [calc]"
+        }
+      ],
+      "file": "molecules/structures/mol/pyruvic-acid-1.sdf",
+      "structure_atoms": 9,
+      "fragment_count": 1,
+      "properties": "rdkit",
+      "atom_labels": [
+        "C1",
+        "C2",
+        "O1",
+        "C3",
+        "O2",
+        "O3",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "special_types": [
+        {
+          "label": "C2",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O1",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        },
+        {
+          "label": "C3",
+          "type": "C1",
+          "desc": "planar C, 1 double + 2 single bonds"
+        },
+        {
+          "label": "O2",
+          "type": "O1",
+          "desc": "O, 1 double bond"
+        }
+      ],
+      "video": "molecules/videos/mol/pyruvic-acid-1.mp4",
+      "aka": [
+        "pyruvate",
+        "pyruvate(1-)",
+        "2-oxopropanoate"
+      ],
+      "chmp": "carboxylate deprotonated (pyruvic acid pKa ~2.5); ChEBI:15361 pyruvate",
+      "jpg": "molecules/images/mol/pyruvic-acid-1.jpg",
+      "parent": {
+        "id": "mol/pyruvic-acid",
+        "name": "Pyruvic Acid"
+      }
+    },
+    {
       "id": "mol/pyruvic-acid",
       "name": "Pyruvic Acid",
       "category": "CHOPNS",
@@ -56230,7 +60557,13 @@
       "video": "molecules/videos/mol/pyruvic-acid.mp4",
       "phyp": "colorless liquid; mp 12 \u00b0C; bp 165 \u00b0C with decomposition; miscible with water",
       "chmp": "alpha-keto acid; decarboxylated; reduced to lactic acid; the ketone is very electrophilic",
-      "jpg": "molecules/images/mol/pyruvic-acid.jpg"
+      "jpg": "molecules/images/mol/pyruvic-acid.jpg",
+      "ions": [
+        {
+          "id": "mol/pyruvic-acid-1",
+          "name": "Pyruvate"
+        }
+      ]
     },
     {
       "id": "mol/quadricyclane",
@@ -65314,7 +69647,9 @@
       "id": "mol/U",
       "name": "Uridine monophosphate",
       "category": "CHOPNS",
-      "tags": [],
+      "tags": [
+        "Ion"
+      ],
       "directory": "mol",
       "smiles": "c1cn(c(=O)[nH]c1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)([O-])O)O)O",
       "formula": "C9H12N2O9P-",

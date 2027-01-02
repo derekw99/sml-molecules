@@ -1,0 +1,187 @@
+{
+ "id": "photosynthesis/physiological/cam/day_decarboxylation",
+ "kind": "composite",
+ "title": "CAM day decarboxylation (pH 7)",
+ "description": "CAM daytime decarboxylation and PEP regeneration (composite)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+   "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -327.991,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "cytosol"
+  },
+  {
+   "index": 2,
+   "id": "photosynthesis/physiological/c4/ppdk",
+   "title": "PPDK, pyruvate to PEP (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -64.924,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "chloroplast"
+  },
+  {
+   "index": 3,
+   "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+   "title": "Pyrophosphate hydrolysis (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 2.223,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "chloroplast"
+  },
+  {
+   "index": 4,
+   "id": "photosynthesis/physiological/c4/adenylate_kinase",
+   "title": "Adenylate kinase (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -2.385,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "chloroplast"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "ATP(4-)",
+   "coefficient": 12.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4"
+  },
+  {
+   "role": "reactant",
+   "text": "Malate(2-)",
+   "coefficient": 6.0,
+   "id": "mol/malic-acid-2",
+   "source": "mol/malic-acid-2"
+  },
+  {
+   "role": "reactant",
+   "text": "NADP(3-)",
+   "coefficient": 6.0,
+   "id": "mol/NADP-3",
+   "source": "mol/NADP-3"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 18.0,
+   "id": "mol/water",
+   "source": "mol/water"
+  },
+  {
+   "role": "product",
+   "text": "ADP(3-)",
+   "coefficient": 12.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3"
+  },
+  {
+   "role": "product",
+   "text": "Carbon dioxide",
+   "coefficient": 6.0,
+   "id": "mol/co2",
+   "source": "mol/co2"
+  },
+  {
+   "role": "product",
+   "text": "Hydrogen phosphate",
+   "coefficient": 6.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2"
+  },
+  {
+   "role": "product",
+   "text": "Hydronium",
+   "coefficient": 12.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium"
+  },
+  {
+   "role": "product",
+   "text": "NADPH(4-)",
+   "coefficient": 6.0,
+   "id": "mol/NADPH-4",
+   "source": "mol/NADPH-4"
+  },
+  {
+   "role": "product",
+   "text": "Phosphoenolpyruvate(3-)",
+   "coefficient": 6.0,
+   "id": "mol/phosphoenolpyruvate-3",
+   "source": "mol/phosphoenolpyruvate-3"
+  }
+ ],
+ "equation": "12 ATP(4-) + 6 Malate(2-) + 6 NADP(3-) + 18 water -> 12 ADP(3-) + 6 Carbon dioxide + 6 Hydrogen phosphate + 12 Hydronium + 6 NADPH(4-) + 6 Phosphoenolpyruvate(3-)",
+ "energy_chg": null,
+ "energy_calc": -2358.461,
+ "energy_nonheat": 0.0,
+ "nonheat_by_form": {},
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "phase": "day",
+ "subtotals": {
+  "phase": [
+   {
+    "group": "day",
+    "steps": 4,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -2358.461,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ],
+  "location": [
+   {
+    "group": "cytosol",
+    "steps": 1,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -1967.945,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   },
+   {
+    "group": "chloroplast",
+    "steps": 3,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -390.516,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ]
+ },
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/photosynthesis_CAM",
+   "title": "CAM photosynthesis (pH 7)"
+  }
+ ]
+}

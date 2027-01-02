@@ -1,0 +1,52 @@
+{
+ "id": "photosynthesis/physiological/c4/adenylate_kinase",
+ "kind": "reaction",
+ "title": "Adenylate kinase (pH 7)",
+ "description": "adenylate kinase",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "AMP-2",
+   "coefficient": 1.0,
+   "id": "mol/AMP-2",
+   "source": "mol/AMP-2",
+   "name": "AMP(2-)"
+  },
+  {
+   "role": "reactant",
+   "text": "ATP-4",
+   "coefficient": 1.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4",
+   "name": "ATP(4-)"
+  },
+  {
+   "role": "product",
+   "text": "ADP-3",
+   "coefficient": 2.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3",
+   "name": "ADP(3-)"
+  }
+ ],
+ "equation": "AMP-2 + ATP-4 -> 2 ADP-3",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -2.385,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "no literature value assigned",
+ "energy_chg_unavailable": true,
+ "location": "mesophyll",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/cam/day_decarboxylation",
+   "title": "CAM day decarboxylation (pH 7)"
+  }
+ ]
+}

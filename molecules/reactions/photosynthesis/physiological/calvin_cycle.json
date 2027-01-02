@@ -1,0 +1,303 @@
+{
+ "id": "photosynthesis/physiological/calvin_cycle",
+ "kind": "composite",
+ "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+ "description": "Calvin cycle for one G3P (composite, every enzyme step)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "photosynthesis/physiological/calvin/rubisco",
+   "title": "RuBisCO carboxylation (pH 7)",
+   "kind": "reaction",
+   "multiplier": 3.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -52.693,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 2,
+   "id": "photosynthesis/physiological/calvin/pga_kinase",
+   "title": "3-PGA kinase (ATP) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 9.93,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 3,
+   "id": "photosynthesis/physiological/calvin/bpg_reduction",
+   "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 6.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 424.962,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 4,
+   "id": "photosynthesis/physiological/calvin/triose_phosphate_isomerase",
+   "title": "TPI, G3P to DHAP (pH 7)",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -3.329,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 5,
+   "id": "photosynthesis/physiological/calvin/aldolase_fbp",
+   "title": "Aldolase, DHAP + G3P to F1,6BP (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -25.074,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 6,
+   "id": "photosynthesis/physiological/calvin/fructose_bisphosphatase",
+   "title": "FBPase, F1,6BP to F6P (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 2.668,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 7,
+   "id": "photosynthesis/physiological/calvin/transketolase_f6p",
+   "title": "Transketolase, F6P + G3P to E4P + Xu5P (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -1.302,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 8,
+   "id": "photosynthesis/physiological/calvin/aldolase_sbp",
+   "title": "Aldolase, DHAP + E4P to S1,7BP (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -19.697,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 9,
+   "id": "photosynthesis/physiological/calvin/sedoheptulose_bisphosphatase",
+   "title": "SBPase, S1,7BP to S7P (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 4.676,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 10,
+   "id": "photosynthesis/physiological/calvin/transketolase_s7p",
+   "title": "Transketolase, S7P + G3P to Xu5P + R5P (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -2.791,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 11,
+   "id": "photosynthesis/physiological/calvin/ribulose_phosphate_epimerase",
+   "title": "Epimerase, Xu5P to Ru5P (pH 7)",
+   "kind": "reaction",
+   "multiplier": 2.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -3.209,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 12,
+   "id": "photosynthesis/physiological/calvin/ribose_phosphate_isomerase",
+   "title": "Isomerase, R5P to Ru5P (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -14.007,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  },
+  {
+   "index": 13,
+   "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+   "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+   "kind": "reaction",
+   "multiplier": 3.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": 12.346,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "ATP(4-)",
+   "coefficient": 9.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4"
+  },
+  {
+   "role": "reactant",
+   "text": "Carbon dioxide",
+   "coefficient": 3.0,
+   "id": "mol/co2",
+   "source": "mol/co2"
+  },
+  {
+   "role": "reactant",
+   "text": "NADPH(4-)",
+   "coefficient": 6.0,
+   "id": "mol/NADPH-4",
+   "source": "mol/NADPH-4"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 8.0,
+   "id": "mol/water",
+   "source": "mol/water"
+  },
+  {
+   "role": "product",
+   "text": "ADP(3-)",
+   "coefficient": 9.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3"
+  },
+  {
+   "role": "product",
+   "text": "D-Glyceraldehyde 3-phosphate(2-)",
+   "coefficient": 1.0,
+   "id": "mol/glyceraldehyde_3-phosphate-2",
+   "source": "mol/glyceraldehyde_3-phosphate-2"
+  },
+  {
+   "role": "product",
+   "text": "Hydrogen phosphate",
+   "coefficient": 8.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2"
+  },
+  {
+   "role": "product",
+   "text": "Hydronium",
+   "coefficient": 3.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium"
+  },
+  {
+   "role": "product",
+   "text": "NADP(3-)",
+   "coefficient": 6.0,
+   "id": "mol/NADP-3",
+   "source": "mol/NADP-3"
+  }
+ ],
+ "equation": "9 ATP(4-) + 3 Carbon dioxide + 6 NADPH(4-) + 8 water -> 9 ADP(3-) + D-Glyceraldehyde 3-phosphate(2-) + 8 Hydrogen phosphate + 3 Hydronium + 6 NADP(3-)",
+ "energy_chg": null,
+ "energy_calc": 2419.714,
+ "energy_nonheat": 0.0,
+ "nonheat_by_form": {},
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "subtotals": {
+  "phase": [
+   {
+    "group": "day",
+    "steps": 13,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 2419.714,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ],
+  "location": [
+   {
+    "group": "stroma",
+    "steps": 13,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 2419.714,
+    "energy_calc_partial": false,
+    "energy_nonheat": 0.0,
+    "electrons": 0.0
+   }
+  ]
+ },
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/photosynthesis_C3",
+   "title": "C3 photosynthesis (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/photosynthesis_C4",
+   "title": "C4 photosynthesis (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/photosynthesis_CAM",
+   "title": "CAM photosynthesis (pH 7)"
+  }
+ ]
+}

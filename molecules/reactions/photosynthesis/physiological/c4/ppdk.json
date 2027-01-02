@@ -1,0 +1,94 @@
+{
+ "id": "photosynthesis/physiological/c4/ppdk",
+ "kind": "reaction",
+ "title": "PPDK, pyruvate to PEP (pH 7)",
+ "description": "pyruvate phosphate dikinase",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "pyruvic-acid-1",
+   "coefficient": 1.0,
+   "id": "mol/pyruvic-acid-1",
+   "source": "mol/pyruvic-acid-1",
+   "name": "Pyruvate"
+  },
+  {
+   "role": "reactant",
+   "text": "ATP-4",
+   "coefficient": 1.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4",
+   "name": "ATP(4-)"
+  },
+  {
+   "role": "reactant",
+   "text": "phosphoric_acid-2",
+   "coefficient": 1.0,
+   "id": "mol/phosphoric_acid-2",
+   "source": "mol/phosphoric_acid-2",
+   "name": "Hydrogen phosphate"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "product",
+   "text": "phosphoenolpyruvate-3",
+   "coefficient": 1.0,
+   "id": "mol/phosphoenolpyruvate-3",
+   "source": "mol/phosphoenolpyruvate-3",
+   "name": "Phosphoenolpyruvate(3-)"
+  },
+  {
+   "role": "product",
+   "text": "AMP-2",
+   "coefficient": 1.0,
+   "id": "mol/AMP-2",
+   "source": "mol/AMP-2",
+   "name": "AMP(2-)"
+  },
+  {
+   "role": "product",
+   "text": "pyrophosphoric_acid-3",
+   "coefficient": 1.0,
+   "id": "mol/pyrophosphoric_acid-3",
+   "source": "mol/pyrophosphoric_acid-3",
+   "name": "Hydrogen diphosphate(3-)"
+  },
+  {
+   "role": "product",
+   "text": "hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  }
+ ],
+ "equation": "pyruvic-acid-1 + ATP-4 + phosphoric_acid-2 + water -> phosphoenolpyruvate-3 + AMP-2 + pyrophosphoric_acid-3 + hydronium",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": -64.924,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, pyruvate + ATP + Pi -> PEP + AMP + PPi, pH 7.5, 25 C; +/- 2.4",
+ "energy_g": 8.2,
+ "energy_chg_unavailable": true,
+ "location": "mesophyll",
+ "used_in": [
+  {
+   "id": "photosynthesis/physiological/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)"
+  },
+  {
+   "id": "photosynthesis/physiological/cam/day_decarboxylation",
+   "title": "CAM day decarboxylation (pH 7)"
+  }
+ ]
+}

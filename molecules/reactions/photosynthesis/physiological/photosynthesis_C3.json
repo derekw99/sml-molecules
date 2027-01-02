@@ -1,0 +1,122 @@
+{
+ "id": "photosynthesis/physiological/photosynthesis_C3",
+ "kind": "composite",
+ "title": "C3 photosynthesis (pH 7)",
+ "description": "C3 photosynthesis (composite of composites)",
+ "steps": [
+  {
+   "index": 1,
+   "id": "photosynthesis/physiological/light_reactions",
+   "title": "Light reactions (pH 7)",
+   "kind": "composite",
+   "multiplier": 6.0,
+   "energy_form": "composite",
+   "energy_chg": null,
+   "energy_calc": -316.33,
+   "energy_nonheat": 1387.266,
+   "electrons": 0.0
+  },
+  {
+   "index": 2,
+   "id": "photosynthesis/physiological/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+   "kind": "composite",
+   "multiplier": 2.0,
+   "energy_form": "composite",
+   "energy_chg": null,
+   "energy_calc": 2419.714,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0
+  },
+  {
+   "index": 3,
+   "id": "photosynthesis/physiological/calvin/glucose_formation",
+   "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+   "kind": "reaction",
+   "multiplier": 1.0,
+   "energy_form": "heat",
+   "energy_chg": null,
+   "energy_calc": -59.163,
+   "energy_nonheat": 0.0,
+   "electrons": 0.0,
+   "phase": "day",
+   "location": "stroma"
+  }
+ ],
+ "net_species": [
+  {
+   "role": "reactant",
+   "text": "Carbon dioxide",
+   "coefficient": 6.0,
+   "id": "mol/co2",
+   "source": "mol/co2"
+  },
+  {
+   "role": "reactant",
+   "text": "water",
+   "coefficient": 6.0,
+   "id": "mol/water",
+   "source": "mol/water"
+  },
+  {
+   "role": "product",
+   "text": "alpha D-Glucose",
+   "coefficient": 1.0,
+   "id": "mol/glucose",
+   "source": "mol/glucose"
+  },
+  {
+   "role": "product",
+   "text": "Oxygen",
+   "coefficient": 6.0,
+   "id": "mol/O2",
+   "source": "mol/O2"
+  }
+ ],
+ "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
+ "energy_chg": null,
+ "energy_calc": 2882.287,
+ "energy_nonheat": 8323.596,
+ "nonheat_by_form": {
+  "light": 8323.596
+ },
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_unavailable": true,
+ "subtotals": {
+  "phase": [
+   {
+    "group": "day",
+    "steps": 17,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 2882.287,
+    "energy_calc_partial": false,
+    "energy_nonheat": 8323.596,
+    "electrons": 0.0
+   }
+  ],
+  "location": [
+   {
+    "group": "thylakoid",
+    "steps": 2,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": -3265.197,
+    "energy_calc_partial": false,
+    "energy_nonheat": 4222.114,
+    "electrons": -24.0
+   },
+   {
+    "group": "stroma",
+    "steps": 15,
+    "energy_chg": null,
+    "energy_chg_partial": false,
+    "energy_calc": 6147.484,
+    "energy_calc_partial": false,
+    "energy_nonheat": 4101.482,
+    "electrons": 24.0
+   }
+  ]
+ }
+}

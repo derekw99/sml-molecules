@@ -1,5 +1,5 @@
 {
- "count": 91,
+ "count": 137,
  "reactions": [
   {
    "id": "photosynthesis/calvin/bpg_reduction",
@@ -8,6 +8,14 @@
    "equation": "1,3-BPG + NADPH + hydronium -> G3P + NADP+ + phosphoric acid + water",
    "energy_form": "heat",
    "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/physiological/calvin/bpg_reduction",
+   "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+   "kind": "reaction",
+   "equation": "1_3-bisphosphoglyceric_acid-4 + NADPH-4 + hydronium -> glyceraldehyde_3-phosphate-2 + NADP-3 + phosphoric_acid-2 + water",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
   },
   {
    "id": "butadiene_hydrogenation",
@@ -34,6 +42,14 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/pga_kinase",
+   "title": "3-PGA kinase (ATP) (pH 7)",
+   "kind": "reaction",
+   "equation": "3-phosphoglyceric_acid-3 + ATP-4 -> 1_3-bisphosphoglyceric_acid-4 + ADP-3",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
    "id": "acetylene_full_hydrogenation",
    "title": "Acetylene hydrogenation to ethane",
    "kind": "reaction",
@@ -58,6 +74,14 @@
    "group": "photosynthesis/c4"
   },
   {
+   "id": "photosynthesis/physiological/c4/adenylate_kinase",
+   "title": "Adenylate kinase (pH 7)",
+   "kind": "reaction",
+   "equation": "AMP-2 + ATP-4 -> 2 ADP-3",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/c4"
+  },
+  {
    "id": "photosynthesis/calvin/aldolase_sbp",
    "title": "Aldolase, DHAP + E4P to S1,7BP",
    "kind": "reaction",
@@ -66,12 +90,28 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/aldolase_sbp",
+   "title": "Aldolase, DHAP + E4P to S1,7BP (pH 7)",
+   "kind": "reaction",
+   "equation": "dihydroxyacetone_phosphate-2 + erythrose_4-phosphate-2 -> sedoheptulose_1_7-bisphosphate-4",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
    "id": "photosynthesis/calvin/aldolase_fbp",
    "title": "Aldolase, DHAP + G3P to F1,6BP",
    "kind": "reaction",
    "equation": "DHAP + G3P -> F1,6BP",
    "energy_form": "heat",
    "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/physiological/calvin/aldolase_fbp",
+   "title": "Aldolase, DHAP + G3P to F1,6BP (pH 7)",
+   "kind": "reaction",
+   "equation": "dihydroxyacetone_phosphate-2 + glyceraldehyde_3-phosphate-2 -> fructose_1_6-bisphosphate-4",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
   },
   {
    "id": "allene_propyne_isomerization",
@@ -135,6 +175,35 @@
    "energy_calc": 2882.287
   },
   {
+   "id": "photosynthesis/physiological/photosynthesis_C3",
+   "title": "C3 photosynthesis (pH 7)",
+   "kind": "composite",
+   "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
+   "energy_form": "composite",
+   "group": "photosynthesis/physiological",
+   "steps": [
+    {
+     "id": "photosynthesis/physiological/light_reactions",
+     "title": "Light reactions (pH 7)",
+     "kind": "composite",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin_cycle",
+     "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+     "kind": "composite",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/glucose_formation",
+     "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    }
+   ],
+   "energy_calc": 2882.287
+  },
+  {
    "id": "photosynthesis/photosynthesis_C4",
    "title": "C4 photosynthesis",
    "kind": "composite",
@@ -169,6 +238,47 @@
     {
      "id": "photosynthesis/calvin/glucose_formation",
      "title": "Glucose formation from 2 G3P (lumped)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    }
+   ],
+   "energy_calc": 2882.287
+  },
+  {
+   "id": "photosynthesis/physiological/photosynthesis_C4",
+   "title": "C4 photosynthesis (pH 7)",
+   "kind": "composite",
+   "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
+   "energy_form": "composite",
+   "group": "photosynthesis/physiological",
+   "steps": [
+    {
+     "id": "photosynthesis/physiological/light_reactions",
+     "title": "Light reactions (pH 7)",
+     "kind": "composite",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/light/cyclic_photophosphorylation",
+     "title": "Cyclic photophosphorylation (ATP only) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 12.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/c4_shuttle",
+     "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+     "kind": "composite",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin_cycle",
+     "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+     "kind": "composite",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/glucose_formation",
+     "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
      "kind": "reaction",
      "multiplier": 1.0
     }
@@ -233,6 +343,65 @@
     }
    ],
    "energy_calc": 176.806
+  },
+  {
+   "id": "photosynthesis/physiological/c4/c4_shuttle",
+   "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+   "kind": "composite",
+   "equation": "12 ATP(4-) + 24 water -> 12 ADP(3-) + 12 Hydrogen phosphate + 12 Hydronium",
+   "energy_form": "composite",
+   "group": "photosynthesis/physiological/c4",
+   "steps": [
+    {
+     "id": "photosynthesis/physiological/c4/co2_hydration",
+     "title": "CO2 hydration to bicarbonate (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/pep_carboxylase",
+     "title": "PEP carboxylase (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/phosphate_protonation",
+     "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/oaa_to_malate",
+     "title": "OAA reduction to malate (NADPH) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+     "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/ppdk",
+     "title": "PPDK, pyruvate to PEP (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+     "title": "Pyrophosphate hydrolysis (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/adenylate_kinase",
+     "title": "Adenylate kinase (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    }
+   ],
+   "energy_calc": 183.198
   },
   {
    "id": "photosynthesis/calvin_cycle",
@@ -324,6 +493,95 @@
    "energy_calc": 2111.09
   },
   {
+   "id": "photosynthesis/physiological/calvin_cycle",
+   "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+   "kind": "composite",
+   "equation": "9 ATP(4-) + 3 Carbon dioxide + 6 NADPH(4-) + 8 water -> 9 ADP(3-) + D-Glyceraldehyde 3-phosphate(2-) + 8 Hydrogen phosphate + 3 Hydronium + 6 NADP(3-)",
+   "energy_form": "composite",
+   "group": "photosynthesis/physiological",
+   "steps": [
+    {
+     "id": "photosynthesis/physiological/calvin/rubisco",
+     "title": "RuBisCO carboxylation (pH 7)",
+     "kind": "reaction",
+     "multiplier": 3.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/pga_kinase",
+     "title": "3-PGA kinase (ATP) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/bpg_reduction",
+     "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/triose_phosphate_isomerase",
+     "title": "TPI, G3P to DHAP (pH 7)",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/aldolase_fbp",
+     "title": "Aldolase, DHAP + G3P to F1,6BP (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/fructose_bisphosphatase",
+     "title": "FBPase, F1,6BP to F6P (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/transketolase_f6p",
+     "title": "Transketolase, F6P + G3P to E4P + Xu5P (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/aldolase_sbp",
+     "title": "Aldolase, DHAP + E4P to S1,7BP (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/sedoheptulose_bisphosphatase",
+     "title": "SBPase, S1,7BP to S7P (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/transketolase_s7p",
+     "title": "Transketolase, S7P + G3P to Xu5P + R5P (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/ribulose_phosphate_epimerase",
+     "title": "Epimerase, Xu5P to Ru5P (pH 7)",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/ribose_phosphate_isomerase",
+     "title": "Isomerase, R5P to Ru5P (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+     "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+     "kind": "reaction",
+     "multiplier": 3.0
+    }
+   ],
+   "energy_calc": 2419.714
+  },
+  {
    "id": "photosynthesis/cam/day_decarboxylation",
    "title": "CAM day decarboxylation",
    "kind": "composite",
@@ -359,6 +617,41 @@
    "energy_calc": -2072.881
   },
   {
+   "id": "photosynthesis/physiological/cam/day_decarboxylation",
+   "title": "CAM day decarboxylation (pH 7)",
+   "kind": "composite",
+   "equation": "12 ATP(4-) + 6 Malate(2-) + 6 NADP(3-) + 18 water -> 12 ADP(3-) + 6 Carbon dioxide + 6 Hydrogen phosphate + 12 Hydronium + 6 NADPH(4-) + 6 Phosphoenolpyruvate(3-)",
+   "energy_form": "composite",
+   "group": "photosynthesis/physiological/cam",
+   "steps": [
+    {
+     "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+     "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/ppdk",
+     "title": "PPDK, pyruvate to PEP (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+     "title": "Pyrophosphate hydrolysis (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/adenylate_kinase",
+     "title": "Adenylate kinase (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    }
+   ],
+   "energy_calc": -2358.461
+  },
+  {
    "id": "photosynthesis/cam/night_fixation",
    "title": "CAM night CO2 fixation",
    "kind": "composite",
@@ -392,6 +685,41 @@
     }
    ],
    "energy_calc": 2249.686
+  },
+  {
+   "id": "photosynthesis/physiological/cam/night_fixation",
+   "title": "CAM night CO2 fixation (pH 7)",
+   "kind": "composite",
+   "equation": "6 Carbon dioxide + 6 NADPH(4-) + 6 Phosphoenolpyruvate(3-) + 6 water -> 6 Hydrogen phosphate + 6 Malate(2-) + 6 NADP(3-)",
+   "energy_form": "composite",
+   "group": "photosynthesis/physiological/cam",
+   "steps": [
+    {
+     "id": "photosynthesis/physiological/c4/co2_hydration",
+     "title": "CO2 hydration to bicarbonate (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/pep_carboxylase",
+     "title": "PEP carboxylase (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/phosphate_protonation",
+     "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/c4/oaa_to_malate",
+     "title": "OAA reduction to malate (NADPH) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 6.0
+    }
+   ],
+   "energy_calc": 2541.659
   },
   {
    "id": "photosynthesis/photosynthesis_CAM",
@@ -441,6 +769,53 @@
    "energy_calc": 2882.287
   },
   {
+   "id": "photosynthesis/physiological/photosynthesis_CAM",
+   "title": "CAM photosynthesis (pH 7)",
+   "kind": "composite",
+   "equation": "6 Carbon dioxide + 6 water -> alpha D-Glucose + 6 Oxygen",
+   "energy_form": "composite",
+   "group": "photosynthesis/physiological",
+   "steps": [
+    {
+     "id": "photosynthesis/physiological/light_reactions",
+     "title": "Light reactions (pH 7)",
+     "kind": "composite",
+     "multiplier": 6.0
+    },
+    {
+     "id": "photosynthesis/physiological/light/cyclic_photophosphorylation",
+     "title": "Cyclic photophosphorylation (ATP only) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 12.0
+    },
+    {
+     "id": "photosynthesis/physiological/cam/night_fixation",
+     "title": "CAM night CO2 fixation (pH 7)",
+     "kind": "composite",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/cam/day_decarboxylation",
+     "title": "CAM day decarboxylation (pH 7)",
+     "kind": "composite",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin_cycle",
+     "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+     "kind": "composite",
+     "multiplier": 2.0
+    },
+    {
+     "id": "photosynthesis/physiological/calvin/glucose_formation",
+     "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    }
+   ],
+   "energy_calc": 2882.287
+  },
+  {
    "id": "carbon_monoxide_combustion",
    "title": "Carbon monoxide combustion",
    "kind": "reaction",
@@ -457,12 +832,28 @@
    "group": "photosynthesis/c4"
   },
   {
+   "id": "photosynthesis/physiological/c4/co2_hydration",
+   "title": "CO2 hydration to bicarbonate (pH 7)",
+   "kind": "reaction",
+   "equation": "CO2 + 2 water -> bicarbonate + hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/c4"
+  },
+  {
    "id": "photosynthesis/light/cyclic_photophosphorylation",
    "title": "Cyclic photophosphorylation (ATP only)",
    "kind": "reaction",
    "equation": "ADP + phosphoric acid -> ATP + water",
    "energy_form": "heat",
    "group": "photosynthesis/light"
+  },
+  {
+   "id": "photosynthesis/physiological/light/cyclic_photophosphorylation",
+   "title": "Cyclic photophosphorylation (ATP only) (pH 7)",
+   "kind": "reaction",
+   "equation": "ADP-3 + phosphoric_acid-2 + hydronium -> ATP-4 + 2 water",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/light"
   },
   {
    "id": "cyclobutane_hydrogenolysis",
@@ -529,6 +920,14 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/ribulose_phosphate_epimerase",
+   "title": "Epimerase, Xu5P to Ru5P (pH 7)",
+   "kind": "reaction",
+   "equation": "xylulose_5-phosphate-2 -> ribulose_5-phosphate-2",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
    "id": "ethane_combustion",
    "title": "Ethane combustion",
    "kind": "reaction",
@@ -585,6 +984,14 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/fructose_bisphosphatase",
+   "title": "FBPase, F1,6BP to F6P (pH 7)",
+   "kind": "reaction",
+   "equation": "fructose_1_6-bisphosphate-4 + water -> fructose_6-phosphate-2 + phosphoric_acid-2",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
    "id": "formaldehyde_hydrogenation",
    "title": "Formaldehyde hydrogenation",
    "kind": "reaction",
@@ -607,6 +1014,14 @@
    "equation": "2 G3P + 2 water -> glucose + 2 phosphoric acid",
    "energy_form": "heat",
    "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/physiological/calvin/glucose_formation",
+   "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+   "kind": "reaction",
+   "equation": "2 glyceraldehyde_3-phosphate-2 + 2 water -> glucose + 2 phosphoric_acid-2",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
   },
   {
    "id": "glycolysis/glycolysis",
@@ -680,6 +1095,85 @@
    "energy_calc": -722.106
   },
   {
+   "id": "glycolysis/physiological/glycolysis_ionic",
+   "title": "Glycolysis at pH 7 (ionic forms)",
+   "kind": "composite",
+   "equation": "2 ADP(3-) + alpha D-Glucose + 2 Hydrogen phosphate + 2 NAD(1-) -> 2 ATP(4-) + 2 Hydronium + 2 NADH(2-) + 2 Pyruvate",
+   "energy_form": "composite",
+   "group": "glycolysis/physiological",
+   "steps": [
+    {
+     "id": "glycolysis/physiological/hexokinase",
+     "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/physiological/phosphoglucose_isomerase",
+     "title": "Step 2 (pH 7), phosphoglucose isomerase, G6P(2-) to F6P(2-)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/physiological/phosphofructokinase",
+     "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/physiological/aldolase",
+     "title": "Step 4 (pH 7), aldolase, F1,6BP(4-) to DHAP(2-) + G3P(2-)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/physiological/triose_phosphate_isomerase",
+     "title": "Step 5 (pH 7), triose-phosphate isomerase, DHAP(2-) to G3P(2-)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "glycolysis/physiological/gapdh",
+     "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "glycolysis/physiological/phosphoglycerate_kinase",
+     "title": "Step 7 (pH 7), phosphoglycerate kinase, 1,3-BPG(4-) to 3PG(3-)",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "glycolysis/physiological/phosphoglycerate_mutase",
+     "title": "Step 8 (pH 7), phosphoglycerate mutase, 3PG(3-) to 2PG(3-)",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "glycolysis/physiological/enolase",
+     "title": "Step 9 (pH 7), enolase, 2PG(3-) to PEP(3-)",
+     "kind": "reaction",
+     "multiplier": 2.0
+    },
+    {
+     "id": "glycolysis/physiological/pyruvate_kinase",
+     "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+     "kind": "reaction",
+     "multiplier": 2.0
+    }
+   ],
+   "energy_calc": -737.208
+  },
+  {
+   "id": "photosynthesis/physiological/c4/phosphate_protonation",
+   "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
+   "kind": "reaction",
+   "equation": "dihydrogen_phosphate + water -> phosphoric_acid-2 + hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/c4"
+  },
+  {
    "id": "photosynthesis/c4/phosphate_protonation",
    "title": "H2PO4- protonation",
    "kind": "reaction",
@@ -728,6 +1222,14 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/ribose_phosphate_isomerase",
+   "title": "Isomerase, R5P to Ru5P (pH 7)",
+   "kind": "reaction",
+   "equation": "ribose_5-phosphate-2 -> ribulose_5-phosphate-2",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
    "id": "ketene_hydration",
    "title": "Ketene hydration",
    "kind": "reaction",
@@ -765,12 +1267,49 @@
    "energy_calc": -213.596
   },
   {
+   "id": "photosynthesis/physiological/light_reactions",
+   "title": "Light reactions (pH 7)",
+   "kind": "composite",
+   "equation": "3 ADP(3-) + 3 Hydrogen phosphate + Hydronium + 2 NADP(3-) -> 3 ATP(4-) + 2 NADPH(4-) + Oxygen + 2 water",
+   "energy_form": "composite",
+   "group": "photosynthesis/physiological",
+   "steps": [
+    {
+     "id": "photosynthesis/physiological/light/psii_water_oxidation",
+     "title": "PSII water oxidation (680 nm) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/light/psi_nadp_reduction",
+     "title": "PSI NADP+ reduction (700 nm) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 1.0
+    },
+    {
+     "id": "photosynthesis/physiological/light/photophosphorylation",
+     "title": "Photophosphorylation (ATP synthase) (pH 7)",
+     "kind": "reaction",
+     "multiplier": 3.0
+    }
+   ],
+   "energy_calc": -316.33
+  },
+  {
    "id": "photosynthesis/c4/malate_decarboxylation",
    "title": "Malate decarboxylation (NADP-malic enzyme)",
    "kind": "reaction",
    "equation": "malic acid + NADP+ + water -> pyruvic acid + CO2 + NADPH + hydronium",
    "energy_form": "heat",
    "group": "photosynthesis/c4"
+  },
+  {
+   "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+   "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+   "kind": "reaction",
+   "equation": "malic-acid-2 + NADP-3 -> pyruvic-acid-1 + CO2 + NADPH-4",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/c4"
   },
   {
    "id": "methane_combustion",
@@ -853,6 +1392,14 @@
    "group": "photosynthesis/c4"
   },
   {
+   "id": "photosynthesis/physiological/c4/oaa_to_malate",
+   "title": "OAA reduction to malate (NADPH) (pH 7)",
+   "kind": "reaction",
+   "equation": "oxaloacetic_acid-2 + NADPH-4 + hydronium -> malic-acid-2 + NADP-3 + water",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/c4"
+  },
+  {
    "id": "oxygen_evolution_half_reaction",
    "title": "Oxygen evolution half-reaction",
    "kind": "reaction",
@@ -877,12 +1424,28 @@
    "group": "photosynthesis/c4"
   },
   {
+   "id": "photosynthesis/physiological/c4/pep_carboxylase",
+   "title": "PEP carboxylase (pH 7)",
+   "kind": "reaction",
+   "equation": "phosphoenolpyruvate-3 + bicarbonate + hydronium -> oxaloacetic_acid-2 + dihydrogen_phosphate + water",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/c4"
+  },
+  {
    "id": "photosynthesis/light/photophosphorylation",
    "title": "Photophosphorylation (ATP synthase)",
    "kind": "reaction",
    "equation": "ADP + phosphoric acid -> ATP + water",
    "energy_form": "heat",
    "group": "photosynthesis/light"
+  },
+  {
+   "id": "photosynthesis/physiological/light/photophosphorylation",
+   "title": "Photophosphorylation (ATP synthase) (pH 7)",
+   "kind": "reaction",
+   "equation": "ADP-3 + phosphoric_acid-2 + hydronium -> ATP-4 + 2 water",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/light"
   },
   {
    "id": "photosynthesis/c4/ppdk",
@@ -893,12 +1456,28 @@
    "group": "photosynthesis/c4"
   },
   {
+   "id": "photosynthesis/physiological/c4/ppdk",
+   "title": "PPDK, pyruvate to PEP (pH 7)",
+   "kind": "reaction",
+   "equation": "pyruvic-acid-1 + ATP-4 + phosphoric_acid-2 + water -> phosphoenolpyruvate-3 + AMP-2 + pyrophosphoric_acid-3 + hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/c4"
+  },
+  {
    "id": "photosynthesis/calvin/phosphoribulokinase",
    "title": "PRK, Ru5P + ATP to RuBP",
    "kind": "reaction",
    "equation": "Ru5P + ATP -> RuBP + ADP",
    "energy_form": "heat",
    "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+   "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+   "kind": "reaction",
+   "equation": "ribulose_5-phosphate-2 + ATP-4 + water -> ribulose_1_5_bisphosphate-4 + ADP-3 + hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
   },
   {
    "id": "propanal_acetone_isomerization",
@@ -925,12 +1504,28 @@
    "group": "photosynthesis/light"
   },
   {
+   "id": "photosynthesis/physiological/light/psi_nadp_reduction",
+   "title": "PSI NADP+ reduction (700 nm) (pH 7)",
+   "kind": "reaction",
+   "equation": "2 NADP-3 + 2 hydronium + 4 e- -> 2 NADPH-4 + 2 water",
+   "energy_form": "light",
+   "group": "photosynthesis/physiological/light"
+  },
+  {
    "id": "photosynthesis/light/psii_water_oxidation",
    "title": "PSII water oxidation (680 nm)",
    "kind": "reaction",
    "equation": "6 water -> O2 + 4 hydronium + 4 e-",
    "energy_form": "light",
    "group": "photosynthesis/light"
+  },
+  {
+   "id": "photosynthesis/physiological/light/psii_water_oxidation",
+   "title": "PSII water oxidation (680 nm) (pH 7)",
+   "kind": "reaction",
+   "equation": "6 water -> O2 + 4 hydronium + 4 e-",
+   "energy_form": "light",
+   "group": "photosynthesis/physiological/light"
   },
   {
    "id": "photosynthesis/c4/ppi_hydrolysis",
@@ -941,6 +1536,14 @@
    "group": "photosynthesis/c4"
   },
   {
+   "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+   "title": "Pyrophosphate hydrolysis (pH 7)",
+   "kind": "reaction",
+   "equation": "pyrophosphoric_acid-3 + 2 water -> 2 phosphoric_acid-2 + hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/c4"
+  },
+  {
    "id": "photosynthesis/calvin/rubisco",
    "title": "RuBisCO carboxylation",
    "kind": "reaction",
@@ -949,12 +1552,28 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/rubisco",
+   "title": "RuBisCO carboxylation (pH 7)",
+   "kind": "reaction",
+   "equation": "ribulose_1_5_bisphosphate-4 + CO2 + 3 water -> 2 3-phosphoglyceric_acid-3 + 2 hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
    "id": "photosynthesis/calvin/rubp_regeneration",
    "title": "RuBP regeneration from 10 G3P (lumped)",
    "kind": "reaction",
    "equation": "10 G3P + 6 ATP + 4 water -> 6 RuBP + 6 ADP + 4 phosphoric acid",
    "energy_form": "heat",
    "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+   "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
+   "kind": "reaction",
+   "equation": "10 glyceraldehyde_3-phosphate-2 + 6 ATP-4 + 10 water -> 6 ribulose_1_5_bisphosphate-4 + 6 ADP-3 + 4 phosphoric_acid-2 + 6 hydronium",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
   },
   {
    "id": "sabatier",
@@ -973,12 +1592,36 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/sedoheptulose_bisphosphatase",
+   "title": "SBPase, S1,7BP to S7P (pH 7)",
+   "kind": "reaction",
+   "equation": "sedoheptulose_1_7-bisphosphate-4 + water -> sedoheptulose_7-phosphate-2 + phosphoric_acid-2",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
+   "id": "glycolysis/physiological/hexokinase",
+   "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+   "kind": "reaction",
+   "equation": "glucose + ATP-4 + water -> glucose_6-phosphate-2 + ADP-3 + hydronium",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
+  },
+  {
    "id": "glycolysis/hexokinase",
    "title": "Step 1, hexokinase, glucose to G6P",
    "kind": "reaction",
    "equation": "glucose + ATP -> G6P + ADP",
    "energy_form": "heat",
    "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/physiological/pyruvate_kinase",
+   "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+   "kind": "reaction",
+   "equation": "phosphoenolpyruvate-3 + ADP-3 + hydronium -> pyruvic-acid-1 + ATP-4 + water",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
   },
   {
    "id": "glycolysis/pyruvate_kinase",
@@ -989,12 +1632,28 @@
    "group": "glycolysis"
   },
   {
+   "id": "glycolysis/physiological/phosphoglucose_isomerase",
+   "title": "Step 2 (pH 7), phosphoglucose isomerase, G6P(2-) to F6P(2-)",
+   "kind": "reaction",
+   "equation": "glucose_6-phosphate-2 -> fructose_6-phosphate-2",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
+  },
+  {
    "id": "glycolysis/phosphoglucose_isomerase",
    "title": "Step 2, phosphoglucose isomerase, G6P to F6P",
    "kind": "reaction",
    "equation": "G6P -> F6P",
    "energy_form": "heat",
    "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/physiological/phosphofructokinase",
+   "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+   "kind": "reaction",
+   "equation": "fructose_6-phosphate-2 + ATP-4 + water -> fructose_1_6-bisphosphate-4 + ADP-3 + hydronium",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
   },
   {
    "id": "glycolysis/phosphofructokinase",
@@ -1005,12 +1664,28 @@
    "group": "glycolysis"
   },
   {
+   "id": "glycolysis/physiological/aldolase",
+   "title": "Step 4 (pH 7), aldolase, F1,6BP(4-) to DHAP(2-) + G3P(2-)",
+   "kind": "reaction",
+   "equation": "fructose_1_6-bisphosphate-4 -> dihydroxyacetone_phosphate-2 + glyceraldehyde_3-phosphate-2",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
+  },
+  {
    "id": "glycolysis/aldolase",
    "title": "Step 4, aldolase, F1,6BP to DHAP + G3P",
    "kind": "reaction",
    "equation": "F1,6BP -> DHAP + G3P",
    "energy_form": "heat",
    "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/physiological/triose_phosphate_isomerase",
+   "title": "Step 5 (pH 7), triose-phosphate isomerase, DHAP(2-) to G3P(2-)",
+   "kind": "reaction",
+   "equation": "dihydroxyacetone_phosphate-2 -> glyceraldehyde_3-phosphate-2",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
   },
   {
    "id": "glycolysis/triose_phosphate_isomerase",
@@ -1021,12 +1696,28 @@
    "group": "glycolysis"
   },
   {
+   "id": "glycolysis/physiological/gapdh",
+   "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+   "kind": "reaction",
+   "equation": "glyceraldehyde_3-phosphate-2 + NAD-1 + phosphoric_acid-2 + water -> 1_3-bisphosphoglyceric_acid-4 + NADH-2 + hydronium",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
+  },
+  {
    "id": "glycolysis/gapdh",
    "title": "Step 6, GAPDH, G3P to 1,3-BPG",
    "kind": "reaction",
    "equation": "G3P + NAD+ + phosphoric acid + water -> 1,3-BPG + NADH + hydronium",
    "energy_form": "heat",
    "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/physiological/phosphoglycerate_kinase",
+   "title": "Step 7 (pH 7), phosphoglycerate kinase, 1,3-BPG(4-) to 3PG(3-)",
+   "kind": "reaction",
+   "equation": "1_3-bisphosphoglyceric_acid-4 + ADP-3 -> 3-phosphoglyceric_acid-3 + ATP-4",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
   },
   {
    "id": "glycolysis/phosphoglycerate_kinase",
@@ -1037,12 +1728,28 @@
    "group": "glycolysis"
   },
   {
+   "id": "glycolysis/physiological/phosphoglycerate_mutase",
+   "title": "Step 8 (pH 7), phosphoglycerate mutase, 3PG(3-) to 2PG(3-)",
+   "kind": "reaction",
+   "equation": "3-phosphoglyceric_acid-3 -> 2-phosphoglyceric_acid-3",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
+  },
+  {
    "id": "glycolysis/phosphoglycerate_mutase",
    "title": "Step 8, phosphoglycerate mutase, 3PG to 2PG",
    "kind": "reaction",
    "equation": "3PG -> 2PG",
    "energy_form": "heat",
    "group": "glycolysis"
+  },
+  {
+   "id": "glycolysis/physiological/enolase",
+   "title": "Step 9 (pH 7), enolase, 2PG(3-) to PEP(3-)",
+   "kind": "reaction",
+   "equation": "2-phosphoglyceric_acid-3 -> phosphoenolpyruvate-3 + water",
+   "energy_form": "heat",
+   "group": "glycolysis/physiological"
   },
   {
    "id": "glycolysis/enolase",
@@ -1061,6 +1768,14 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/triose_phosphate_isomerase",
+   "title": "TPI, G3P to DHAP (pH 7)",
+   "kind": "reaction",
+   "equation": "glyceraldehyde_3-phosphate-2 -> dihydroxyacetone_phosphate-2",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
    "id": "photosynthesis/calvin/transketolase_f6p",
    "title": "Transketolase, F6P + G3P to E4P + Xu5P",
    "kind": "reaction",
@@ -1069,12 +1784,28 @@
    "group": "photosynthesis/calvin"
   },
   {
+   "id": "photosynthesis/physiological/calvin/transketolase_f6p",
+   "title": "Transketolase, F6P + G3P to E4P + Xu5P (pH 7)",
+   "kind": "reaction",
+   "equation": "fructose_6-phosphate-2 + glyceraldehyde_3-phosphate-2 -> erythrose_4-phosphate-2 + xylulose_5-phosphate-2",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
+  },
+  {
    "id": "photosynthesis/calvin/transketolase_s7p",
    "title": "Transketolase, S7P + G3P to Xu5P + R5P",
    "kind": "reaction",
    "equation": "S7P + G3P -> Xu5P + R5P",
    "energy_form": "heat",
    "group": "photosynthesis/calvin"
+  },
+  {
+   "id": "photosynthesis/physiological/calvin/transketolase_s7p",
+   "title": "Transketolase, S7P + G3P to Xu5P + R5P (pH 7)",
+   "kind": "reaction",
+   "equation": "sedoheptulose_7-phosphate-2 + glyceraldehyde_3-phosphate-2 -> xylulose_5-phosphate-2 + ribose_5-phosphate-2",
+   "energy_form": "heat",
+   "group": "photosynthesis/physiological/calvin"
   },
   {
    "id": "water_electrolysis",
@@ -1150,6 +1881,62 @@
     "via": "steps"
    }
   ],
+  "mol/1_3-bisphosphoglyceric_acid-4": [
+   {
+    "id": "photosynthesis/physiological/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/pga_kinase",
+    "title": "3-PGA kinase (ATP) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/gapdh",
+    "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphoglycerate_kinase",
+    "title": "Step 7 (pH 7), phosphoglycerate kinase, 1,3-BPG(4-) to 3PG(3-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/2-butane": [
    {
     "id": "butene_isomerization",
@@ -1174,6 +1961,26 @@
    {
     "id": "glycolysis/glycolysis",
     "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/2-phosphoglyceric_acid-3": [
+   {
+    "id": "glycolysis/physiological/phosphoglycerate_mutase",
+    "title": "Step 8 (pH 7), phosphoglycerate mutase, 3PG(3-) to 2PG(3-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/enolase",
+    "title": "Step 9 (pH 7), enolase, 2PG(3-) to PEP(3-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
     "kind": "composite",
     "via": "steps"
    }
@@ -1230,6 +2037,62 @@
    {
     "id": "glycolysis/glycolysis",
     "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/3-phosphoglyceric_acid-3": [
+   {
+    "id": "photosynthesis/physiological/calvin/pga_kinase",
+    "title": "3-PGA kinase (ATP) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubisco",
+    "title": "RuBisCO carboxylation (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphoglycerate_kinase",
+    "title": "Step 7 (pH 7), phosphoglycerate kinase, 1,3-BPG(4-) to 3PG(3-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphoglycerate_mutase",
+    "title": "Step 8 (pH 7), phosphoglycerate mutase, 3PG(3-) to 2PG(3-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
     "kind": "composite",
     "via": "steps"
    }
@@ -1340,6 +2203,154 @@
    {
     "id": "photosynthesis/light_reactions",
     "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ADP-3": [
+   {
+    "id": "photosynthesis/physiological/calvin/pga_kinase",
+    "title": "3-PGA kinase (ATP) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/adenylate_kinase",
+    "title": "Adenylate kinase (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/hexokinase",
+    "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/pyruvate_kinase",
+    "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphofructokinase",
+    "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphoglycerate_kinase",
+    "title": "Step 7 (pH 7), phosphoglycerate kinase, 1,3-BPG(4-) to 3PG(3-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/light_reactions",
+    "title": "Light reactions (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/AMP-2": [
+   {
+    "id": "photosynthesis/physiological/c4/adenylate_kinase",
+    "title": "Adenylate kinase (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -1494,6 +2505,122 @@
    {
     "id": "photosynthesis/light_reactions",
     "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ATP-4": [
+   {
+    "id": "photosynthesis/physiological/calvin/pga_kinase",
+    "title": "3-PGA kinase (ATP) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/adenylate_kinase",
+    "title": "Adenylate kinase (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/hexokinase",
+    "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/pyruvate_kinase",
+    "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphofructokinase",
+    "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphoglycerate_kinase",
+    "title": "Step 7 (pH 7), phosphoglycerate kinase, 1,3-BPG(4-) to 3PG(3-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/light_reactions",
+    "title": "Light reactions (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -1662,6 +2789,20 @@
     "via": "steps"
    }
   ],
+  "mol/NAD-1": [
+   {
+    "id": "glycolysis/physiological/gapdh",
+    "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/NADH": [
    {
     "id": "glycolysis/gapdh",
@@ -1672,6 +2813,20 @@
    {
     "id": "glycolysis/glycolysis",
     "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/NADH-2": [
+   {
+    "id": "glycolysis/physiological/gapdh",
+    "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
     "kind": "composite",
     "via": "steps"
    }
@@ -1750,6 +2905,80 @@
     "via": "steps"
    }
   ],
+  "mol/NADP-3": [
+   {
+    "id": "photosynthesis/physiological/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/psi_nadp_reduction",
+    "title": "PSI NADP+ reduction (700 nm) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/light_reactions",
+    "title": "Light reactions (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/NADPH": [
    {
     "id": "photosynthesis/calvin/bpg_reduction",
@@ -1824,6 +3053,80 @@
     "via": "steps"
    }
   ],
+  "mol/NADPH-4": [
+   {
+    "id": "photosynthesis/physiological/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/psi_nadp_reduction",
+    "title": "PSI NADP+ reduction (700 nm) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/light_reactions",
+    "title": "Light reactions (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/O2": [
    {
     "id": "carbon_monoxide_combustion",
@@ -1880,6 +3183,12 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/light/psii_water_oxidation",
+    "title": "PSII water oxidation (680 nm) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "water_electrolysis",
     "title": "Water electrolysis",
     "kind": "reaction",
@@ -1892,8 +3201,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C4",
     "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -1904,8 +3225,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/light_reactions",
     "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/light_reactions",
+    "title": "Light reactions (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -1984,8 +3317,20 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/c4/co2_hydration",
+    "title": "CO2 hydration to bicarbonate (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/c4/pep_carboxylase",
     "title": "PEP carboxylase",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/pep_carboxylase",
+    "title": "PEP carboxylase (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -1996,8 +3341,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/c4/c4_shuttle",
     "title": "C4 shuttle (mesophyll and bundle sheath)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2008,8 +3365,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2218,6 +3587,12 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/c4/co2_hydration",
+    "title": "CO2 hydration to bicarbonate (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "ethane_combustion",
     "title": "Ethane combustion",
     "kind": "reaction",
@@ -2226,6 +3601,12 @@
    {
     "id": "photosynthesis/c4/malate_decarboxylation",
     "title": "Malate decarboxylation (NADP-malic enzyme)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -2248,6 +3629,12 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/calvin/rubisco",
+    "title": "RuBisCO carboxylation (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "sabatier",
     "title": "Sabatier CO2 methanation",
     "kind": "reaction",
@@ -2266,8 +3653,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C4",
     "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2278,8 +3677,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/calvin_cycle",
     "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2290,14 +3701,32 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/cam/night_fixation",
     "title": "CAM night CO2 fixation",
     "kind": "composite",
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2354,6 +3783,12 @@
   ],
   "mol/dihydrogen_phosphate": [
    {
+    "id": "photosynthesis/physiological/c4/phosphate_protonation",
+    "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/c4/phosphate_protonation",
     "title": "H2PO4- protonation",
     "kind": "reaction",
@@ -2366,8 +3801,20 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/c4/pep_carboxylase",
+    "title": "PEP carboxylase (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C4",
     "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2378,14 +3825,32 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/cam/night_fixation",
     "title": "CAM night CO2 fixation",
     "kind": "composite",
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2452,6 +3917,68 @@
     "via": "steps"
    }
   ],
+  "mol/dihydroxyacetone_phosphate-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/aldolase_sbp",
+    "title": "Aldolase, DHAP + E4P to S1,7BP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/aldolase_fbp",
+    "title": "Aldolase, DHAP + G3P to F1,6BP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/aldolase",
+    "title": "Step 4 (pH 7), aldolase, F1,6BP(4-) to DHAP(2-) + G3P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/triose_phosphate_isomerase",
+    "title": "Step 5 (pH 7), triose-phosphate isomerase, DHAP(2-) to G3P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/triose_phosphate_isomerase",
+    "title": "TPI, G3P to DHAP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/dimethyl_ether": [
    {
     "id": "ethanol_dimethyl_ether_isomerization",
@@ -2494,6 +4021,44 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/erythrose_4-phosphate-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/aldolase_sbp",
+    "title": "Aldolase, DHAP + E4P to S1,7BP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/transketolase_f6p",
+    "title": "Transketolase, F6P + G3P to E4P + Xu5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2590,6 +4155,62 @@
     "via": "steps"
    }
   ],
+  "mol/fructose_1_6-bisphosphate-4": [
+   {
+    "id": "photosynthesis/physiological/calvin/aldolase_fbp",
+    "title": "Aldolase, DHAP + G3P to F1,6BP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/fructose_bisphosphatase",
+    "title": "FBPase, F1,6BP to F6P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphofructokinase",
+    "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/aldolase",
+    "title": "Step 4 (pH 7), aldolase, F1,6BP(4-) to DHAP(2-) + G3P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/fructose_6-phosphate": [
    {
     "id": "photosynthesis/calvin/fructose_bisphosphatase",
@@ -2646,10 +4267,78 @@
     "via": "steps"
    }
   ],
+  "mol/fructose_6-phosphate-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/fructose_bisphosphatase",
+    "title": "FBPase, F1,6BP to F6P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphoglucose_isomerase",
+    "title": "Step 2 (pH 7), phosphoglucose isomerase, G6P(2-) to F6P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphofructokinase",
+    "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/transketolase_f6p",
+    "title": "Transketolase, F6P + G3P to E4P + Xu5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/glucose": [
    {
     "id": "photosynthesis/calvin/glucose_formation",
     "title": "Glucose formation from 2 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/glucose_formation",
+    "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/hexokinase",
+    "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -2666,8 +4355,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C4",
     "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2678,8 +4379,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "glycolysis/glycolysis",
     "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2700,6 +4413,26 @@
    {
     "id": "glycolysis/glycolysis",
     "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/glucose_6-phosphate-2": [
+   {
+    "id": "glycolysis/physiological/hexokinase",
+    "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphoglucose_isomerase",
+    "title": "Step 2 (pH 7), phosphoglucose isomerase, G6P(2-) to F6P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2796,6 +4529,98 @@
     "via": "steps"
    }
   ],
+  "mol/glyceraldehyde_3-phosphate-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/aldolase_fbp",
+    "title": "Aldolase, DHAP + G3P to F1,6BP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/glucose_formation",
+    "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/aldolase",
+    "title": "Step 4 (pH 7), aldolase, F1,6BP(4-) to DHAP(2-) + G3P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/triose_phosphate_isomerase",
+    "title": "Step 5 (pH 7), triose-phosphate isomerase, DHAP(2-) to G3P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/gapdh",
+    "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/triose_phosphate_isomerase",
+    "title": "TPI, G3P to DHAP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/transketolase_f6p",
+    "title": "Transketolase, F6P + G3P to E4P + Xu5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/transketolase_s7p",
+    "title": "Transketolase, S7P + G3P to Xu5P + R5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/hydrogen_peroxide": [
    {
     "id": "hydrogen_peroxide_photolysis",
@@ -2812,8 +4637,32 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/c4/co2_hydration",
     "title": "CO2 hydration to bicarbonate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/co2_hydration",
+    "title": "CO2 hydration to bicarbonate (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/phosphate_protonation",
+    "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -2836,14 +4685,98 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/pep_carboxylase",
+    "title": "PEP carboxylase (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/light/psi_nadp_reduction",
     "title": "PSI NADP+ reduction (700 nm)",
     "kind": "reaction",
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/light/psi_nadp_reduction",
+    "title": "PSI NADP+ reduction (700 nm) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/light/psii_water_oxidation",
     "title": "PSII water oxidation (680 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/psii_water_oxidation",
+    "title": "PSII water oxidation (680 nm) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+    "title": "Pyrophosphate hydrolysis (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubisco",
+    "title": "RuBisCO carboxylation (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/hexokinase",
+    "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/pyruvate_kinase",
+    "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphofructokinase",
+    "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/gapdh",
+    "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -2860,8 +4793,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C4",
     "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2872,8 +4817,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/calvin_cycle",
     "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2884,8 +4841,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/cam/night_fixation",
     "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -2896,14 +4865,32 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "glycolysis/glycolysis",
     "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    },
    {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/light_reactions",
     "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/light_reactions",
+    "title": "Light reactions (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -2956,6 +4943,50 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/malic-acid-2": [
+   {
+    "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -3092,6 +5123,44 @@
     "via": "steps"
    }
   ],
+  "mol/oxaloacetic_acid-2": [
+   {
+    "id": "photosynthesis/physiological/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/pep_carboxylase",
+    "title": "PEP carboxylase (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/ozone": [
    {
     "id": "ozone_photolysis",
@@ -3172,6 +5241,68 @@
    {
     "id": "glycolysis/glycolysis",
     "title": "Glycolysis (glucose to 2 pyruvate)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/phosphoenolpyruvate-3": [
+   {
+    "id": "photosynthesis/physiological/c4/pep_carboxylase",
+    "title": "PEP carboxylase (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/pyruvate_kinase",
+    "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/enolase",
+    "title": "Step 9 (pH 7), enolase, 2PG(3-) to PEP(3-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
     "kind": "composite",
     "via": "steps"
    }
@@ -3298,6 +5429,128 @@
     "via": "steps"
    }
   ],
+  "mol/phosphoric_acid-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/fructose_bisphosphatase",
+    "title": "FBPase, F1,6BP to F6P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/glucose_formation",
+    "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/phosphate_protonation",
+    "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+    "title": "Pyrophosphate hydrolysis (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/sedoheptulose_bisphosphatase",
+    "title": "SBPase, S1,7BP to S7P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/gapdh",
+    "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/light_reactions",
+    "title": "Light reactions (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/propanal": [
    {
     "id": "propanal_acetone_isomerization",
@@ -3380,6 +5633,44 @@
     "via": "steps"
    }
   ],
+  "mol/pyrophosphoric_acid-3": [
+   {
+    "id": "photosynthesis/physiological/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+    "title": "Pyrophosphate hydrolysis (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/pyruvic-acid": [
    {
     "id": "photosynthesis/c4/malate_decarboxylation",
@@ -3430,6 +5721,56 @@
     "via": "steps"
    }
   ],
+  "mol/pyruvic-acid-1": [
+   {
+    "id": "photosynthesis/physiological/c4/malate_decarboxylation",
+    "title": "Malate decarboxylation (NADP-malic enzyme) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/pyruvate_kinase",
+    "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/ribose_5-phosphate": [
    {
     "id": "photosynthesis/calvin/ribose_phosphate_isomerase",
@@ -3464,6 +5805,44 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/ribose_5-phosphate-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/ribose_phosphate_isomerase",
+    "title": "Isomerase, R5P to Ru5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/transketolase_s7p",
+    "title": "Transketolase, S7P + G3P to Xu5P + R5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -3512,6 +5891,50 @@
     "via": "steps"
    }
   ],
+  "mol/ribulose_1_5_bisphosphate-4": [
+   {
+    "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubisco",
+    "title": "RuBisCO carboxylation (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/ribulose_5-phosphate": [
    {
     "id": "photosynthesis/calvin/ribulose_phosphate_epimerase",
@@ -3556,6 +5979,50 @@
     "via": "steps"
    }
   ],
+  "mol/ribulose_5-phosphate-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/ribulose_phosphate_epimerase",
+    "title": "Epimerase, Xu5P to Ru5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/ribose_phosphate_isomerase",
+    "title": "Isomerase, R5P to Ru5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/sedoheptulose_1_7-bisphosphate": [
    {
     "id": "photosynthesis/calvin/aldolase_sbp",
@@ -3590,6 +6057,44 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/sedoheptulose_1_7-bisphosphate-4": [
+   {
+    "id": "photosynthesis/physiological/calvin/aldolase_sbp",
+    "title": "Aldolase, DHAP + E4P to S1,7BP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/sedoheptulose_bisphosphatase",
+    "title": "SBPase, S1,7BP to S7P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -3632,10 +6137,54 @@
     "via": "steps"
    }
   ],
+  "mol/sedoheptulose_7-phosphate-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/sedoheptulose_bisphosphatase",
+    "title": "SBPase, S1,7BP to S7P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/transketolase_s7p",
+    "title": "Transketolase, S7P + G3P to Xu5P + R5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
   "mol/water": [
    {
     "id": "photosynthesis/calvin/bpg_reduction",
     "title": "1,3-BPG reduction to G3P (NADPH)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/bpg_reduction",
+    "title": "1,3-BPG reduction to G3P (NADPH) (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -3646,8 +6195,20 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/c4/co2_hydration",
+    "title": "CO2 hydration to bicarbonate (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/light/cyclic_photophosphorylation",
     "title": "Cyclic photophosphorylation (ATP only)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/cyclic_photophosphorylation",
+    "title": "Cyclic photophosphorylation (ATP only) (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -3670,8 +6231,26 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/calvin/fructose_bisphosphatase",
+    "title": "FBPase, F1,6BP to F6P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/calvin/glucose_formation",
     "title": "Glucose formation from 2 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/glucose_formation",
+    "title": "Glucose formation from 2 G3P (lumped) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/phosphate_protonation",
+    "title": "H2PO4- deprotonation to HPO4(2-) (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -3736,8 +6315,20 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/c4/oaa_to_malate",
+    "title": "OAA reduction to malate (NADPH) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "oxygen_evolution_half_reaction",
     "title": "Oxygen evolution half-reaction",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/pep_carboxylase",
+    "title": "PEP carboxylase (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -3748,8 +6339,32 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/light/photophosphorylation",
+    "title": "Photophosphorylation (ATP synthase) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppdk",
+    "title": "PPDK, pyruvate to PEP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/phosphoribulokinase",
+    "title": "PRK, Ru5P + ATP to RuBP (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/light/psi_nadp_reduction",
     "title": "PSI NADP+ reduction (700 nm)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/light/psi_nadp_reduction",
+    "title": "PSI NADP+ reduction (700 nm) (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -3760,8 +6375,20 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/light/psii_water_oxidation",
+    "title": "PSII water oxidation (680 nm) (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/c4/ppi_hydrolysis",
     "title": "Pyrophosphate hydrolysis",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/c4/ppi_hydrolysis",
+    "title": "Pyrophosphate hydrolysis (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -3772,8 +6399,20 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/calvin/rubisco",
+    "title": "RuBisCO carboxylation (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "photosynthesis/calvin/rubp_regeneration",
     "title": "RuBP regeneration from 10 G3P (lumped)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/rubp_regeneration",
+    "title": "RuBP regeneration from 10 G3P (lumped) (pH 7)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -3790,8 +6429,44 @@
     "via": "direct"
    },
    {
+    "id": "photosynthesis/physiological/calvin/sedoheptulose_bisphosphatase",
+    "title": "SBPase, S1,7BP to S7P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/hexokinase",
+    "title": "Step 1 (pH 7), hexokinase, glucose to G6P(2-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/pyruvate_kinase",
+    "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/phosphofructokinase",
+    "title": "Step 3 (pH 7), phosphofructokinase-1, F6P(2-) to F1,6BP(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/gapdh",
+    "title": "Step 6 (pH 7), GAPDH, G3P(2-) to 1,3-BPG(4-)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
     "id": "glycolysis/gapdh",
     "title": "Step 6, GAPDH, G3P to 1,3-BPG",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "glycolysis/physiological/enolase",
+    "title": "Step 9 (pH 7), enolase, 2PG(3-) to PEP(3-)",
     "kind": "reaction",
     "via": "direct"
    },
@@ -3820,8 +6495,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/photosynthesis_C4",
     "title": "C4 photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -3832,8 +6519,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/c4/c4_shuttle",
+    "title": "C4 shuttle (mesophyll and bundle sheath) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/calvin_cycle",
     "title": "Calvin cycle (3 CO2 to G3P)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -3844,8 +6543,20 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/cam/day_decarboxylation",
+    "title": "CAM day decarboxylation (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/cam/night_fixation",
     "title": "CAM night CO2 fixation",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/cam/night_fixation",
+    "title": "CAM night CO2 fixation (pH 7)",
     "kind": "composite",
     "via": "steps"
    },
@@ -3856,14 +6567,32 @@
     "via": "steps"
    },
    {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "glycolysis/glycolysis",
     "title": "Glycolysis (glucose to 2 pyruvate)",
     "kind": "composite",
     "via": "steps"
    },
    {
+    "id": "glycolysis/physiological/glycolysis_ionic",
+    "title": "Glycolysis at pH 7 (ionic forms)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
     "id": "photosynthesis/light_reactions",
     "title": "Light reactions",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/light_reactions",
+    "title": "Light reactions (pH 7)",
     "kind": "composite",
     "via": "steps"
    }
@@ -3908,6 +6637,50 @@
    {
     "id": "photosynthesis/photosynthesis_CAM",
     "title": "CAM photosynthesis",
+    "kind": "composite",
+    "via": "steps"
+   }
+  ],
+  "mol/xylulose_5-phosphate-2": [
+   {
+    "id": "photosynthesis/physiological/calvin/ribulose_phosphate_epimerase",
+    "title": "Epimerase, Xu5P to Ru5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/transketolase_f6p",
+    "title": "Transketolase, F6P + G3P to E4P + Xu5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin/transketolase_s7p",
+    "title": "Transketolase, S7P + G3P to Xu5P + R5P (pH 7)",
+    "kind": "reaction",
+    "via": "direct"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C3",
+    "title": "C3 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_C4",
+    "title": "C4 photosynthesis (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/calvin_cycle",
+    "title": "Calvin cycle (3 CO2 to G3P) (pH 7)",
+    "kind": "composite",
+    "via": "steps"
+   },
+   {
+    "id": "photosynthesis/physiological/photosynthesis_CAM",
+    "title": "CAM photosynthesis (pH 7)",
     "kind": "composite",
     "via": "steps"
    }

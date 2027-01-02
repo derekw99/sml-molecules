@@ -158,7 +158,7 @@ function pruneFavs() {
   }
 }
 
-const TAG_FOR_CATEGORY = { Medicines: "Med", Sugars: "Sugar", Lipids: "Lipid" };
+const TAG_FOR_CATEGORY = { Medicines: "Med", Sugars: "Sugar", Lipids: "Lipid", Ions: "Ion" };
 
 function matchesCategory(mol, category) {
   if (category === "All") return true;
@@ -247,12 +247,28 @@ function row(label, value) {
   return tr;
 }
 
+function linkRow(label, items) {
+  const tr = document.createElement("tr");
+  const th = document.createElement("th");
+  th.scope = "row";
+  th.textContent = label;
+  const td = document.createElement("td");
+  items.forEach((item, i) => {
+    if (i) td.append(document.createTextNode(", "));
+    td.append(link("#" + encodeURIComponent(item.id), item.name || item.id));
+  });
+  tr.append(th, td);
+  return tr;
+}
+
 function fillProps(mol) {
   const sizes = (mol.ring_sizes || []).join(", ") || "—";
   const source = mol.properties === "rdkit" ? "from SMILES" : "from the built atoms";
   els.props.replaceChildren(
     row("Category", mol.category),
     ...(Array.isArray(mol.tags) && mol.tags.length ? [row("Tags", mol.tags.join(", "))] : []),
+    ...(mol.parent ? [linkRow("Neutral form", [mol.parent])] : []),
+    ...(Array.isArray(mol.ions) && mol.ions.length ? [linkRow("Ionic forms", mol.ions)] : []),
     row("Formula", mol.formula || "—"),
     row("Molecular weight", mol.molecular_weight != null ? `${mol.molecular_weight} g/mol` : "—"),
     row("Heavy atoms", String(mol.heavy_atoms ?? "—")),
@@ -1025,11 +1041,12 @@ function currentHash() {
   }
 }
 
-const browseCategories = ["All", "CHOPNS", "Medicines", "Clusters", "ATP", "Proteins", "RNA", "DNA", "Lipids", "Sugars", "Favorites"];
+const browseCategories = ["All", "CHOPNS", "Medicines", "Clusters", "ATP", "Proteins", "RNA", "DNA", "Lipids", "Sugars", "Ions", "Favorites"];
 
 function browseCategory(value) {
   const v = value.toLowerCase();
   if (v === "lipid" || v === "lipids") return "Lipids";
+  if (v === "ion" || v === "ions") return "Ions";
   return browseCategories.find((category) => category.toLowerCase() === v) || "All";
 }
 

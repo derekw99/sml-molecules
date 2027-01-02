@@ -533,7 +533,7 @@ def display_name(doc: dict, mol_text: str | None, stem: str) -> str:
 
 
 def load_db_tags(root: Path) -> dict:
-    """Read non-exclusive attribute tags (Med, Sugar, Lipid) from mol/molecules.db."""
+    """Read non-exclusive attribute tags (Med, Sugar, Lipid, Ion) from mol/molecules.db."""
     db_path = root / "mol" / "molecules.db"
     out = {}
     if not db_path.is_file():
@@ -551,6 +551,45 @@ def load_db_tags(root: Path) -> dict:
     except sqlite3.Error:
         pass
     return out
+
+
+def load_db_parents(root: Path) -> dict:
+    """Read parent_stem of ionic forms from mol/molecules.db: (folder, stem) -> parent stem."""
+    db_path = root / "mol" / "molecules.db"
+    out = {}
+    if not db_path.is_file():
+        return out
+    try:
+        con = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+        try:
+            cols = {r[1] for r in con.execute("PRAGMA table_info(molecules)").fetchall()}
+            if "parent_stem" in cols:
+                for folder, stem, parent in con.execute("SELECT folder, stem, parent_stem FROM molecules"):
+                    if parent:
+                        out[(folder, stem.casefold())] = parent
+        finally:
+            con.close()
+    except sqlite3.Error:
+        pass
+    return out
+
+
+def link_ions(molecules: list, parents: dict) -> None:
+    """Add parent / ionic-form links between neutral molecules and their ions."""
+    by_key = {(m["directory"], m["id"].split("/", 1)[1].casefold()): m for m in molecules}
+    for m in molecules:
+        stem = m["id"].split("/", 1)[1]
+        parent = parents.get((m["directory"], stem.casefold()))
+        if not parent:
+            continue
+        pm = by_key.get((m["directory"], parent.casefold()))
+        if pm is None or pm is m:
+            continue
+        m["parent"] = {"id": pm["id"], "name": pm["name"]}
+        pm.setdefault("ions", []).append({"id": m["id"], "name": m["name"]})
+    for m in molecules:
+        if "ions" in m:
+            m["ions"].sort(key=lambda x: x["id"].casefold())
 
 
 def category_of(directory: str, mol_text: str | None, frags: list) -> str:
@@ -979,11 +1018,13 @@ def main(argv=None) -> int:
     skipped = []
     failures = []
     db_tags = load_db_tags(root)
+    db_parents = load_db_parents(root)
     for directory in DIRS:
         exported, missing, bad = export_dir(root, directory, structures, out, db_tags)
         molecules.extend(exported)
         skipped.extend(missing)
         failures.extend(bad)
+    link_ions(molecules, db_parents)
     order = {name: index for index, name in enumerate(CATEGORY_ORDER)}
     molecules.sort(key=lambda item: (order.get(item["category"], 99), item["name"].casefold(), item["id"]))
     index = {

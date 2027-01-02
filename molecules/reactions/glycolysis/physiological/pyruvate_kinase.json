@@ -1,0 +1,80 @@
+{
+ "id": "glycolysis/physiological/pyruvate_kinase",
+ "kind": "reaction",
+ "title": "Step 10 (pH 7), pyruvate kinase, PEP(3-) to pyruvate",
+ "description": "pyruvate kinase at pH 7: PEP(3-) + ADP(3-) + H+ to pyruvate + ATP(4-)",
+ "species": [
+  {
+   "role": "reactant",
+   "text": "phosphoenolpyruvate-3",
+   "coefficient": 1.0,
+   "id": "mol/phosphoenolpyruvate-3",
+   "source": "mol/phosphoenolpyruvate-3",
+   "name": "Phosphoenolpyruvate(3-)"
+  },
+  {
+   "role": "reactant",
+   "text": "ADP-3",
+   "coefficient": 1.0,
+   "id": "mol/ADP-3",
+   "source": "mol/ADP-3",
+   "name": "ADP(3-)"
+  },
+  {
+   "role": "reactant",
+   "text": "hydronium",
+   "coefficient": 1.0,
+   "id": "mol/hydronium",
+   "source": "mol/hydronium",
+   "name": "Hydronium"
+  },
+  {
+   "role": "product",
+   "text": "pyruvic-acid-1",
+   "coefficient": 1.0,
+   "id": "mol/pyruvic-acid-1",
+   "source": "mol/pyruvic-acid-1",
+   "name": "Pyruvate"
+  },
+  {
+   "role": "product",
+   "text": "ATP-4",
+   "coefficient": 1.0,
+   "id": "mol/ATP-4",
+   "source": "mol/ATP-4",
+   "name": "ATP(4-)"
+  },
+  {
+   "role": "product",
+   "text": "water",
+   "coefficient": 1.0,
+   "id": "mol/water",
+   "source": "mol/water",
+   "name": "water"
+  },
+  {
+   "role": "catalyst",
+   "text": "pyruvate kinase",
+   "coefficient": 1.0,
+   "id": null
+  }
+ ],
+ "equation": "phosphoenolpyruvate-3 + ADP-3 + hydronium -> pyruvic-acid-1 + ATP-4 + water",
+ "energy_form": "heat",
+ "energy_chg": null,
+ "energy_calc": 80.353,
+ "energy_nonheat": null,
+ "electrons": 0.0,
+ "balanced": true,
+ "energy_chg_note": "biochemical standard values are Gibbs energies, not enthalpies; see EnergyG",
+ "energy_g_note": "eQuilibrator estimate of dG'0, phosphoenolpyruvate + ADP -> pyruvate + ATP, pH 7.5, 25 C; +/- 2.0",
+ "energy_g": -24.3,
+ "energy_chg_unavailable": true,
+ "location": "cytosol",
+ "used_in": [
+  {
+   "id": "glycolysis/physiological/glycolysis_ionic",
+   "title": "Glycolysis at pH 7 (ionic forms)"
+  }
+ ]
+}
